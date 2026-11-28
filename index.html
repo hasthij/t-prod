@@ -45,6 +45,10 @@ h1{margin:0;font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.1;letter-spacing:-.
 .group{min-width:0}
 .group.wide{grid-column:1/-1}
 .group h2{margin:0 0 6px;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.group h2 .hint{text-transform:none;letter-spacing:0;font-weight:400;margin-left:8px}
+.su-row{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;padding:3px 0}
+.su-name{width:104px;display:flex;align-items:center;gap:8px;font-weight:600;font-size:.9375rem}
+.su-name .dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{min-height:38px;padding:0 14px;border:1.5px solid var(--line-strong);background:var(--surface);border-radius:999px;cursor:pointer;font-weight:500;font-size:.9375rem;display:inline-flex;align-items:center;gap:6px;transition:background-color .15s,border-color .15s,color .15s}
 .chip:hover{border-color:var(--ink)}
@@ -155,18 +159,15 @@ footer{margin-top:28px;color:var(--muted);font-size:.8125rem;text-align:center}
     </button>
 
     <div class="filters" id="filters">
-      <div class="group"><h2>Subject</h2><div class="chips" id="fSubject"></div></div>
+      <div class="group wide"><h2>Subject &amp; units <span class="hint">pick units per subject, or "All" for the whole subject</span></h2><div id="fSU"></div></div>
+      <div class="group wide"><h2>Year</h2><div class="chips" id="fYear"></div></div>
+      <div class="group"><h2>Series</h2><div class="chips" id="fSeries"></div></div>
       <div class="group"><h2>Document</h2>
         <div class="seg" id="fType" role="group" aria-label="Document type">
           <button type="button" data-v="both" aria-pressed="true">Both</button>
           <button type="button" data-v="QP" aria-pressed="false">Question papers</button>
           <button type="button" data-v="MS" aria-pressed="false">Mark schemes</button>
         </div>
-      </div>
-      <div class="group wide"><h2>Year</h2><div class="chips" id="fYear"></div></div>
-      <div class="group"><h2>Series</h2><div class="chips" id="fSeries"></div></div>
-      <div class="group"><h2>Unit</h2>
-        <div class="chips" id="fUnit"></div>
       </div>
       <div class="group wide" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
         <label class="check-inline"><input type="checkbox" id="fVar" checked> Include A / R variants</label>
@@ -221,7 +222,7 @@ footer{margin-top:28px;color:var(--muted);font-size:.8125rem;text-align:center}
 
   const state = {
     papers: [], q: '', type: 'both', variants: true,
-    subject: new Set(), year: new Set(), series: new Set(), unit: new Set(),
+    subject: new Set(), units: {}, year: new Set(), series: new Set(),
     selected: new Set(), sizes: new Map(), busy: false,
   };
   let visible = []; // [{key,label,papers}]
@@ -250,12 +251,13 @@ footer{margin-top:28px;color:var(--muted);font-size:.8125rem;text-align:center}
       a.unit - b.unit || a.variant.localeCompare(b.variant));
   }
 
+  const unitCount = () => Object.values(state.units).reduce((n, set) => n + set.size, 0);
+  const subjectFilterOn = () => state.subject.size > 0 || unitCount() > 0;
   const matches = p => {
     const s = state;
-    if (s.subject.size && !s.subject.has(p.subject)) return false;
+    if (subjectFilterOn() && !(s.subject.has(p.subject) || (s.units[p.subject] && s.units[p.subject].has(p.unit)))) return false;
     if (s.year.size && !s.year.has(p.year)) return false;
     if (s.series.size && !s.series.has(p.series)) return false;
-    if (s.unit.size && !s.unit.has(p.unit)) return false;
     if (!s.variants && p.variant) return false;
     if (s.type !== 'both' && !p[s.type]) return false;
     if (s.q) { for (const t of s.q.split(/\s+/)) if (t && !p.hay.includes(t)) return false; }
@@ -281,15 +283,52 @@ footer{margin-top:28px;color:var(--muted);font-size:.8125rem;text-align:center}
     }
   }
   function syncChips() {
-    for (const [id, set] of [['fSubject', state.subject], ['fYear', state.year], ['fSeries', state.series], ['fUnit', state.unit]]) {
+    for (const [id, set] of [['fYear', state.year], ['fSeries', state.series]]) {
       $(id).querySelectorAll('.chip').forEach(b => {
-        const v = id === 'fYear' || id === 'fUnit' ? Number(b.dataset.v) : b.dataset.v;
+        const v = id === 'fYear' ? Number(b.dataset.v) : b.dataset.v;
         b.setAttribute('aria-pressed', String(set.has(v)));
       });
     }
+    $('fSU').querySelectorAll('.chip').forEach(b => {
+      const sub = b.dataset.sub;
+      const on = b.dataset.unit === 'all' ? state.subject.has(sub) : state.units[sub].has(Number(b.dataset.unit));
+      b.setAttribute('aria-pressed', String(on));
+    });
     $('fType').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === state.type)));
   }
-  const activeFilters = () => state.subject.size + state.year.size + state.series.size + state.unit.size +
+  function buildSubjectUnits(files) {
+    const box = $('fSU'); box.innerHTML = '';
+    for (const sub of SUBJECT_ORDER) {
+      const units = [...new Set(files.filter(f => f.sub === sub).map(f => f.u))].sort((a, b) => a - b);
+      if (!units.length) continue;
+      state.units[sub] = new Set();
+      const row = document.createElement('div'); row.className = 'su-row';
+      row.innerHTML = `<div class="su-name"><span class="dot" style="--c:${SUBJECT_COLOR[sub]}"></span>${sub}</div><div class="chips" role="group" aria-label="${sub} units"></div>`;
+      const chips = row.querySelector('.chips');
+      for (const u of ['all', ...units]) {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'chip' + (u === 'all' ? '' : ' mono');
+        b.dataset.sub = sub; b.dataset.unit = u; b.setAttribute('aria-pressed', 'false');
+        b.textContent = u === 'all' ? 'All' : 'Unit ' + u;
+        b.setAttribute('aria-label', u === 'all' ? `${sub}, all units` : `${sub} unit ${u}`);
+        chips.appendChild(b);
+      }
+      box.appendChild(row);
+    }
+    box.addEventListener('click', e => {
+      const b = e.target.closest('.chip'); if (!b) return;
+      const sub = b.dataset.sub;
+      if (b.dataset.unit === 'all') {
+        state.subject.has(sub) ? state.subject.delete(sub) : (state.subject.add(sub), state.units[sub].clear());
+      } else {
+        const u = Number(b.dataset.unit);
+        state.subject.delete(sub);
+        state.units[sub].has(u) ? state.units[sub].delete(u) : state.units[sub].add(u);
+      }
+      update();
+    });
+  }
+  const activeFilters = () => state.subject.size + unitCount() + state.year.size + state.series.size +
     (state.type !== 'both') + (!state.variants) + (state.q ? 1 : 0);
 
   /* ---------- render ---------- */
@@ -381,7 +420,8 @@ footer{margin-top:28px;color:var(--muted);font-size:.8125rem;text-align:center}
   /* ---------- filter wiring ---------- */
   function update() { syncChips(); $('searchBox').classList.toggle('has', !!$('q').value); render(); }
   function resetFilters() {
-    state.subject.clear(); state.year.clear(); state.series.clear(); state.unit.clear();
+    state.subject.clear(); state.year.clear(); state.series.clear();
+    Object.values(state.units).forEach(set => set.clear());
     state.type = 'both'; state.variants = true; state.q = ''; $('q').value = ''; $('fVar').checked = true; update();
   }
   $('q').addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); update(); });
@@ -449,11 +489,9 @@ footer{margin-top:28px;color:var(--muted);font-size:.8125rem;text-align:center}
     const uniq = (k, sortFn) => [...new Set(files.map(f => f[k]))].sort(sortFn);
     const years = uniq('y', (a, b) => b - a);
     $('range').textContent = `${Math.min(...years)}–${Math.max(...years)}`;
-    buildChips($('fSubject'), SUBJECT_ORDER.filter(s => files.some(f => f.sub === s)), state.subject,
-      {html: v => `<span class="dot" style="--c:${SUBJECT_COLOR[v]}"></span>${v}`});
+    buildSubjectUnits(files);
     buildChips($('fYear'), years, state.year, {html: v => v, mono: true});
     buildChips($('fSeries'), uniq('s', (a, b) => SERIES_ORDER[a] - SERIES_ORDER[b]), state.series, {html: v => SERIES_FULL[v]});
-    buildChips($('fUnit'), uniq('u', (a, b) => a - b), state.unit, {html: v => 'Unit ' + v});
     update();
   }).catch(() => {
     $('list').setAttribute('aria-busy', 'false');
