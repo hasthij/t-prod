@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T15:31:12.375Z",
+        "reason": "assistant: .seg is a segmented control; buttons fill the bordered wrapper by design and have 14px horizontal padding"
+      }
+    ]
+  }
+}

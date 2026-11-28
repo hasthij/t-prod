@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T-Papers · Edexcel IAL past papers</title>
+<meta name="description" content="Browse, search and bundle Edexcel IAL Economics, Business and Accounting past papers and mark schemes into one ZIP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
+<style>
+:root{
+  --bg:#EDF1F0; --surface:#FFFFFF; --ink:#1A1F1E; --muted:#4F5754; --line:#D3D9D7; --line-strong:#B4BDBA;
+  --accent:#0E6B5C; --accent-ink:#FFFFFF; --accent-soft:#E2F0EC; --danger:#B3261E;
+  --econ:#B4541A; --bus:#2B5C9E; --acc:#5A7A1F;
+  --r:8px; --sans:'Fira Sans',system-ui,-apple-system,'Segoe UI',sans-serif; --mono:'Fira Code',ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);padding-bottom:110px}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+svg{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+header{padding:36px 0 20px}
+h1{margin:0;font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.1;letter-spacing:-.02em;font-weight:700}
+.sub{margin:8px 0 0;color:var(--muted);max-width:60ch}
+.sub b{color:var(--ink);font-weight:600}
+
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.search{position:relative}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.search input{width:100%;height:52px;padding:0 44px 0 44px;border:1.5px solid var(--line-strong);border-radius:var(--r);background:var(--bg);font-size:1.0625rem}
+.search input::placeholder{color:#6A726F}
+.search input:focus-visible{outline-offset:0}
+.search .x{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:40px;height:40px;display:none;align-items:center;justify-content:center;border:0;background:none;color:var(--muted);cursor:pointer;border-radius:6px}
+.search .x:hover{color:var(--ink);background:var(--line)}
+.search.has .x{display:flex}
+
+.filters-toggle{display:none;margin-top:12px;width:100%;min-height:44px;align-items:center;justify-content:center;gap:8px;border:1.5px solid var(--line-strong);background:var(--surface);border-radius:var(--r);cursor:pointer;font-weight:500}
+.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;margin-top:16px}
+.group{min-width:0}
+.group.wide{grid-column:1/-1}
+.group h2{margin:0 0 6px;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:38px;padding:0 14px;border:1.5px solid var(--line-strong);background:var(--surface);border-radius:999px;cursor:pointer;font-weight:500;font-size:.9375rem;display:inline-flex;align-items:center;gap:6px;transition:background-color .15s,border-color .15s,color .15s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip .dot{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed=true] .dot{background:#fff}
+.chip.mono{font-family:var(--mono);font-size:.875rem}
+.seg{display:inline-flex;border:1.5px solid var(--line-strong);border-radius:var(--r);overflow:hidden}
+.seg button{min-height:38px;padding:0 14px;border:0;border-right:1.5px solid var(--line-strong);background:var(--surface);cursor:pointer;font-weight:500;font-size:.9375rem}
+.seg button:last-child{border-right:0}
+.seg button:hover{background:var(--bg)}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.check-inline{display:inline-flex;align-items:center;gap:8px;min-height:38px;cursor:pointer;font-weight:500;font-size:.9375rem}
+input[type=checkbox]{flex:none;width:20px;height:20px;accent-color:var(--accent);cursor:pointer;margin:0}
+
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:20px 0 10px}
+.count{font-weight:500}
+.count span{color:var(--muted);font-weight:400}
+.bar .spacer{flex:1}
+.btn{min-height:40px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line-strong);background:var(--surface);border-radius:var(--r);cursor:pointer;font-weight:500;transition:background-color .15s,border-color .15s}
+.btn:hover:not(:disabled){border-color:var(--ink)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.btn.primary:hover:not(:disabled){background:#0A574A;border-color:#0A574A}
+.btn.link{border:0;background:none;color:var(--accent);padding:0 6px;text-decoration:underline;text-underline-offset:3px}
+
+.list{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ghead{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;padding:8px 16px;background:#E1E7E5;border-bottom:1px solid var(--line);border-top:1px solid var(--line)}
+.ghead:first-child{border-top:0}
+.ghead strong{font-size:.9375rem}
+.ghead small{color:var(--muted);font-family:var(--mono);font-size:.75rem}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) 150px 150px;align-items:center;gap:8px;padding:4px 16px 4px 6px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row:hover{background:#F7F9F8}
+.hit{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;cursor:pointer}
+.title{display:flex;align-items:center;gap:10px;min-width:0}
+.title .dot{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.title b{font-weight:600}
+.unit{font-family:var(--mono);font-size:.875rem;color:var(--muted)}
+.tag{font-size:.6875rem;font-weight:600;letter-spacing:.04em;padding:1px 6px;border-radius:4px;background:var(--bg);border:1px solid var(--line-strong);color:var(--muted)}
+.cell{display:flex;align-items:center;gap:6px;min-height:44px}
+.cell label{display:flex;align-items:center;gap:8px;flex:1;min-height:44px;padding:0 8px;border-radius:6px;cursor:pointer;min-width:0}
+.cell label:hover{background:var(--accent-soft)}
+.cell .kind{font-weight:600;font-size:.875rem}
+.cell .size{font-family:var(--mono);font-size:.75rem;color:var(--muted);white-space:nowrap}
+.cell a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:6px;color:var(--muted)}
+.cell a:hover{background:var(--line);color:var(--ink)}
+.cell.off{opacity:.4;pointer-events:none}
+.cell.none{color:var(--muted);padding-left:16px}
+.row.sel{background:var(--accent-soft)}
+
+.state{padding:48px 20px;text-align:center;color:var(--muted)}
+.state h3{margin:0 0 6px;color:var(--ink);font-size:1.125rem}
+.skel{height:52px;margin:10px 16px;border-radius:6px;background:linear-gradient(90deg,#E6EBE9,#F4F7F6,#E6EBE9);background-size:200% 100%;animation:sh 1.2s linear infinite}
+@keyframes sh{to{background-position:-200% 0}}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:50;transform:translateY(110%);transition:transform .25s ease;padding:0 12px 12px;pointer-events:none}
+.dock.on{transform:none}
+.dock .in{pointer-events:auto;max-width:1040px;margin:0 auto;background:var(--ink);color:#fff;border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;box-shadow:0 10px 30px rgba(26,31,30,.35)}
+.dock .info{flex:1;min-width:180px}
+.dock .info b{font-size:1.0625rem}
+.dock .info span{display:block;color:#C9D0CD;font-size:.8125rem}
+.dock label{display:flex;align-items:center;gap:8px;font-size:.875rem;color:#E3E8E6}
+.dock select{height:40px;border-radius:var(--r);border:1.5px solid #4F5754;background:#273130;color:#fff;padding:0 8px}
+.dock .btn{background:transparent;border-color:#4F5754;color:#fff}
+.dock .btn:hover:not(:disabled){border-color:#fff}
+.dock .btn.primary{background:#fff;color:var(--ink);border-color:#fff}
+.dock .btn.primary:hover:not(:disabled){background:#E2F0EC;border-color:#E2F0EC}
+.dock :focus-visible{outline-color:#fff}
+progress{width:100%;height:8px;accent-color:#6FD6BE;border-radius:4px}
+.dock .msg{width:100%;font-size:.875rem;color:#F4C7C3}
+
+footer{margin-top:28px;color:var(--muted);font-size:.8125rem;text-align:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media (max-width:760px){
+  .wrap{padding:0 12px}
+  header{padding-top:24px}
+  .filters-toggle{display:flex}
+  .filters{display:none;grid-template-columns:1fr}
+  .filters.open{display:grid}
+  .row{grid-template-columns:44px minmax(0,1fr) auto;grid-template-areas:"c t t" ". q m";padding-right:8px}
+  .row>.hit{grid-area:c}.row>.title{grid-area:t}
+  .row>.cell.qp{grid-area:q}.row>.cell.ms{grid-area:m}
+  .cell a{width:32px}
+  .dock .in{padding:10px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>T-Papers</h1>
+    <p class="sub">Edexcel IAL past papers and mark schemes, <b id="range">2019–2026</b>. Tick what you need, then download everything as one ZIP.</p>
+  </header>
+
+  <section class="panel" aria-label="Search and filters">
+    <div class="search" id="searchBox">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label for="q" class="sr">Search papers</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search, e.g. econ 2023 u2" enterkeyhint="search">
+      <button class="x" id="qx" type="button" aria-label="Clear search"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+
+    <button class="filters-toggle" id="ft" type="button" aria-expanded="false" aria-controls="filters">
+      <svg viewBox="0 0 24 24"><path d="M3 5h18M6 12h12M10 19h4"/></svg><span id="ftl">Filters</span>
+    </button>
+
+    <div class="filters" id="filters">
+      <div class="group"><h2>Subject</h2><div class="chips" id="fSubject"></div></div>
+      <div class="group"><h2>Document</h2>
+        <div class="seg" id="fType" role="group" aria-label="Document type">
+          <button type="button" data-v="both" aria-pressed="true">Both</button>
+          <button type="button" data-v="QP" aria-pressed="false">Question papers</button>
+          <button type="button" data-v="MS" aria-pressed="false">Mark schemes</button>
+        </div>
+      </div>
+      <div class="group wide"><h2>Year</h2><div class="chips" id="fYear"></div></div>
+      <div class="group"><h2>Series</h2><div class="chips" id="fSeries"></div></div>
+      <div class="group"><h2>Unit</h2>
+        <div class="chips" id="fUnit"></div>
+      </div>
+      <div class="group wide" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+        <label class="check-inline"><input type="checkbox" id="fVar" checked> Include A / R variants</label>
+        <button class="btn link" id="reset" type="button" hidden>Reset all filters</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="bar">
+    <div class="count" id="count" role="status" aria-live="polite"></div>
+    <div class="spacer"></div>
+    <button class="btn" id="selAll" type="button">Select all shown</button>
+    <button class="btn" id="selNone" type="button" disabled>Clear selection</button>
+  </div>
+
+  <main class="list" id="list" aria-busy="true">
+    <div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div>
+  </main>
+
+  <footer>Selection stays when you change filters, so you can mix subjects and years in one ZIP.</footer>
+</div>
+
+<div class="dock" id="dock" aria-live="polite">
+  <div class="in">
+    <div class="info"><b id="dN"></b><span id="dS"></span></div>
+    <label>Folders
+      <select id="layout" aria-label="ZIP folder layout">
+        <option value="full">Subject / Year / Series</option>
+        <option value="year">Year / Series</option>
+        <option value="flat">Flat (no folders)</option>
+      </select>
+    </label>
+    <button class="btn" id="dClear" type="button">Clear</button>
+    <button class="btn primary" id="dGo" type="button">
+      <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><span>Download ZIP</span>
+    </button>
+    <progress id="prog" max="1" value="0" hidden></progress>
+    <div class="msg" id="msg" hidden></div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const SERIES_ORDER = {Jan: 1, June: 2, Oct: 3};
+  const SERIES_FULL = {Jan: 'January', June: 'June', Oct: 'October'};
+  const SUBJECT_ORDER = ['Economics', 'Business', 'Accounting'];
+  const SUBJECT_COLOR = {Economics: 'var(--econ)', Business: 'var(--bus)', Accounting: 'var(--acc)'};
+  const SUBJECT_ALIAS = {Economics: 'econ eco', Business: 'bus biz', Accounting: 'acc acct'};
+  const WARN_BYTES = 400 * 1024 * 1024;
+  const FETCH_POOL = 6;
+
+  const state = {
+    papers: [], q: '', type: 'both', variants: true,
+    subject: new Set(), year: new Set(), series: new Set(), unit: new Set(),
+    selected: new Set(), sizes: new Map(), busy: false,
+  };
+  let visible = []; // [{key,label,papers}]
+
+  const fmtSize = b => b >= 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
+  const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+  const OPEN = icon('<path d="M15 3h6v6M10 14 21 3M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/>');
+
+  /* ---------- data ---------- */
+  function groupPapers(files) {
+    const map = new Map();
+    for (const f of files) {
+      const key = `${f.y}|${f.s}|${f.sub}|${f.u}${f.v}`;
+      let p = map.get(key);
+      if (!p) {
+        p = {key, subject: f.sub, year: f.y, series: f.s, unit: f.u, variant: f.v, QP: null, MS: null};
+        p.hay = `${f.sub} ${SUBJECT_ALIAS[f.sub] || ''} ${f.y} ${f.s} ${SERIES_FULL[f.s]} u${f.u}${f.v} unit ${f.u}`.toLowerCase();
+        map.set(key, p);
+      }
+      p[f.t] = {path: f.p, bytes: f.b};
+      state.sizes.set(f.p, f.b);
+    }
+    return [...map.values()].sort((a, b) =>
+      b.year - a.year || SERIES_ORDER[b.series] - SERIES_ORDER[a.series] ||
+      SUBJECT_ORDER.indexOf(a.subject) - SUBJECT_ORDER.indexOf(b.subject) ||
+      a.unit - b.unit || a.variant.localeCompare(b.variant));
+  }
+
+  const matches = p => {
+    const s = state;
+    if (s.subject.size && !s.subject.has(p.subject)) return false;
+    if (s.year.size && !s.year.has(p.year)) return false;
+    if (s.series.size && !s.series.has(p.series)) return false;
+    if (s.unit.size && !s.unit.has(p.unit)) return false;
+    if (!s.variants && p.variant) return false;
+    if (s.type !== 'both' && !p[s.type]) return false;
+    if (s.q) { for (const t of s.q.split(/\s+/)) if (t && !p.hay.includes(t)) return false; }
+    return true;
+  };
+  const typesShown = () => state.type === 'both' ? ['QP', 'MS'] : [state.type];
+  const pathsOf = p => typesShown().map(t => p[t] && p[t].path).filter(Boolean);
+
+  /* ---------- filters UI ---------- */
+  function buildChips(el, values, set, render) {
+    el.innerHTML = '';
+    for (const v of values) {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'chip' + (render.mono ? ' mono' : '');
+      b.setAttribute('aria-pressed', 'false'); b.dataset.v = v;
+      b.innerHTML = render.html(v);
+      b.addEventListener('click', () => {
+        set.has(v) ? set.delete(v) : set.add(v);
+        b.setAttribute('aria-pressed', String(set.has(v)));
+        update();
+      });
+      el.appendChild(b);
+    }
+  }
+  function syncChips() {
+    for (const [id, set] of [['fSubject', state.subject], ['fYear', state.year], ['fSeries', state.series], ['fUnit', state.unit]]) {
+      $(id).querySelectorAll('.chip').forEach(b => {
+        const v = id === 'fYear' || id === 'fUnit' ? Number(b.dataset.v) : b.dataset.v;
+        b.setAttribute('aria-pressed', String(set.has(v)));
+      });
+    }
+    $('fType').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === state.type)));
+  }
+  const activeFilters = () => state.subject.size + state.year.size + state.series.size + state.unit.size +
+    (state.type !== 'both') + (!state.variants) + (state.q ? 1 : 0);
+
+  /* ---------- render ---------- */
+  function render() {
+    const groups = new Map();
+    for (const p of state.papers) {
+      if (!matches(p)) continue;
+      const k = `${p.year}|${p.series}`;
+      if (!groups.has(k)) groups.set(k, {key: k, label: `${SERIES_FULL[p.series]} ${p.year}`, papers: []});
+      groups.get(k).papers.push(p);
+    }
+    visible = [...groups.values()];
+    const total = visible.reduce((n, g) => n + g.papers.length, 0);
+    const list = $('list');
+    list.setAttribute('aria-busy', 'false');
+
+    if (!total) {
+      list.innerHTML = `<div class="state"><h3>No papers match</h3><p>Loosen a filter or check the spelling.</p>
+        <button class="btn" id="emptyReset" type="button">Reset filters</button></div>`;
+      $('emptyReset').onclick = resetFilters;
+    } else {
+      list.innerHTML = visible.map(g => {
+        const ps = g.papers.flatMap(pathsOf);
+        const allSel = ps.length && ps.every(x => state.selected.has(x));
+        const some = ps.some(x => state.selected.has(x));
+        return `<div class="ghead"><label class="hit" style="min-height:32px;min-width:32px;margin-left:-4px">
+            <input type="checkbox" data-g="${g.key}" ${allSel ? 'checked' : ''} aria-label="Select all in ${g.label}" ${some && !allSel ? 'data-ind="1"' : ''}></label>
+            <strong>${g.label}</strong><small>${g.papers.length} paper${g.papers.length > 1 ? 's' : ''}</small></div>` +
+          g.papers.map(rowHtml).join('');
+      }).join('');
+      list.querySelectorAll('input[data-ind]').forEach(i => i.indeterminate = true);
+    }
+    const sel = $('count');
+    sel.innerHTML = `${total} paper${total === 1 ? '' : 's'} shown <span>of ${state.papers.length}</span>`;
+    $('reset').hidden = !activeFilters();
+    $('ftl').textContent = activeFilters() ? `Filters (${activeFilters()} active)` : 'Filters';
+    $('selAll').disabled = !total || state.busy;
+    renderDock();
+  }
+
+  function rowHtml(p) {
+    const paths = pathsOf(p);
+    const all = paths.length && paths.every(x => state.selected.has(x));
+    const some = paths.some(x => state.selected.has(x));
+    const cell = t => {
+      const f = p[t];
+      const cls = t.toLowerCase();
+      if (!f) return `<div class="cell none ${cls}" aria-label="${t} not available">–</div>`;
+      const off = state.type !== 'both' && state.type !== t;
+      const name = `${p.subject} ${p.year} ${SERIES_FULL[p.series]} Unit ${p.unit}${p.variant} ${t === 'QP' ? 'question paper' : 'mark scheme'}`;
+      return `<div class="cell ${cls}${off ? ' off' : ''}">
+        <label><input type="checkbox" data-p="${f.path}" ${state.selected.has(f.path) ? 'checked' : ''} ${off ? 'disabled' : ''} aria-label="${name}">
+          <span class="kind">${t}</span><span class="size">${fmtSize(f.bytes)}</span></label>
+        <a href="${encodeURI(f.path)}" target="_blank" rel="noopener" aria-label="Open ${name} in new tab" title="Open PDF">${OPEN}</a></div>`;
+    };
+    return `<div class="row${all ? ' sel' : ''}">
+      <label class="hit"><input type="checkbox" data-r="${p.key}" ${all ? 'checked' : ''} ${some && !all ? 'data-ind="1"' : ''}
+        aria-label="Select ${p.subject} ${p.year} ${SERIES_FULL[p.series]} Unit ${p.unit}${p.variant}"></label>
+      <div class="title"><span class="dot" style="--c:${SUBJECT_COLOR[p.subject]}"></span><b>${p.subject}</b>
+        <span class="unit">Unit ${p.unit}</span>${p.variant ? `<span class="tag" title="${p.variant === 'A' ? 'Alternative' : 'Resit'} paper">${p.variant}</span>` : ''}</div>
+      ${cell('QP')}${cell('MS')}</div>`;
+  }
+
+  function renderDock() {
+    const n = state.selected.size;
+    const dock = $('dock');
+    dock.classList.toggle('on', n > 0 || state.busy);
+    $('selNone').disabled = !n || state.busy;
+    if (!n) return;
+    let bytes = 0; state.selected.forEach(p => bytes += state.sizes.get(p) || 0);
+    $('dN').textContent = `${n} file${n === 1 ? '' : 's'} selected`;
+    $('dS').textContent = `≈ ${fmtSize(bytes)}` + (bytes > WARN_BYTES ? ' · large, may be slow on phones' : '');
+    $('dGo').disabled = state.busy; $('dClear').disabled = state.busy; $('layout').disabled = state.busy;
+  }
+
+  /* ---------- selection ---------- */
+  function setMany(paths, on) { paths.forEach(p => on ? state.selected.add(p) : state.selected.delete(p)); render(); }
+
+  $('list').addEventListener('change', e => {
+    const t = e.target; if (!(t instanceof HTMLInputElement)) return;
+    if (t.dataset.p) { t.checked ? state.selected.add(t.dataset.p) : state.selected.delete(t.dataset.p); render(); }
+    else if (t.dataset.r) { const p = state.papers.find(x => x.key === t.dataset.r); setMany(pathsOf(p), t.checked); }
+    else if (t.dataset.g) { const g = visible.find(x => x.key === t.dataset.g); setMany(g.papers.flatMap(pathsOf), t.checked); }
+  });
+  $('selAll').onclick = () => setMany(visible.flatMap(g => g.papers.flatMap(pathsOf)), true);
+  const clearSel = () => { state.selected.clear(); $('msg').hidden = true; render(); };
+  $('selNone').onclick = clearSel; $('dClear').onclick = clearSel;
+
+  /* ---------- filter wiring ---------- */
+  function update() { syncChips(); $('searchBox').classList.toggle('has', !!$('q').value); render(); }
+  function resetFilters() {
+    state.subject.clear(); state.year.clear(); state.series.clear(); state.unit.clear();
+    state.type = 'both'; state.variants = true; state.q = ''; $('q').value = ''; $('fVar').checked = true; update();
+  }
+  $('q').addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); update(); });
+  $('qx').onclick = () => { $('q').value = ''; state.q = ''; update(); $('q').focus(); };
+  $('fType').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.type = b.dataset.v; update(); } });
+  $('fVar').onchange = e => { state.variants = e.target.checked; update(); };
+  $('reset').onclick = resetFilters;
+  $('ft').onclick = () => { const o = $('filters').classList.toggle('open'); $('ft').setAttribute('aria-expanded', String(o)); };
+
+  /* ---------- zip ---------- */
+  function zipPath(path, layout) {
+    const [year, series, subject, file] = path.split('/');
+    return layout === 'flat' ? file : layout === 'year' ? `${year}/${series}/${file}` : `${subject}/${year}/${series}/${file}`;
+  }
+  async function download() {
+    if (state.busy || !state.selected.size) return;
+    if (typeof JSZip === 'undefined') return showMsg('ZIP library failed to load. Check your connection and reload.');
+    const paths = [...state.selected].sort();
+    const layout = $('layout').value;
+    const zip = new JSZip(), failed = [];
+    let done = 0;
+    state.busy = true; $('msg').hidden = true; $('prog').hidden = false; $('prog').value = 0;
+    $('dGo').querySelector('span').textContent = 'Fetching…';
+    render();
+    const progress = (txt, v) => { $('dS').textContent = txt; $('prog').value = v; };
+    progress(`Fetching 0 / ${paths.length}`, 0);
+
+    let next = 0;
+    const worker = async () => {
+      while (next < paths.length) {
+        const path = paths[next++];
+        try {
+          const r = await fetch(encodeURI(path));
+          if (!r.ok) throw new Error(r.status);
+          zip.file(zipPath(path, layout), await r.arrayBuffer(), {binary: true});
+        } catch (_) { failed.push(path.split('/').pop()); }
+        done++; progress(`Fetching ${done} / ${paths.length}`, done / paths.length * 0.8);
+      }
+    };
+    try {
+      await Promise.all(Array.from({length: Math.min(FETCH_POOL, paths.length)}, worker));
+      if (failed.length === paths.length) throw new Error('none');
+      const blob = await zip.generateAsync({type: 'blob', compression: 'STORE'},
+        m => progress(`Building ZIP ${Math.round(m.percent)}%`, 0.8 + m.percent / 500));
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `t-papers-${paths.length - failed.length}-files.zip`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+      if (failed.length) showMsg(`${failed.length} file(s) could not be fetched and were skipped: ${failed.slice(0, 5).join(', ')}${failed.length > 5 ? '…' : ''}`);
+    } catch (_) {
+      showMsg('Download failed. Check your connection and try again.');
+    } finally {
+      state.busy = false; $('prog').hidden = true;
+      $('dGo').querySelector('span').textContent = 'Download ZIP';
+      render();
+    }
+  }
+  function showMsg(t) { const m = $('msg'); m.textContent = t; m.hidden = false; }
+  $('dGo').onclick = download;
+
+  /* ---------- boot ---------- */
+  fetch('manifest.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(({files}) => {
+    state.papers = groupPapers(files);
+    const uniq = (k, sortFn) => [...new Set(files.map(f => f[k]))].sort(sortFn);
+    const years = uniq('y', (a, b) => b - a);
+    $('range').textContent = `${Math.min(...years)}–${Math.max(...years)}`;
+    buildChips($('fSubject'), SUBJECT_ORDER.filter(s => files.some(f => f.sub === s)), state.subject,
+      {html: v => `<span class="dot" style="--c:${SUBJECT_COLOR[v]}"></span>${v}`});
+    buildChips($('fYear'), years, state.year, {html: v => v, mono: true});
+    buildChips($('fSeries'), uniq('s', (a, b) => SERIES_ORDER[a] - SERIES_ORDER[b]), state.series, {html: v => SERIES_FULL[v]});
+    buildChips($('fUnit'), uniq('u', (a, b) => a - b), state.unit, {html: v => 'Unit ' + v});
+    update();
+  }).catch(() => {
+    $('list').setAttribute('aria-busy', 'false');
+    $('list').innerHTML = `<div class="state"><h3>Could not load the paper list</h3>
+      <p>Open this page from the published site (or a local web server), not directly from the file.</p></div>`;
+  });
+})();
+</script>
+</body>
+</html>
