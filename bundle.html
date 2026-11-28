@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bundles · T-Papers</title>
+<meta name="description" content="Download Edexcel IAL past papers bundled by question type or by topic, with an index of the exact pages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
+<style>
+.controls{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:flex-end}
+.check{display:inline-flex;align-items:center;gap:8px;min-height:38px;cursor:pointer;font-weight:500;font-size:.9375rem}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent);margin:0;cursor:pointer}
+section.sec{margin-top:28px}
+section.sec>h2{margin:0 0 4px;font-size:1.25rem}
+section.sec>p{margin:0 0 12px;color:var(--muted);max-width:64ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;border-top:4px solid var(--c)}
+.card h3{margin:0;font-size:1rem;line-height:1.25}
+.card .facts{display:flex;flex-wrap:wrap;gap:2px 14px;color:var(--muted);font-size:.875rem}
+.card .facts b{color:var(--ink);font-family:var(--mono);font-weight:500}
+.card .btn{margin-top:auto;justify-content:center}
+.card.zero{opacity:.55}
+.status{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:0 12px 12px;pointer-events:none;transform:translateY(110%);transition:transform .25s ease}
+.status.on{transform:none}
+.status .in{pointer-events:auto;max-width:1040px;margin:0 auto;background:var(--ink);color:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 10px 30px rgba(26,31,30,.35)}
+.status progress{width:100%;height:8px;margin-top:8px;accent-color:#6FD6BE}
+.status.err .in{background:#5A1A16}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav id="nav"></nav>
+  <header class="page">
+    <h1>Bundles</h1>
+    <p>One ZIP per question type or topic. Each ZIP holds the papers that contain them plus an <b>INDEX.txt</b> listing the exact page of every matching question.</p>
+  </header>
+
+  <section class="panel controls" aria-label="Filters">
+    <div class="group"><h2>Subject</h2><div class="chips" id="subjects" role="group" aria-label="Subject"></div></div>
+    <div class="group"><h2><label for="unit">Unit</label></h2><select class="sel" id="unit"></select></div>
+    <div class="group"><h2>Include</h2><label class="check"><input type="checkbox" id="ms" checked> Mark schemes</label></div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-type">
+    <h2 id="h-type">By question type</h2>
+    <p>Practise one skill at a time, such as every 12-mark evaluation question or every calculation.</p>
+    <div class="grid" id="types"></div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-topic">
+    <h2 id="h-topic">By topic</h2>
+    <p>Everything on one topic across all years. Questions matched by keywords; unclassified ones are not bundled.</p>
+    <div class="grid" id="topics"></div>
+  </section>
+</div>
+
+<div class="status" id="status" role="status" aria-live="polite"><div class="in"><span id="stxt"></span><progress id="prog" max="1" value="0"></progress></div></div>
+
+<script src="assets/common.js"></script>
+<script>
+const el = id => document.getElementById(id);
+const S = {sub: SUBJECTS[0], unit: 'all', ms: true, busy: false};
+const FETCH_POOL = 6, WARN_BYTES = 400 * 1024 * 1024;
+let QS = [], FILES = new Map();
+
+const fmtSize = b => b >= 1048576 ? (b / 1048576).toFixed(b >= 1.05e8 ? 0 : 1) + ' MB' : Math.round(b / 1024) + ' KB';
+const paperKey = q => `${q.sub}|${q.y}|${q.s}|${q.u}|${q.v}`;
+
+function scoped() { return QS.filter(q => q.sub === S.sub && (S.unit === 'all' || String(q.u) === S.unit)); }
+
+function summarise(qs) {
+  const papers = new Map();
+  for (const q of qs) {
+    const k = paperKey(q);
+    if (!papers.has(k)) papers.set(k, []);
+    papers.get(k).push(q);
+  }
+  let bytes = 0, files = 0;
+  for (const k of papers.keys()) {
+    for (const t of S.ms ? ['QP', 'MS'] : ['QP']) { const f = FILES.get(`${k}|${t}`); if (f) { bytes += f.b; files++; } }
+  }
+  return {papers, bytes, files, marks: qs.reduce((a, q) => a + q.marks, 0)};
+}
+
+function card(id, title, qs) {
+  const s = summarise(qs);
+  const dis = !qs.length || S.busy;
+  return `<div class="card${qs.length ? '' : ' zero'}" style="--c:${SUBJECT_COLOR[S.sub]}">
+    <h3>${esc(title)}</h3>
+    <div class="facts"><span><b>${qs.length}</b> questions</span><span><b>${s.marks}</b> marks</span><span><b>${s.papers.size}</b> papers</span><span><b>${fmtSize(s.bytes)}</b></span></div>
+    <button type="button" class="btn primary" data-b="${esc(id)}"${dis ? ' disabled' : ''}>Download ZIP</button>
+  </div>`;
+}
+
+function render() {
+  el('subjects').innerHTML = SUBJECTS.map(s =>
+    `<button type="button" class="chip" data-s="${s}" aria-pressed="${s === S.sub}"><span class="dot" style="--c:${SUBJECT_COLOR[s]}"></span>${s}</button>`).join('');
+  const units = [...new Set(QS.filter(q => q.sub === S.sub).map(q => q.u))].sort();
+  el('unit').innerHTML = '<option value="all">All units</option>' + units.map(u => `<option value="${u}">Unit ${u}</option>`).join('');
+  el('unit').value = S.unit;
+  const rows = scoped();
+  const types = Object.keys(QTYPE_LABELS).filter(k => rows.some(q => q.type === k));
+  el('types').innerHTML = types.map(k => card('type:' + k, QTYPE_LABELS[k], rows.filter(q => q.type === k))).join('');
+  const topics = [...new Set(QS.filter(q => q.sub === S.sub).flatMap(q => q.topics))];
+  el('topics').innerHTML = topics
+    .map(n => [n, rows.filter(q => q.topics.includes(n))])
+    .sort((a, b) => b[1].length - a[1].length)
+    .map(([n, qs]) => card('topic:' + n, n, qs)).join('');
+}
+
+function groupRows(id) {
+  const [kind, name] = [id.slice(0, id.indexOf(':')), id.slice(id.indexOf(':') + 1)];
+  return scoped().filter(q => kind === 'type' ? q.type === name : q.topics.includes(name));
+}
+
+function indexText(title, qs) {
+  const s = summarise(qs);
+  const lines = [`T-Papers bundle: ${title}`, `${S.sub}${S.unit === 'all' ? '' : ', Unit ' + S.unit} · ${qs.length} questions · ${s.marks} marks`,
+    'Page numbers refer to the question paper PDF. Questions are matched automatically, so check the paper.', ''];
+  const keys = [...s.papers.keys()].sort((a, b) => {
+    const [x, y] = [s.papers.get(a)[0], s.papers.get(b)[0]];
+    return y.y - x.y || y.u - x.u || x.s.localeCompare(y.s);
+  });
+  for (const k of keys) {
+    const rows = s.papers.get(k).sort((a, b) => a.page - b.page);
+    lines.push(`${paperLabel(rows[0])}  (${FILES.get(k + '|QP')?.p.split('/').pop() || 'paper'})`);
+    for (const q of rows) {
+      const txt = q.text.length > 110 ? q.text.slice(0, 110).trimEnd() + '…' : q.text;
+      lines.push(`  p.${String(q.page).padStart(2)}  ${qLabel(q).padEnd(7)} ${String(q.marks).padStart(2)}m  ${txt}`);
+    }
+    lines.push('');
+  }
+  return lines.join('\n');
+}
+
+function say(text, v, err) {
+  el('status').classList.add('on'); el('status').classList.toggle('err', !!err);
+  el('stxt').textContent = text; el('prog').hidden = v == null; if (v != null) el('prog').value = v;
+}
+
+async function build(id) {
+  if (S.busy) return;
+  if (typeof JSZip === 'undefined') return say('ZIP library failed to load. Check your connection and reload.', null, true);
+  const qs = groupRows(id);
+  const s = summarise(qs);
+  if (!s.files) return;
+  if (s.bytes > WARN_BYTES && !confirm(`This ZIP is about ${fmtSize(s.bytes)}. Continue?`)) return;
+  const title = id.slice(id.indexOf(':') + 1);
+  const slug = title.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').toLowerCase();
+  const list = [];
+  for (const k of s.papers.keys()) for (const t of S.ms ? ['QP', 'MS'] : ['QP']) { const f = FILES.get(`${k}|${t}`); if (f) list.push(f.p); }
+  const zip = new JSZip(), root = zip.folder(`${S.sub}-${slug}`), failed = [];
+  let done = 0, next = 0;
+  S.busy = true; render(); say(`Fetching 0 / ${list.length}`, 0);
+  const worker = async () => {
+    while (next < list.length) {
+      const p = list[next++];
+      try {
+        const r = await fetch(encodeURI(p));
+        if (!r.ok) throw new Error(r.status);
+        const [y, se, , file] = p.split('/');
+        root.file(`${y}-${se}/${file}`, await r.arrayBuffer(), {binary: true});
+      } catch (_) { failed.push(p.split('/').pop()); }
+      done++; say(`Fetching ${done} / ${list.length}`, done / list.length * 0.85);
+    }
+  };
+  try {
+    await Promise.all(Array.from({length: Math.min(FETCH_POOL, list.length)}, worker));
+    if (failed.length === list.length) throw new Error('none fetched');
+    root.file('INDEX.txt', indexText(title, qs));
+    const blob = await zip.generateAsync({type: 'blob', compression: 'STORE'}, m => say(`Building ZIP ${Math.round(m.percent)}%`, 0.85 + m.percent / 700));
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `t-papers-${S.sub.toLowerCase()}-${slug}.zip`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    say(failed.length ? `Done, but ${failed.length} file(s) were skipped: ${failed.slice(0, 4).join(', ')}` : `Downloaded ${list.length} files plus INDEX.txt.`, null, !!failed.length);
+  } catch (_) {
+    say('Download failed. Check your connection and try again.', null, true);
+  } finally {
+    S.busy = false; render();
+    setTimeout(() => el('status').classList.remove('on'), 6000);
+  }
+}
+
+document.addEventListener('click', e => {
+  const s = e.target.closest('[data-s]'), b = e.target.closest('[data-b]');
+  if (s) { S.sub = s.dataset.s; S.unit = 'all'; render(); }
+  else if (b) build(b.dataset.b);
+});
+el('unit').addEventListener('change', e => { S.unit = e.target.value; render(); });
+el('ms').addEventListener('change', e => { S.ms = e.target.checked; render(); });
+
+Promise.all([getJSON('questions.json'), getJSON('manifest.json')]).then(([q, man]) => {
+  QS = q;
+  const h = decodeURIComponent(location.hash.slice(1)).split('/');
+  if (SUBJECTS.includes(h[0])) S.sub = h[0];
+  for (const f of man.files) FILES.set(`${f.sub}|${f.y}|${f.s}|${f.u}|${f.v}|${f.t}`, f);
+  render();
+  const h2 = decodeURIComponent(location.hash.slice(1)).split('/')[1];
+  const c = h2 && [...document.querySelectorAll('[data-b]')].find(b => b.dataset.b === 'topic:' + h2);
+  if (c) { c.closest('.card').style.outline = '3px solid var(--accent)'; c.closest('.card').scrollIntoView({block: 'center'}); }
+}).catch(err => {
+  el('types').innerHTML = `<div class="state"><h3>Could not load data</h3>${esc(err.message)}</div>`;
+});
+</script>
+</body>
+</html>

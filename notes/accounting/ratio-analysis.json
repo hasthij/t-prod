@@ -1,0 +1,91 @@
+{
+ "title": "Ratio analysis",
+ "explain": [
+  "A ratio compares two figures from the accounts so that you can judge performance without being distracted by size. A profit of 10,000 looks good for a small stall but poor for a supermarket. As a percentage of sales it tells you much more.",
+  "Ratios are grouped by question. Profitability: how much profit is earned? Liquidity: can the business pay its short-term bills? Efficiency: how quickly does it turn stock into sales and collect cash from customers? Gearing and interest cover: how much does it rely on borrowing and can it afford the interest?",
+  "A single ratio means little on its own. Compare it with previous years, with competitors and with the industry. If a bakery's gross margin falls from 40 per cent to 35 per cent, ask why: higher flour cost, price cuts or waste?",
+  "Always state the formula, show the figures, give the result and add a judgement. Ratios use historic figures and need non-financial information too."
+ ],
+ "key": [
+  "Profitability: gross profit margin, operating profit margin, return on capital employed (ROCE).",
+  "Liquidity: current ratio and acid test (quick ratio).",
+  "Efficiency: inventory days, receivable days and payable days.",
+  "Gearing = non-current liabilities / capital employed; interest cover measures how easily interest is paid.",
+  "Capital employed = equity + non-current liabilities (or total assets - current liabilities).",
+  "Interpret against past years, competitors and industry; suggest causes and actions.",
+  "Liquidity ratios of about 2:1 (current) and 1:1 (acid test) are only guidelines; they depend on the industry.",
+  "Shareholder ratios: earnings per share, dividend per share, dividend yield, price/earnings ratio."
+ ],
+ "terms": [
+  {
+   "t": "Gross profit margin",
+   "d": "Gross profit as a percentage of revenue."
+  },
+  {
+   "t": "ROCE",
+   "d": "Return on capital employed: operating profit as a percentage of capital employed."
+  },
+  {
+   "t": "Current ratio",
+   "d": "Current assets divided by current liabilities; a measure of liquidity."
+  },
+  {
+   "t": "Acid test ratio",
+   "d": "Current assets without inventory divided by current liabilities."
+  },
+  {
+   "t": "Gearing",
+   "d": "The proportion of capital employed that is financed by long-term borrowing."
+  },
+  {
+   "t": "Interest cover",
+   "d": "How many times operating profit covers the interest payable."
+  }
+ ],
+ "formulas": [
+  "Gross profit margin = gross profit / revenue x 100",
+  "Operating profit margin = operating profit / revenue x 100",
+  "ROCE = operating profit / capital employed x 100",
+  "Current ratio = current assets : current liabilities",
+  "Acid test = (current assets - inventory) : current liabilities",
+  "Inventory days = average inventory / cost of sales x 365",
+  "Receivable days = trade receivables / credit sales x 365",
+  "Payable days = trade payables / credit purchases x 365",
+  "Gearing = non-current liabilities / (equity + non-current liabilities) x 100",
+  "Interest cover = operating profit / interest"
+ ],
+ "example": {
+  "title": "Calculating ratios for a trading business",
+  "steps": [
+   "Revenue 500,000; cost of sales 300,000; operating profit 60,000; interest 5,000. Inventory 40,000; current assets 120,000; current liabilities 60,000; equity 250,000; non-current liabilities 50,000; credit sales 400,000; trade receivables 50,000.",
+   "Gross profit = 500,000 - 300,000 = 200,000. Gross margin = 200,000 / 500,000 x 100 = 40 per cent. Operating margin = 60,000 / 500,000 x 100 = 12 per cent.",
+   "Capital employed = 250,000 + 50,000 = 300,000. ROCE = 60,000 / 300,000 x 100 = 20 per cent.",
+   "Current ratio = 120,000 / 60,000 = 2.0 : 1. Acid test = (120,000 - 40,000) / 60,000 = 1.33 : 1.",
+   "Inventory days = 40,000 / 300,000 x 365 = 48.7 days (using closing inventory as the average).",
+   "Receivable days = 50,000 / 400,000 x 365 = 45.6 days.",
+   "Gearing = 50,000 / 300,000 x 100 = 16.7 per cent. Interest cover = 60,000 / 5,000 = 12 times.",
+   "Judgement: strong profitability and low gearing, with comfortable liquidity. Receivable days are high if credit terms are 30 days, so credit control may need attention."
+  ]
+ },
+ "eval": [
+  "Ratios are historic and may be manipulated, for example by window dressing the year end figures.",
+  "Need non-financial information (market conditions, management quality) as well.",
+  "Comparisons are only useful if businesses use the same accounting policies and similar year ends.",
+  "A good ratio in one area can hide a problem elsewhere, so look at the group as a whole."
+ ],
+ "check": [
+  {
+   "q": "Current assets are 90,000, inventory 30,000 and current liabilities 40,000. What is the acid test ratio?",
+   "a": "(90,000 - 30,000) / 40,000 = 1.5 : 1."
+  },
+  {
+   "q": "Operating profit 24,000 and interest 4,000. What is interest cover?",
+   "a": "24,000 / 4,000 = 6 times."
+  },
+  {
+   "q": "Why does a falling gross margin need explaining?",
+   "a": "It can be caused by lower prices, higher costs of goods, wastage or changes in product mix. Each has a different remedy."
+  }
+ ],
+ "trap": "State the formula, the figures, the result and a judgement."
+}

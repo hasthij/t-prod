@@ -1,0 +1,78 @@
+{
+ "title": "Growth and integration",
+ "key": [
+  "Organic (internal) growth comes from selling more using the firm's own resources; inorganic (external) growth comes from mergers and takeovers.",
+  "A merger joins two firms by agreement; a takeover is when one firm buys control of another, which may be hostile.",
+  "Horizontal integration: same stage of production and industry. Vertical: along the supply chain (forward towards customers, backward towards suppliers). Conglomerate: different industries.",
+  "Benefits: economies of scale, higher market share, spreading risk and access to new markets or technology.",
+  "Risks: diseconomies of scale, culture clash, debt from the purchase and job losses.",
+  "Franchising, strategic alliances and joint ventures are other ways to grow.",
+  "Growth is not always the aim: some owners prefer a small, controllable firm.",
+  "Greiner's model suggests firms face a crisis at each growth stage, needing a change in management."
+ ],
+ "formulas": [
+  "Market share = firm sales / total market sales x 100",
+  "Growth rate = (new sales - old sales) / old sales x 100"
+ ],
+ "eval": [
+  "Many mergers fail to deliver promised synergies because of culture clashes and overpaying.",
+  "Organic growth is slower but lower risk and easier to control.",
+  "Vertical integration secures supply but reduces flexibility if suppliers become uncompetitive.",
+  "The right route depends on available finance, speed required and the competition authorities, who may block deals that reduce competition."
+ ],
+ "trap": "Name the type of integration and give the specific reason from the case, such as securing supply or removing a rival.",
+ "explain": [
+  "Growth means a firm gets bigger in sales, market share or profit. A firm can grow slowly on its own (organic) or fast by joining with another firm (inorganic).",
+  "Organic growth is like a cafe opening a second shop using its own profits. It is steady and safe. Inorganic growth is like Facebook buying Instagram: faster, but costly and risky if the two do not fit.",
+  "Integration describes who you join with. A supermarket buying another supermarket is horizontal. A supermarket buying a farm is vertical backward. A supermarket buying an insurance firm is conglomerate.",
+  "Bigger firms can spread costs and sell more, but they can also become hard to manage."
+ ],
+ "terms": [
+  {
+   "t": "Organic growth",
+   "d": "Growth using the firm's own resources, such as opening new shops from profit."
+  },
+  {
+   "t": "Merger",
+   "d": "Two firms agree to join together to form one business."
+  },
+  {
+   "t": "Takeover",
+   "d": "One company buys enough shares to control another."
+  },
+  {
+   "t": "Economies of scale",
+   "d": "Falling average costs as a firm produces more."
+  },
+  {
+   "t": "Diseconomies of scale",
+   "d": "Rising average costs because a firm has become too large to manage well."
+  }
+ ],
+ "example": {
+  "title": "Two regional supermarkets merge",
+  "steps": [
+   "Facts: Firm A has 12% of the regional market and Firm B has 8%. Combined share = 12 + 8 = 20%.",
+   "Type: this is horizontal integration, as both operate at the same stage in the same industry.",
+   "Benefits: bulk buying cuts supplier prices, and the firms estimate savings of 2 million pounds a year by closing duplicated head offices.",
+   "Costs: the deal costs 30 million pounds, financed by debt, so interest payments rise.",
+   "Payback of the saving alone: 30 / 2 = 15 years, which is long.",
+   "Risks: staff cultures differ, some shops overlap and the competition authority may investigate a 20% share.",
+   "Judgement: the merger gains scale but depends on the savings being achieved. If the debt is high or cultures clash, organic growth with new stores may be safer."
+  ]
+ },
+ "check": [
+  {
+   "q": "What type of integration is a bakery buying a flour mill?",
+   "a": "Vertical integration, specifically backward integration."
+  },
+  {
+   "q": "Give one reason why mergers fail.",
+   "a": "Culture clash, overpaying, or failing to achieve the expected cost savings."
+  },
+  {
+   "q": "Why is organic growth lower risk?",
+   "a": "It uses existing resources and grows step by step, so there is less debt and less disruption."
+  }
+ ]
+}

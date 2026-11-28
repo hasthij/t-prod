@@ -1,0 +1,86 @@
+{
+ "title": "Partnerships",
+ "explain": [
+  "A partnership is a business owned by two or more people who share profits and responsibility. Think of three friends running a bakery together. They need to agree how to split the profit, how much each puts in and how much each can take out.",
+  "The rules are in the partnership agreement. If there is no agreement, the Partnership Act 1890 says profits are shared equally and there is no interest on capital, no salaries and no interest on drawings, but loans from partners earn 5 per cent interest.",
+  "Each year the profit is shared in an appropriation account. First come items like salaries and interest on capital, then what is left is divided in the profit-sharing ratio. Each partner has a capital account for money put in and a current account for profit shares and drawings.",
+  "If a new partner joins or one leaves, the business is worth more than its book value because of goodwill. Goodwill is adjusted between the partners so that the partners who give up profit share are compensated fairly."
+ ],
+ "key": [
+  "The partnership agreement sets profit-sharing ratio, interest on capital, salaries and interest on drawings.",
+  "Without an agreement: equal shares, no salaries, no interest on capital or drawings, 5 per cent interest on partner loans.",
+  "The appropriation account distributes profit; interest on drawings is added to the profit available.",
+  "Capital accounts (fixed) record money introduced; current accounts record profit share, salary, interest and drawings.",
+  "Admission or retirement requires goodwill valuation and adjustment between partners (often through the current or capital accounts).",
+  "Partners have unlimited liability for the debts of the firm.",
+  "A partner's loan to the firm is a liability, not capital; it earns interest, which is an expense.",
+  "Changes in profit-sharing ratio also need a goodwill adjustment."
+ ],
+ "terms": [
+  {
+   "t": "Profit-sharing ratio",
+   "d": "The agreed proportions in which the partners share profit and loss."
+  },
+  {
+   "t": "Appropriation account",
+   "d": "The account that shows how profit is shared between partners."
+  },
+  {
+   "t": "Current account",
+   "d": "A partner's account for profit share, salary, interest and drawings."
+  },
+  {
+   "t": "Goodwill",
+   "d": "The value of a business above the value of its net assets, from reputation and customers."
+  },
+  {
+   "t": "Unlimited liability",
+   "d": "Partners can be made to pay the firm's debts from their personal assets."
+  },
+  {
+   "t": "Drawings",
+   "d": "Money or goods taken out by a partner for personal use."
+  }
+ ],
+ "formulas": [
+  "Profit available = net profit + interest on drawings",
+  "Residual profit = profit available - salaries - interest on capital",
+  "Profit share = residual profit x partner's ratio",
+  "Partner's total = interest on capital + salary + profit share - interest on drawings",
+  "Goodwill adjustment for a partner = goodwill x (old share - new share)"
+ ],
+ "example": {
+  "title": "Partners A and B, then C joins",
+  "steps": [
+   "Net profit is 50,000. Capitals: A 40,000, B 20,000. Interest on capital 5 per cent: A 2,000, B 1,000. B has a salary of 10,000. Interest on drawings: A 600, B 400. Profit ratio A:B = 3:2.",
+   "Profit available = 50,000 + interest on drawings 1,000 = 51,000.",
+   "Less interest on capital 3,000 and salary 10,000 = residual profit 38,000.",
+   "Shares of residual: A = 38,000 x 3/5 = 22,800; B = 38,000 x 2/5 = 15,200.",
+   "A's total = 2,000 + 22,800 - 600 = 24,200. B's total = 1,000 + 10,000 + 15,200 - 400 = 25,800.",
+   "Check: 24,200 + 25,800 = 50,000, equal to net profit.",
+   "C is admitted. Goodwill is 30,000. New ratio A:B:C = 2:2:1. A is credited 30,000 x 3/5 = 18,000 and debited 30,000 x 2/5 = 12,000, net +6,000. B is credited 12,000 and debited 12,000, net 0. C is debited 30,000 x 1/5 = 6,000.",
+   "Total adjustments = +6,000 + 0 - 6,000 = 0. A gains because A gave up a share of profit to C."
+  ]
+ },
+ "eval": [
+  "Disputes arise from unequal contributions of capital, time or skill unless the agreement is clear.",
+  "Goodwill is subjective and can be hard to value, so partners may disagree.",
+  "Unlimited liability means one partner's mistake can put everyone's personal assets at risk.",
+  "Partnerships are easy to set up and share skills, but raising large amounts of capital is harder than for a company."
+ ],
+ "check": [
+  {
+   "q": "There is no partnership agreement. How is profit shared and is interest paid on capital?",
+   "a": "Profit is shared equally and no interest is paid on capital."
+  },
+  {
+   "q": "Why is interest on drawings added to profit available?",
+   "a": "It is charged to the partners, so the business has more profit to share. It is deducted from each partner's current account."
+  },
+  {
+   "q": "Why is goodwill brought in when a new partner joins?",
+   "a": "Because existing partners built up the value of the firm, so they should be compensated for giving up part of their profit share."
+  }
+ ],
+ "trap": "Interest on drawings is added to profit available, not deducted."
+}

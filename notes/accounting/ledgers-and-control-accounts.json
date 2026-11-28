@@ -1,0 +1,87 @@
+{
+ "title": "Ledgers and control accounts",
+ "explain": [
+  "Double entry is the basic bookkeeping system: every transaction has two effects, so one account is debited and another credited. If a shop buys goods for cash, stock goes up and cash goes down. The books are kept in ledgers: sales ledger for customers, purchases ledger for suppliers and the general ledger for everything else.",
+  "At intervals a trial balance lists all the balances. If the debit and credit totals agree, the arithmetic is probably right, but some errors do not affect the totals, so a matching trial balance is not proof that the books are right.",
+  "A control account is a summary account for a whole ledger, for example total receivables. Its balance should match the list of individual customer balances. If not, there is an error to find. Because different people can keep the control account and the individual ledger, fraud is harder.",
+  "A suspense account is a temporary holding account used when the trial balance does not agree. A bank reconciliation compares the business's cash book with the bank statement and explains any differences."
+ ],
+ "key": [
+  "Double entry: every transaction has a debit and a credit of equal value.",
+  "Trial balance lists all ledger balances; equal totals do not prove there are no errors.",
+  "Errors not revealed by the trial balance: omission, commission, principle, compensating, original entry, reversal.",
+  "Errors that do affect the trial balance (such as one-sided entries or wrong amounts on one side) are put to a suspense account until corrected.",
+  "Control accounts summarise the sales and purchases ledgers; the closing balance is reconciled to the list of individual balances.",
+  "Sales ledger control: opening receivables + credit sales - returns - cash received - discount allowed - irrecoverable debts = closing receivables.",
+  "Bank reconciliation matches the cash book to the bank statement: unpresented cheques, outstanding lodgements, bank charges and direct debits.",
+  "Each correction is made by a journal entry."
+ ],
+ "terms": [
+  {
+   "t": "Double entry",
+   "d": "Recording each transaction as a debit in one account and a credit in another."
+  },
+  {
+   "t": "Trial balance",
+   "d": "A list of all ledger balances, used to check that total debits equal total credits."
+  },
+  {
+   "t": "Control account",
+   "d": "A summary account for a whole ledger, such as all trade receivables."
+  },
+  {
+   "t": "Suspense account",
+   "d": "A temporary account that holds a difference until its cause is found."
+  },
+  {
+   "t": "Journal",
+   "d": "The book of prime entry used to record corrections and unusual items before posting."
+  },
+  {
+   "t": "Bank reconciliation",
+   "d": "A statement that explains the difference between the cash book balance and the bank statement balance."
+  }
+ ],
+ "formulas": [
+  "Closing balance = opening + debits - credits (for debit-nature accounts)",
+  "Closing receivables = opening receivables + credit sales - returns - cash received - discount allowed - irrecoverable debts",
+  "Closing payables = opening payables + credit purchases - returns - payments - discount received",
+  "Cash book balance after adjustments = bank statement balance + outstanding lodgements - unpresented cheques"
+ ],
+ "example": {
+  "title": "Sales ledger control account",
+  "steps": [
+   "A shop's sales ledger control account starts the month with receivables of 12,000 (debit).",
+   "Debits: credit sales 85,000. Running total 12,000 + 85,000 = 97,000.",
+   "Credits: sales returns 2,000; cash and cheques received 78,000; discount allowed 1,500; irrecoverable debt written off 500. Total credits = 82,000.",
+   "Closing balance = 97,000 - 82,000 = 15,000 (debit).",
+   "The list of individual customer balances adds to 14,800, so there is a 200 difference to investigate.",
+   "Investigation shows a customer balance of 200 was left out of the list. The list should total 15,000 and now agrees to the control account.",
+   "Error type: omission from the list. The control account was right, so no journal in the general ledger is needed."
+  ]
+ },
+ "eval": [
+  "Control accounts help detect fraud and error by separating duties between the person who keeps the ledger and the person who keeps the control account.",
+  "They check totals but not each individual account, so errors that cancel out can still hide.",
+  "Reconciliations take time and need discipline to be done regularly.",
+  "A trial balance proves only arithmetical accuracy, not the correctness of the entries."
+ ],
+ "check": [
+  {
+   "q": "Name three errors that a trial balance will not reveal.",
+   "a": "Any three of: omission, commission, principle, compensating errors, error of original entry, reversal of entries."
+  },
+  {
+   "q": "A purchase of 500 was debited to the correct account but credited by mistake as 50 to the supplier. Does the trial balance agree?",
+   "a": "No. Debits exceed credits by 450, so the difference is put to suspense until the error is corrected."
+  },
+  {
+   "q": "What is the purpose of a control account?",
+   "a": "To check the accuracy of a ledger by comparing its total with the list of individual balances, and to help prevent fraud."
+  }
+ ],
+ "trap": "Correct each error with its own journal entry; use suspense only for errors that make the trial balance disagree.",
+ "diagrams": [
+  "accounts"
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "Economics": [
+  {
+   "t": "Elasticity",
+   "f": "elasticity"
+  },
+  {
+   "t": "Supply and demand",
+   "f": "supply-and-demand"
+  },
+  {
+   "t": "Externalities",
+   "f": "externalities"
+  },
+  {
+   "t": "Market failure",
+   "f": "market-failure"
+  },
+  {
+   "t": "Government intervention",
+   "f": "government-intervention"
+  },
+  {
+   "t": "Costs, revenue and profit",
+   "f": "costs-revenue-and-profit"
+  },
+  {
+   "t": "Market structures",
+   "f": "market-structures"
+  },
+  {
+   "t": "Labour markets",
+   "f": "labour-markets"
+  },
+  {
+   "t": "Efficiency",
+   "f": "efficiency"
+  },
+  {
+   "t": "Behavioural economics",
+   "f": "behavioural-economics"
+  },
+  {
+   "t": "Opportunity cost and PPF",
+   "f": "opportunity-cost-and-ppf"
+  },
+  {
+   "t": "Privatisation and competition policy",
+   "f": "privatisation-and-competition-policy"
+  },
+  {
+   "t": "AD/AS and the multiplier",
+   "f": "ad-as-and-the-multiplier"
+  },
+  {
+   "t": "Inflation",
+   "f": "inflation"
+  },
+  {
+   "t": "Economic growth and the cycle",
+   "f": "economic-growth-and-the-cycle"
+  },
+  {
+   "t": "Fiscal policy",
+   "f": "fiscal-policy"
+  },
+  {
+   "t": "Monetary policy",
+   "f": "monetary-policy"
+  },
+  {
+   "t": "Supply-side policies",
+   "f": "supply-side-policies"
+  },
+  {
+   "t": "Balance of payments",
+   "f": "balance-of-payments"
+  },
+  {
+   "t": "Exchange rates",
+   "f": "exchange-rates"
+  },
+  {
+   "t": "Trade and protectionism",
+   "f": "trade-and-protectionism"
+  },
+  {
+   "t": "Development",
+   "f": "development"
+  },
+  {
+   "t": "Inequality and distribution",
+   "f": "inequality-and-distribution"
+  }
+ ],
+ "Business": [
+  {
+   "t": "Marketing mix and strategy",
+   "f": "marketing-mix-and-strategy"
+  },
+  {
+   "t": "Motivation and leadership",
+   "f": "motivation-and-leadership"
+  },
+  {
+   "t": "Organisation and HR",
+   "f": "organisation-and-hr"
+  },
+  {
+   "t": "Entrepreneurs and business forms",
+   "f": "entrepreneurs-and-business-forms"
+  },
+  {
+   "t": "Growth and integration",
+   "f": "growth-and-integration"
+  },
+  {
+   "t": "Stakeholders, CSR and ethics",
+   "f": "stakeholders-csr-and-ethics"
+  },
+  {
+   "t": "Sources of finance",
+   "f": "sources-of-finance"
+  },
+  {
+   "t": "Cash flow",
+   "f": "cash-flow"
+  },
+  {
+   "t": "Break-even",
+   "f": "break-even"
+  },
+  {
+   "t": "Ratios and financial statements",
+   "f": "ratios-and-financial-statements"
+  },
+  {
+   "t": "Investment appraisal",
+   "f": "investment-appraisal"
+  },
+  {
+   "t": "Operations and quality",
+   "f": "operations-and-quality"
+  },
+  {
+   "t": "Strategic tools",
+   "f": "strategic-tools"
+  },
+  {
+   "t": "Change and culture",
+   "f": "change-and-culture"
+  },
+  {
+   "t": "Global business",
+   "f": "global-business"
+  },
+  {
+   "t": "External influences",
+   "f": "external-influences"
+  }
+ ],
+ "Accounting": [
+  {
+   "t": "Ledgers and control accounts",
+   "f": "ledgers-and-control-accounts"
+  },
+  {
+   "t": "Final accounts",
+   "f": "final-accounts"
+  },
+  {
+   "t": "Partnerships",
+   "f": "partnerships"
+  },
+  {
+   "t": "Limited companies and shares",
+   "f": "limited-companies-and-shares"
+  },
+  {
+   "t": "Statement of cash flows",
+   "f": "statement-of-cash-flows"
+  },
+  {
+   "t": "Ratio analysis",
+   "f": "ratio-analysis"
+  },
+  {
+   "t": "Costing and marginal costing",
+   "f": "costing-and-marginal-costing"
+  },
+  {
+   "t": "Budgeting",
+   "f": "budgeting"
+  },
+  {
+   "t": "Investment appraisal",
+   "f": "investment-appraisal"
+  },
+  {
+   "t": "Non-current assets and inventory",
+   "f": "non-current-assets-and-inventory"
+  },
+  {
+   "t": "Incomplete records",
+   "f": "incomplete-records"
+  },
+  {
+   "t": "Not-for-profit organisations",
+   "f": "not-for-profit-organisations"
+  },
+  {
+   "t": "Concepts and standards",
+   "f": "concepts-and-standards"
+  }
+ ]
+}

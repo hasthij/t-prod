@@ -1,0 +1,85 @@
+{
+ "title": "Statement of cash flows",
+ "explain": [
+  "Profit and cash are not the same thing. A bakery can sell 20,000 of cakes on credit and show a big profit, but if customers have not paid yet there may be no cash to pay wages. The statement of cash flows shows where cash came from and where it went.",
+  "It has three sections. Operating activities cover the main trading activities. Investing activities cover buying and selling non-current assets. Financing activities cover raising and repaying money, such as issuing shares, loans and paying dividends.",
+  "We usually start with operating profit and then adjust it to cash. Depreciation is added back because no cash left. Increases in inventory and receivables use up cash, while increases in payables keep cash in the business.",
+  "The statement ends by explaining the change in cash and cash equivalents during the year, from the opening balance to the closing balance. It is governed by IAS 7."
+ ],
+ "key": [
+  "Three sections: operating, investing and financing activities.",
+  "Start from operating profit, add back depreciation and adjust for working capital movements (inventory, receivables, payables).",
+  "Deduct profit on disposal (or add loss), because the cash proceeds are in investing activities.",
+  "Investing: purchases and sales of non-current assets. Financing: share issues, loans raised or repaid, dividends paid.",
+  "Interest paid and tax paid are shown (in operating activities, or interest/dividends in financing, as the standard allows).",
+  "Reconcile to opening and closing cash and cash equivalents.",
+  "Increase in inventory or receivables reduces cash; increase in payables raises cash.",
+  "Cash flow statement follows IAS 7; it does not show profit but highlights liquidity."
+ ],
+ "terms": [
+  {
+   "t": "Operating activities",
+   "d": "Cash flows from the main trading activities of the business."
+  },
+  {
+   "t": "Investing activities",
+   "d": "Cash flows from buying and selling long-term assets."
+  },
+  {
+   "t": "Financing activities",
+   "d": "Cash flows from raising and repaying share capital and loans, and paying dividends."
+  },
+  {
+   "t": "Cash equivalents",
+   "d": "Very short-term, easily converted investments that count as cash."
+  },
+  {
+   "t": "Non-cash expense",
+   "d": "An expense, such as depreciation, which reduces profit but does not use cash."
+  },
+  {
+   "t": "Working capital",
+   "d": "Current assets less current liabilities; changes in it affect operating cash flow."
+  }
+ ],
+ "formulas": [
+  "Net change in cash = operating + investing + financing",
+  "Closing cash = opening cash + net change in cash",
+  "Cash generated from operations = operating profit + depreciation - increase in inventory - increase in receivables + increase in payables",
+  "Increase in receivables reduces cash; increase in payables raises cash"
+ ],
+ "example": {
+  "title": "Cash flow for a bakery company",
+  "steps": [
+   "Operating profit 50,000; depreciation 12,000. Adjusted profit = 50,000 + 12,000 = 62,000.",
+   "Working capital: inventory up 5,000, receivables up 8,000, payables up 3,000. Net = -5,000 - 8,000 + 3,000 = -10,000.",
+   "Cash generated from operations = 62,000 - 10,000 = 52,000. Interest paid 2,000 and tax paid 7,000 leave net cash from operating activities of 43,000.",
+   "Investing: bought equipment (30,000); sold old equipment 4,000. Net investing = -26,000.",
+   "Financing: issued shares 20,000; repaid loan (10,000); paid dividends (6,000). Net financing = +4,000.",
+   "Net increase in cash = 43,000 - 26,000 + 4,000 = 21,000.",
+   "Opening cash was 9,000, so closing cash = 9,000 + 21,000 = 30,000.",
+   "The company made 50,000 operating profit but only generated 43,000 operating cash flow, because customers and stock absorbed cash."
+  ]
+ },
+ "eval": [
+  "Cash flow can differ greatly from profit, so a profitable business can still run out of cash.",
+  "Provides information on liquidity and financing that profit figures hide.",
+  "It is based on past data and does not forecast future cash needs; a cash budget does that.",
+  "Management can influence timing of cash flows, for example delaying payments to suppliers before the year end."
+ ],
+ "check": [
+  {
+   "q": "Why is depreciation added back in the statement of cash flows?",
+   "a": "It was deducted in arriving at profit but no cash was paid, so it is added back to find the cash flow."
+  },
+  {
+   "q": "Receivables increase by 6,000. What is the effect on cash from operations?",
+   "a": "Cash is 6,000 lower, because customers owe more and have not yet paid."
+  },
+  {
+   "q": "In which section would a loan repayment appear?",
+   "a": "In financing activities."
+  }
+ ],
+ "trap": "Depreciation is a non-cash expense: add it back."
+}

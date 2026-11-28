@@ -1,0 +1,84 @@
+{
+ "title": "Balance of payments",
+ "explain": [
+  "The balance of payments is a record of every payment between a country and the rest of the world. It is like a household's bank statement, with money coming in and money going out.",
+  "The current account covers what the UK earns and spends now: cars and oil (goods), banking and consultancy (services), profits on investments abroad, and transfers such as foreign aid. The capital and financial accounts cover buying and selling of assets. When a Japanese firm buys a UK factory, that is a financial inflow.",
+  "The two sides must match. If the UK spends more abroad than it earns, the gap is covered by foreigners buying UK assets or lending to the UK. A household that overspends has to borrow or sell something in the same way.",
+  "A deficit is a worry if it comes from uncompetitive firms and depends on money that can leave quickly. It is less of a worry if the inflows pay for new factories and technology."
+ ],
+ "key": [
+  "The balance of payments records all money flows between the UK and the rest of the world over a period.",
+  "Current account: trade in goods (visibles), trade in services (invisibles), primary income (profits, interest, wages) and secondary income (transfers such as aid and remittances).",
+  "Capital account: small capital transfers, for example debt forgiveness. Financial account: FDI, portfolio investment, other investment and reserve assets.",
+  "All accounts together balance (with net errors and omissions), so a current account deficit is matched by a net inflow on the financial account.",
+  "Causes of a deficit: low price or quality competitiveness, a strong currency, fast growth that sucks in imports, low saving and investment.",
+  "A persistent deficit must be financed by borrowing, foreign investment or selling assets, and can put downward pressure on the currency.",
+  "Expenditure-switching policies move spending to home goods (depreciation, tariffs). Expenditure-reducing policies cut AD (higher taxes, lower spending, higher interest rates).",
+  "Supply-side policies improve long-run competitiveness. The UK typically runs a goods deficit and a services surplus."
+ ],
+ "formulas": [
+  "Trade balance = exports - imports",
+  "Current account = trade in goods + trade in services + net primary income + net secondary income",
+  "Current account + capital account + financial account + net errors = 0",
+  "Marshall-Lerner condition: a depreciation improves the trade balance if PEDx + PEDm > 1"
+ ],
+ "eval": [
+  "J-curve: demand is inelastic in the short run, so the deficit may worsen before it improves after a depreciation.",
+  "A deficit is not always a problem: if foreign direct investment builds factories that raise future exports, it is sustainable.",
+  "Size, duration and type of financing matter. A deficit of a few percent of GDP funded by FDI is safer than one funded by short-term 'hot money' that can leave quickly.",
+  "Expenditure-reducing policies cost growth and jobs, so there is a conflict with other macroeconomic objectives."
+ ],
+ "trap": "A current account deficit is matched by a financial account surplus, so the whole balance of payments always balances. Do not call it just the 'trade deficit': the current account also includes income and transfers.",
+ "terms": [
+  {
+   "t": "Current account",
+   "d": "The record of trade in goods and services plus income and transfers with other countries."
+  },
+  {
+   "t": "Financial account",
+   "d": "The record of investment flows such as FDI, portfolio investment and changes in reserves."
+  },
+  {
+   "t": "FDI",
+   "d": "Foreign direct investment: a firm buying or building productive assets in another country."
+  },
+  {
+   "t": "Expenditure switching",
+   "d": "Policies that make people buy home-produced goods instead of imports."
+  },
+  {
+   "t": "Expenditure reducing",
+   "d": "Policies that cut total demand, and so imports, such as higher taxes."
+  },
+  {
+   "t": "J-curve",
+   "d": "The pattern where a trade deficit gets worse before it gets better after a depreciation."
+  }
+ ],
+ "example": {
+  "title": "A UK current account deficit and a weaker pound",
+  "steps": [
+   "Illustrative figures in bn pounds. Goods: exports 400, imports 500, so goods balance = -100.",
+   "Services: exports 350, imports 250, so services balance = +100. Trade balance = -100 + 100 = 0.",
+   "Net primary income = -20 and net secondary income = -30.",
+   "Current account = 0 - 20 - 30 = -50bn. With GDP of 2,500bn this is -50 / 2,500 x 100 = -2% of GDP.",
+   "The financial account must show a net inflow of about +50bn (ignoring the small capital account and errors) to finance it.",
+   "Now the pound falls 10%. Short run: PEDx = 0.4 and PEDm = 0.3, so the sum is 0.7, below 1. The deficit worsens (J-curve).",
+   "A year later: PEDx = 0.9 and PEDm = 0.7, so the sum is 1.6, above 1. The Marshall-Lerner condition holds and the deficit narrows."
+  ]
+ },
+ "check": [
+  {
+   "q": "The current account is -30bn. What must the financial account be, roughly?",
+   "a": "About +30bn, because the accounts sum to zero apart from errors and omissions."
+  },
+  {
+   "q": "Why can a depreciation make a deficit worse at first?",
+   "a": "In the short run demand for exports and imports is inelastic (PEDx + PEDm below 1), so the import bill rises more than export revenue."
+  },
+  {
+   "q": "Is a current account deficit always bad?",
+   "a": "No. If it is financed by FDI that raises productive capacity it can be sustainable. The problem is a large, persistent deficit funded by volatile short-term flows."
+  }
+ ]
+}

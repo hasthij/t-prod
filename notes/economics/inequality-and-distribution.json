@@ -1,0 +1,87 @@
+{
+ "title": "Inequality and distribution",
+ "explain": [
+  "Inequality is about how income and wealth are shared out. Income is what you earn each month, such as wages and benefits. Wealth is what you own, such as a house or savings. A pensioner can have a low income but plenty of wealth.",
+  "The Lorenz curve is a picture of inequality. If everyone earned the same, the poorest 20% would get 20% of the income, and the curve would be a straight diagonal line. The more the curve bends away from the line, the more unequal the country. The Gini coefficient turns that bend into a single number.",
+  "Why does inequality exist? Some people have more skills or better education, some inherit wealth, and some face discrimination. Global trade and technology have also raised pay for skilled workers and cut it for others.",
+  "Whether to reduce inequality is partly opinion. Higher taxes on top earners can pay for health and schools, but may reduce the reward for working and investing. Economists weigh fairness against efficiency."
+ ],
+ "key": [
+  "Income is a flow over a period; wealth is a stock of assets at a point in time. Wealth is usually more unequal than income.",
+  "Lorenz curve: plots cumulative share of income against cumulative share of population. The further from the line of equality, the more inequality.",
+  "Gini coefficient: area A divided by (A + B). 0 is perfect equality and 1 is perfect inequality.",
+  "Relative poverty is income below a share of the median (often 60%); absolute poverty is not being able to afford basic needs.",
+  "A progressive tax takes a higher proportion of income as income rises. Redistribution uses taxes, benefits and public services such as education and health.",
+  "Causes: differences in skills and education, inheritance of wealth, discrimination, globalisation, technology, and weak unions.",
+  "Consequences: lower social mobility, health gaps, less spending by poorer households, but also incentives for effort and risk-taking.",
+  "Policies: minimum wage, progressive tax, benefits, education spending, wealth or inheritance taxes."
+ ],
+ "formulas": [
+  "Gini = A / (A + B), where A is the area between the line of equality and the Lorenz curve",
+  "Average tax rate = tax / income x 100",
+  "Marginal tax rate = change in tax / change in income x 100",
+  "Relative poverty line = 60% of median income"
+ ],
+ "eval": [
+  "Equity versus efficiency: high taxes to reduce inequality may reduce incentives and investment, though evidence is mixed.",
+  "Equality and equity are different. Equity means fairness, which is a normative (opinion-based) idea.",
+  "Gini hides where inequality lies: two Lorenz curves can have the same Gini but different shapes.",
+  "Measures use pre-tax or post-tax income and may miss wealth and the informal economy."
+ ],
+ "trap": "Gini of 0 is perfect equality, 1 is perfect inequality. Also note that a progressive tax raises the average tax rate with income, not just that higher earners pay more pounds.",
+ "terms": [
+  {
+   "t": "Lorenz curve",
+   "d": "A graph showing the cumulative share of income held by the cumulative share of the population."
+  },
+  {
+   "t": "Gini coefficient",
+   "d": "A number from 0 to 1 measuring inequality; higher means more unequal."
+  },
+  {
+   "t": "Progressive tax",
+   "d": "A tax where the percentage paid rises with income."
+  },
+  {
+   "t": "Redistribution",
+   "d": "Moving income or wealth from some groups to others through taxes and benefits."
+  },
+  {
+   "t": "Relative poverty",
+   "d": "Having income well below the typical income in your own country."
+  },
+  {
+   "t": "Social mobility",
+   "d": "How easily people can move up or down the income ladder."
+  }
+ ],
+ "example": {
+  "title": "Calculating a Gini from quintile data",
+  "steps": [
+   "Income shares by population quintile (poorest 20% first): 5%, 10%, 15%, 25%, 45%. Cumulative: 5, 15, 30, 55, 100.",
+   "Area B under the Lorenz curve using trapezoids with width 0.2: 0.2 x (0 + 0.05)/2 = 0.005; 0.2 x (0.05 + 0.15)/2 = 0.020; 0.2 x (0.15 + 0.30)/2 = 0.045; 0.2 x (0.30 + 0.55)/2 = 0.085; 0.2 x (0.55 + 1.00)/2 = 0.155.",
+   "Sum of B = 0.005 + 0.020 + 0.045 + 0.085 + 0.155 = 0.310. Area under the line of equality = 0.5.",
+   "A = 0.5 - 0.31 = 0.19. Gini = A / (A + B) = 0.19 / 0.5 = 0.38.",
+   "After redistribution the shares become 8%, 12%, 17%, 25%, 38%. Cumulative: 8, 20, 37, 62, 100. B = 0.008 + 0.028 + 0.057 + 0.099 + 0.162 = 0.354.",
+   "A = 0.5 - 0.354 = 0.146. Gini = 0.146 / 0.5 = 0.29. Inequality has fallen.",
+   "Evaluation: this is an approximation from five points. Whether the policy is worth it depends on the effect on incentives and growth."
+  ]
+ },
+ "check": [
+  {
+   "q": "A country's Gini rises from 0.30 to 0.40. What does this mean?",
+   "a": "Income is less equally distributed: the Lorenz curve has moved further from the line of equality."
+  },
+  {
+   "q": "Why is the difference between income and wealth important?",
+   "a": "Income is a flow and wealth is a stock. People can have high income and low wealth, or the reverse, so each measures a different kind of inequality."
+  },
+  {
+   "q": "Why might reducing inequality with very high taxes reduce growth?",
+   "a": "It may weaken incentives to work, save and invest, though the evidence on size of the effect is mixed."
+  }
+ ],
+ "diagrams": [
+  "lorenz"
+ ]
+}

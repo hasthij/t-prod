@@ -1,0 +1,85 @@
+{
+ "title": "Opportunity cost and PPF",
+ "explain": [
+  "Resources such as workers, land and machines are limited, but wants are not. That is scarcity, and it means every choice has a cost. If you spend Saturday revising, the cost is the best other thing you could have done, such as working or sleeping.",
+  "The production possibility frontier (PPF) shows this for a whole country. It shows the most of two goods, say cars and wheat, that a country can make using all its resources. To make more cars, it must give up some wheat.",
+  "The PPF is usually curved because resources are not equally good at everything. Moving the first fields to car factories costs little wheat; later, the best farmland goes, so each extra car costs more wheat.",
+  "If a country finds better technology or has more workers, the whole frontier moves outwards. That is economic growth. A country with unemployed workers is inside the frontier: it could produce more without giving up anything."
+ ],
+ "key": [
+  "Scarcity (limited resources, unlimited wants) forces choice. Opportunity cost is the value of the next best alternative given up.",
+  "Factors of production: land, labour, capital, enterprise. Every economy must decide what to produce, how and for whom.",
+  "A PPF shows the maximum combinations of two goods an economy can produce with all resources fully and efficiently used.",
+  "Points on the PPF are efficient. Points inside show unemployed resources or inefficiency. Points outside are unattainable for now.",
+  "An outward shift is economic growth, caused by more or better resources or technology. A shift in one axis only means technology for that good improved.",
+  "A bowed-out (concave) PPF shows increasing opportunity cost because resources are not equally suited to both goods; a straight line shows constant opportunity cost.",
+  "Capital goods versus consumer goods: choosing more capital goods now means faster growth later.",
+  "Specialisation and division of labour raise productivity but cause dependence and boredom."
+ ],
+ "formulas": [
+  "Opportunity cost of 1 unit of X = units of Y lost / units of X gained",
+  "Opportunity cost = slope of the PPF"
+ ],
+ "eval": [
+  "PPF is a simplification: real economies make millions of goods and resources are not perfectly divisible.",
+  "Specialisation raises output but causes dependence, boredom for workers and risk if supply is disrupted.",
+  "Opportunity cost is hard to measure when benefits are not in money terms, such as leisure or the environment.",
+  "Moving to a point on the PPF needs time and cost: unemployed workers may lack the right skills."
+ ],
+ "trap": "Moving along the PPF is a trade-off (opportunity cost). Moving the curve outwards is growth. A move from inside to the curve is using unemployed resources, not growth in capacity.",
+ "terms": [
+  {
+   "t": "Scarcity",
+   "d": "Limited resources compared with unlimited wants, forcing choices."
+  },
+  {
+   "t": "Opportunity cost",
+   "d": "The value of the next best alternative that is given up."
+  },
+  {
+   "t": "PPF",
+   "d": "A curve showing the maximum combinations of two goods that can be produced with given resources."
+  },
+  {
+   "t": "Factors of production",
+   "d": "The inputs to production: land, labour, capital and enterprise."
+  },
+  {
+   "t": "Specialisation",
+   "d": "Concentrating on producing a limited range of goods or tasks."
+  },
+  {
+   "t": "Division of labour",
+   "d": "Splitting production into separate tasks, each done by a different worker."
+  }
+ ],
+ "example": {
+  "title": "Cars and wheat",
+  "steps": [
+   "PPF points (cars, wheat): (0, 100), (10, 90), (20, 70), (30, 40), (40, 0).",
+   "Opportunity cost of the first 10 cars = 100 - 90 = 10 wheat, or 1 wheat per car.",
+   "Next 10 cars cost 90 - 70 = 20 wheat (2 per car). Then 70 - 40 = 30 wheat (3 per car). Then 40 - 0 = 40 wheat (4 per car).",
+   "Opportunity cost rises as more cars are made, so the PPF is bowed outwards (concave).",
+   "If the economy produces 20 cars and only 50 wheat, it is inside the PPF: 20 wheat could be made for free by using idle resources (the point (20, 70)).",
+   "New technology raises car productivity by 25%: maximum cars rise from 40 to 50 while maximum wheat stays at 100. The PPF pivots outwards on the cars axis.",
+   "Evaluation: the gain only reaches people if workers are retrained and demand exists for the extra cars."
+  ]
+ },
+ "check": [
+  {
+   "q": "A farmer can make 20 tonnes of wheat or 10 tonnes of barley. What is the opportunity cost of one tonne of barley?",
+   "a": "2 tonnes of wheat (20 / 10)."
+  },
+  {
+   "q": "What does a point inside the PPF show?",
+   "a": "Resources are unemployed or used inefficiently, so more could be produced."
+  },
+  {
+   "q": "Why is a PPF usually concave?",
+   "a": "Resources are not equally good at making both goods, so the opportunity cost of one good rises as more is produced."
+  }
+ ],
+ "diagrams": [
+  "ppf"
+ ]
+}

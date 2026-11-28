@@ -1,0 +1,87 @@
+{
+ "title": "Government intervention",
+ "explain": [
+  "Sometimes markets give results society does not like, such as too much pollution or housing too dear for workers. Governments can step in using taxes, subsidies, price limits, rules and information campaigns.",
+  "A tax on cigarettes works by making them dearer and, so the government hopes, cutting smoking. A subsidy, like the UK government grant towards electric cars, does the opposite for a good it wants more of. A price ceiling, like a rent cap, keeps price low but can cause a shortage of flats.",
+  "Who pays a tax depends on how easily people can walk away. If drivers have no alternative to petrol, they pay most of a petrol duty rise. If sellers cannot easily switch production, they bear more of the burden.",
+  "Governments can also get things wrong. They may lack information, delay decisions, or be pushed by lobby groups. So economists compare the harm from the market failure with the harm from intervention."
+ ],
+ "key": [
+  "An indirect tax shifts supply left (up by the amount of the tax). The incidence falls more on the side with the more inelastic curve.",
+  "A subsidy shifts supply right, lowers the price and raises output; it costs taxpayers money.",
+  "A maximum price set below equilibrium causes a shortage and may create black markets. A minimum price above equilibrium causes a surplus.",
+  "Tradeable permits cap total pollution and let the market allocate it to the firms that value it most.",
+  "Regulation, bans, nudges, information provision and buffer stocks are other tools.",
+  "Government may also provide goods directly (nationalised industries, public goods) or fund merit goods.",
+  "Government failure: intervention can cause inefficiency, unintended effects, high cost and regulatory capture.",
+  "Taxes aimed at demerit goods (tobacco, alcohol) cut consumption but are regressive."
+ ],
+ "formulas": [
+  "Tax revenue = tax per unit x quantity sold",
+  "Subsidy cost = subsidy per unit x quantity sold",
+  "Consumer burden = (new price - old price) x new quantity",
+  "Producer burden = (tax per unit - price rise) x new quantity"
+ ],
+ "eval": [
+  "Information problems: the government may not know the correct tax or subsidy level.",
+  "Unintended effects: black markets for price ceilings, evasion for taxes, surpluses that must be bought or destroyed for price floors.",
+  "Time lags, administration cost and the risk of lobbying and regulatory capture.",
+  "A tax on a good with inelastic demand raises revenue but does little to cut consumption."
+ ],
+ "trap": "Show the tax wedge on a diagram and split the revenue box into consumer and producer burden. Remember the new equilibrium price is paid by the buyer; the seller keeps price minus tax.",
+ "terms": [
+  {
+   "t": "Indirect tax",
+   "d": "A tax on spending, such as VAT or fuel duty, collected from sellers."
+  },
+  {
+   "t": "Tax incidence",
+   "d": "How the burden of a tax is shared between buyers and sellers."
+  },
+  {
+   "t": "Subsidy",
+   "d": "A payment from government to producers or consumers to lower price or raise output."
+  },
+  {
+   "t": "Price ceiling",
+   "d": "A legal maximum price; effective when set below the equilibrium price."
+  },
+  {
+   "t": "Price floor",
+   "d": "A legal minimum price; effective when set above the equilibrium price."
+  },
+  {
+   "t": "Government failure",
+   "d": "When intervention leads to a worse or less efficient outcome than the market."
+  }
+ ],
+ "example": {
+  "title": "A 2 pound tax on a pack of cigarettes",
+  "steps": [
+   "Demand: P = 12 - Q. Supply: P = 2 + Q (Q in millions of packs, P in pounds).",
+   "Before tax: 12 - Q = 2 + Q, so Q = 5 million and P = 7 pounds.",
+   "A 2 pound tax shifts supply up to P = 4 + Q. New equilibrium: 12 - Q = 4 + Q, so Q = 4 million and P = 8 pounds.",
+   "Consumers pay 8, up by 1 pound. Sellers receive 8 - 2 = 6 pounds, down by 1 pound. The burden is shared equally because the curves have the same slope.",
+   "Tax revenue = 2 x 4 million = 8 million pounds. Consumer burden = 1 x 4 = 4 million; producer burden = 1 x 4 = 4 million.",
+   "Welfare loss = 1/2 x 2 x (5 - 4) = 1 million pounds, from the trades that no longer happen.",
+   "Evaluation: with a steeper (more inelastic) demand curve, consumers would pay most of the tax and quantity would fall less, so health aims are met less well."
+  ]
+ },
+ "check": [
+  {
+   "q": "A 1 pound tax is imposed and the price rises by 0.80 pounds. Who bears most of it?",
+   "a": "Consumers, who bear 0.80 per unit; producers bear 0.20. This happens when demand is more inelastic than supply."
+  },
+  {
+   "q": "What happens if a maximum price is set above the equilibrium price?",
+   "a": "Nothing: it is not binding, so the market price stays at equilibrium."
+  },
+  {
+   "q": "Give one reason a subsidy might fail to achieve its aim.",
+   "a": "It costs taxpayers, may be captured by producers as higher profit, and the government may not know the right amount."
+  }
+ ],
+ "diagrams": [
+  "tax"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "title": "Efficiency",
+ "explain": [
+  "Efficiency is about making the best use of scarce resources. There are different kinds because a firm can do well on one and badly on another.",
+  "Productive efficiency means making things as cheaply as possible, like a bakery that wastes no flour and runs its ovens at the best size. Allocative efficiency means making the right things, in the right amounts. A bakery that bakes only the bread people want, and sells it at a price that just covers the cost of the last loaf, is allocatively efficient.",
+  "Dynamic efficiency looks at the long run: does the firm invest, innovate and cut costs over time? A pharmaceutical firm with patent protection may charge high prices today (inefficient) but develop new medicines (dynamic gains).",
+  "Competition tends to push firms towards lower costs and prices. Monopoly can lead to higher prices and slack, called X-inefficiency, which is why governments regulate."
+ ],
+ "key": [
+  "Allocative efficiency: resources are used to produce the goods consumers value most. The condition is P = MC (MB = MC). With externalities it is MSB = MSC.",
+  "Productive efficiency: output is produced at the lowest possible average cost, where MC = AC at the minimum of AC. The economy is on its PPF.",
+  "Static efficiency means productive and allocative efficiency at a point in time. Dynamic efficiency is improvement over time through investment and innovation.",
+  "X-inefficiency: costs above the minimum because there is no competitive pressure to cut waste.",
+  "Perfect competition in the long run is both allocatively and productively efficient (P = MC = minimum AC). It has little profit left to fund innovation.",
+  "Monopoly produces where P is above MC, so it is allocatively inefficient and creates a welfare (deadweight) loss. It may still be dynamically efficient.",
+  "Pareto efficiency: no one can be made better off without making someone else worse off.",
+  "Efficiency says nothing about fairness: an efficient outcome can still be very unequal."
+ ],
+ "formulas": [
+  "Allocative efficiency: P = MC",
+  "Productive efficiency: MC = AC (at minimum AC)",
+  "Deadweight loss = 1/2 x change in quantity x gap between price and MC"
+ ],
+ "eval": [
+  "Trade-off: firms with market power may be inefficient now but invest supernormal profit in R&D (dynamic efficiency).",
+  "Efficiency ignores equity: the market may be efficient but unfair.",
+  "Perfect competition is a benchmark; few real markets meet its conditions.",
+  "Pursuing one efficiency can conflict with another, for example cost cutting today versus investing for the future."
+ ],
+ "trap": "Do not mix up the three efficiencies. Define each with its condition: allocative P = MC, productive minimum AC, dynamic investment over time.",
+ "terms": [
+  {
+   "t": "Allocative efficiency",
+   "d": "Resources are used to make the goods people want most; price equals marginal cost."
+  },
+  {
+   "t": "Productive efficiency",
+   "d": "Output is produced at the lowest possible cost per unit."
+  },
+  {
+   "t": "Dynamic efficiency",
+   "d": "Improvements in products and costs over time through investment and innovation."
+  },
+  {
+   "t": "X-inefficiency",
+   "d": "Higher costs than necessary because there is no pressure to be efficient."
+  },
+  {
+   "t": "Pareto efficiency",
+   "d": "A situation where no one can be made better off without making someone worse off."
+  },
+  {
+   "t": "Deadweight loss",
+   "d": "The loss of total welfare when output is not at the efficient level."
+  }
+ ],
+ "example": {
+  "title": "Monopoly versus competition",
+  "steps": [
+   "Demand: P = 100 - Q (Q in thousands, P in pounds). Marginal cost is constant at 20 pounds and equals AC.",
+   "Competition: P = MC, so 100 - Q = 20 and Q = 80 thousand, price = 20 pounds.",
+   "Monopoly: MR = 100 - 2Q. Set MR = MC: 100 - 2Q = 20, so Q = 40 thousand. Price from demand = 100 - 40 = 60 pounds.",
+   "Monopoly profit = (60 - 20) x 40 = 1,600 thousand pounds. Competitive profit is 0 (supernormal profit is competed away).",
+   "Consumer surplus: competition = 1/2 x 80 x 80 = 3,200; monopoly = 1/2 x 40 x 40 = 800.",
+   "Deadweight loss = 1/2 x (80 - 40) x (60 - 20) = 800. Check: 3,200 - 800 - 1,600 = 800. ",
+   "Meaning: monopoly restricts output and charges P above MC, so it is allocatively inefficient. Evaluation: if it spends profits on R&D that lowers MC, the long-run result may be better."
+  ]
+ },
+ "check": [
+  {
+   "q": "At what output is a firm productively efficient?",
+   "a": "Where AC is at its minimum, which is where MC = AC."
+  },
+  {
+   "q": "A firm sells at 30 pounds and MC is 20 pounds. Is this allocatively efficient?",
+   "a": "No. P is above MC, so consumers value an extra unit more than it costs to make, and output is too low."
+  },
+  {
+   "q": "Why might a monopoly be dynamically efficient even if it is allocatively inefficient?",
+   "a": "Its supernormal profit can fund research and investment that lower costs and improve products over time."
+  }
+ ],
+ "diagrams": [
+  "costs"
+ ]
+}

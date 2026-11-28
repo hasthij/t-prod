@@ -1,0 +1,87 @@
+{
+ "title": "Externalities",
+ "explain": [
+  "An externality is a side effect that hits someone who had no say in the deal. When a factory sells steel, the buyer and seller agree on a price. People living nearby breathe the dirty air but get no payment. That cost is an external cost.",
+  "Because the factory does not pay for the pollution, its private costs are lower than the true cost to society. It makes and sells more steel than is best for society. Positive externalities work in reverse: when you get a flu jab, others are also protected, but you only count your own benefit, so too few people get vaccinated.",
+  "Governments try to correct this. A tax makes the polluter pay, as with the UK carbon price on power stations. A subsidy encourages good side effects, as with free vaccines. Regulation can ban the worst harms.",
+  "The goal is not zero pollution, which would cost too much. It is the output where the extra benefit to society equals the extra cost to society."
+ ],
+ "key": [
+  "Externalities are costs or benefits to third parties that are not reflected in the market price. Third parties are people outside the buying and selling.",
+  "Negative externality: MSC is above MPC, so the market produces too much. Positive externality: MSB is above MPB, so the market produces too little.",
+  "Types: production and consumption externalities. Examples: pollution and congestion (negative); education, vaccination and R&D (positive).",
+  "The welfare (deadweight) loss is the triangle between the market quantity and the socially optimal quantity.",
+  "The social optimum is where MSB = MSC.",
+  "Solutions: indirect taxes (Pigouvian tax) and subsidies, regulation and bans, tradeable permits, property rights, and education or information.",
+  "A Pigouvian tax is set equal to the marginal external cost at the optimum output.",
+  "Externalities arise because of missing markets or unpriced resources, such as clean air."
+ ],
+ "formulas": [
+  "MSC = MPC + MEC",
+  "MSB = MPB + MEB",
+  "Pigouvian tax = MEC at the socially optimal output",
+  "Welfare loss = 1/2 x base x height of the triangle"
+ ],
+ "eval": [
+  "Valuing the externality in money terms is difficult, so the tax may be set too high or too low.",
+  "The right policy depends on whether the externality is local, global (carbon) or hard to measure.",
+  "A tax may hit poorer households hardest (regressive) and firms may relocate to avoid it (carbon leakage).",
+  "Regulation is certain but inflexible; taxes and permits use the market but need good information."
+ ],
+ "trap": "Third parties are people outside the transaction, not the buyer or the seller. Also, draw the optimal output where MSB = MSC, not where private curves meet.",
+ "terms": [
+  {
+   "t": "Externality",
+   "d": "A cost or benefit that falls on someone who is not part of the transaction."
+  },
+  {
+   "t": "Marginal external cost",
+   "d": "The extra cost to third parties from producing or consuming one more unit."
+  },
+  {
+   "t": "Social cost",
+   "d": "Private cost plus external cost."
+  },
+  {
+   "t": "Welfare loss",
+   "d": "The loss of total benefit to society when output is not at the social optimum."
+  },
+  {
+   "t": "Pigouvian tax",
+   "d": "A tax equal to the external cost per unit."
+  },
+  {
+   "t": "Tradeable permits",
+   "d": "Licences to pollute that firms can buy and sell under an overall cap."
+  }
+ ],
+ "example": {
+  "title": "A steel plant that pollutes",
+  "steps": [
+   "Demand (MPB = MSB): P = 100 - Q. Private supply (MPC): P = 20 + Q. Marginal external cost: 20 pounds per unit, so MSC = 40 + Q.",
+   "Market equilibrium: 100 - Q = 20 + Q, so Q = 40 and P = 60 pounds.",
+   "Social optimum: MSB = MSC, 100 - Q = 40 + Q, so Q = 30 and P = 70 pounds.",
+   "At Q = 40, MSC = 80 and MSB = 60, so the 31st to 40th units cost more to society than they are worth.",
+   "Welfare loss = 1/2 x (40 - 30) x (80 - 60) = 1/2 x 10 x 20 = 100 pounds (in thousands).",
+   "Policy: a tax of 20 per unit (equal to MEC) shifts supply to 40 + Q. New equilibrium is Q = 30 and consumers pay 70. Producers receive 70 - 20 = 50, down from 60. Tax revenue = 20 x 30 = 600.",
+   "Evaluation: the tax works only if the 20 pound estimate of the external cost is accurate. Here consumers and producers share the burden equally; with more inelastic demand consumers would pay more."
+  ]
+ },
+ "check": [
+  {
+   "q": "MPC is 10, MEC is 4. What is MSC?",
+   "a": "MSC = MPC + MEC = 14."
+  },
+  {
+   "q": "Why does a market overproduce when there is a negative production externality?",
+   "a": "Firms ignore the external cost, so private cost is below social cost and the price is too low, giving too much output."
+  },
+  {
+   "q": "Why is a vaccine a positive externality good?",
+   "a": "Others gain from lower infection risk but do not pay, so MSB is above MPB and too few people buy it without a subsidy."
+  }
+ ],
+ "diagrams": [
+  "externality"
+ ]
+}

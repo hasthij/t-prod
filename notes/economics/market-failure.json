@@ -1,0 +1,82 @@
+{
+ "title": "Market failure",
+ "explain": [
+  "Markets work well when prices reflect the true benefit and cost of a good. Market failure happens when they do not. Then resources are used badly, and society loses.",
+  "Some goods cannot be sold in the usual way. Street lighting helps everyone, and you cannot stop people from using it once it is built. Nobody has a reason to pay, so private firms will not supply it. This is the free-rider problem, and it is why governments provide such goods through taxes.",
+  "Other failures come from information. A used car seller knows more than the buyer, so buyers worry about a 'lemon' and may not pay a fair price. Too few people see a dentist because they do not know the benefits. These are why governments run labelling rules and public health campaigns.",
+  "Shared resources can be wrecked when everyone uses them. If every trawler catches as many fish as it can, the stock collapses. No single boat has an incentive to hold back."
+ ],
+ "key": [
+  "Market failure occurs when the free market does not allocate resources efficiently and there is a welfare loss. Causes include externalities, public goods, information problems, market power and inequality.",
+  "Public goods are non-rival and non-excludable (street lighting, national defence). Free riders mean private firms cannot charge for them, so government provides them.",
+  "Merit goods (education, vaccination) are under-consumed because of imperfect information and positive externalities. Demerit goods (tobacco) are over-consumed.",
+  "Asymmetric information: one party knows more than the other. This gives adverse selection (used cars, insurance) and moral hazard (taking more risk once insured).",
+  "Common pool resources (fish stocks, forests) are rival but non-excludable, so users over-exploit them (tragedy of the commons).",
+  "Quasi-public goods are partly rival or excludable, such as roads, parks and bridges with tolls.",
+  "Efficient output is where MSB = MSC. A market failure means the market output differs from this.",
+  "Government responses include provision, taxes and subsidies, regulation, information and property rights."
+ ],
+ "formulas": [
+  "Efficient output: MSB = MSC",
+  "Welfare loss = 1/2 x base x height of the triangle"
+ ],
+ "eval": [
+  "Government failure can make things worse than the market failure: poor information, cost, lobbying and unintended consequences.",
+  "Some failures, like information gaps, can be fixed cheaply by labelling or education; others need taxes or provision.",
+  "Measuring the size of market failure in money terms is hard, which makes policy design uncertain.",
+  "Policy may help efficiency but hurt equity, or the reverse."
+ ],
+ "trap": "Do not call something a public good just because the government provides it. A public good is defined by being non-rival and non-excludable. The NHS and state schools are not pure public goods.",
+ "terms": [
+  {
+   "t": "Non-rival",
+   "d": "One person's use does not reduce the amount available to others."
+  },
+  {
+   "t": "Non-excludable",
+   "d": "People cannot be stopped from using the good once it is provided."
+  },
+  {
+   "t": "Free rider",
+   "d": "Someone who benefits from a good without paying for it."
+  },
+  {
+   "t": "Asymmetric information",
+   "d": "A situation where one side of a transaction knows more than the other."
+  },
+  {
+   "t": "Moral hazard",
+   "d": "Taking more risk because someone else bears the cost, for example once insured."
+  },
+  {
+   "t": "Merit good",
+   "d": "A good that is under-consumed in the free market, such as education."
+  }
+ ],
+ "example": {
+  "title": "Over-fishing a shared lake",
+  "steps": [
+   "A lake holds 500 tonnes of fish and regrows 100 tonnes a year. A catch of 100 tonnes a year is sustainable.",
+   "10 boats fish the lake. Each boat catches 12 tonnes a year because each gains fully from extra fish but shares the cost of lower stock.",
+   "Total catch = 10 x 12 = 120 tonnes, which is 20 tonnes more than regrowth. The stock falls by 20 tonnes a year.",
+   "At that rate the lake would be empty in 500 / 20 = 25 years. In practice the loss is faster because fewer fish means slower regrowth.",
+   "Why the market fails: the lake is rival (a fish caught by one cannot be caught by another) but non-excludable, so nobody pays the full cost of the extra catch.",
+   "Policy: a quota of 10 tonnes per boat gives a total of 100 tonnes, matching regrowth. Enforcement and monitoring costs are needed.",
+   "Evaluation: quotas need policing and may be unfair to small fishers; tradeable quotas or property rights can be more efficient."
+  ]
+ },
+ "check": [
+  {
+   "q": "Is a toll motorway a pure public good?",
+   "a": "No. It is excludable because drivers can be stopped from using it unless they pay, and can be rival when congested."
+  },
+  {
+   "q": "Why does a private firm not supply national defence?",
+   "a": "It cannot stop non-payers from benefiting (non-excludable), so it cannot make a profit."
+  },
+  {
+   "q": "How does adverse selection harm a health insurance market?",
+   "a": "Insurers cannot tell who is high risk, so they set average prices; low-risk people drop out and the pool gets riskier."
+  }
+ ]
+}

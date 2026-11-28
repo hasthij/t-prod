@@ -1,0 +1,82 @@
+{
+ "title": "Development",
+ "explain": [
+  "Growth means a country makes more output. Development means ordinary people live better lives: they live longer, can read and write, and have clean water and choices. A country can grow because of oil exports while most people stay poor.",
+  "That is why economists use more than GDP. The Human Development Index (HDI) blends income, health and education into one number. Two countries with the same income can have very different HDI scores if one has better schools and hospitals.",
+  "Poor countries can get stuck in a poverty trap. Low income means little saving, so little investment in machines, schools and roads, so income stays low. Reliance on one export, like coffee or copper, adds to the problem when its price falls.",
+  "Policies aim to break this cycle. Aid, foreign investment, trade and education all help, but each has risks. For example, Bangladesh grew by exporting clothes, while some oil-rich nations grew without much improving health or schooling."
+ ],
+ "key": [
+  "Economic growth is a rise in real GDP. Development is wider: better health, education, freedom and living standards. Growth does not guarantee development.",
+  "Measures: real GDP or GNI per capita (adjusted for PPP), the Human Development Index (HDI), Gini coefficient, poverty headcount and multidimensional poverty measures.",
+  "HDI combines life expectancy, years of schooling (mean and expected) and GNI per capita. It runs from 0 to 1.",
+  "Barriers: poverty traps (low income means low saving and investment), debt, poor infrastructure, corruption and weak institutions, reliance on primary goods, conflict and disease.",
+  "Primary goods often have volatile prices and falling relative prices compared with manufactures, which makes export earnings unstable.",
+  "Strategies: aid, foreign direct investment, trade (export-led growth or import substitution), microfinance, investing in education and health, and industrialisation.",
+  "Sustainable development meets the needs of the present without harming the ability of future generations to meet theirs.",
+  "Developed and developing countries differ in income, structure of output (agriculture versus services), population growth and size of the informal sector."
+ ],
+ "formulas": [
+  "Real GDP per capita = real GDP / population",
+  "HDI = cube root of (health index x education index x income index)"
+ ],
+ "eval": [
+  "Aid can create dependency and corruption, and is often tied to donor interests. Well-targeted aid for health and schools can work.",
+  "No single strategy suits every country; success depends on institutions, location and resources.",
+  "Growth strategies can conflict with sustainability and equality, so there is a trade-off.",
+  "HDI is an average. It hides inequality, and it ignores the environment and political freedom."
+ ],
+ "trap": "GDP per capita alone does not measure development. Also, HDI is an average for the whole country, so it can hide big gaps between rich and poor.",
+ "terms": [
+  {
+   "t": "HDI",
+   "d": "Human Development Index: a score from 0 to 1 based on health, education and income."
+  },
+  {
+   "t": "Poverty trap",
+   "d": "A cycle where low income stops the saving and investment needed to raise income."
+  },
+  {
+   "t": "Primary goods",
+   "d": "Raw materials and farm products such as oil, coffee and copper."
+  },
+  {
+   "t": "Informal sector",
+   "d": "Economic activity that is not taxed or officially recorded."
+  },
+  {
+   "t": "Microfinance",
+   "d": "Small loans to poor people who cannot get a bank loan."
+  },
+  {
+   "t": "Sustainable development",
+   "d": "Development that does not reduce the ability of future generations to meet their needs."
+  }
+ ],
+ "example": {
+  "title": "Why growth is not the same as development",
+  "steps": [
+   "Country Z has real GDP of 200bn pounds and a population of 20m. Real GDP per capita = 200bn / 20m = 10,000 pounds.",
+   "Next year real GDP rises 5% to 210bn, but population also rises 5% to 21m. Per capita GDP = 210bn / 21m = 10,000. Growth, but no gain per person.",
+   "Now look at HDI. Health index 0.8, education index 0.6, income index 0.5. HDI = cube root of (0.8 x 0.6 x 0.5) = cube root of 0.24 = about 0.62.",
+   "Country Z spends on primary schools and clinics instead of only on mining. The education index rises to 0.7.",
+   "New HDI = cube root of (0.8 x 0.7 x 0.5) = cube root of 0.28 = about 0.65.",
+   "Meaning: HDI rises by about 0.03 even though income per head did not change.",
+   "Evaluation: schools take years to pay off and need funding, but they also raise future productivity, so development can support later growth."
+  ]
+ },
+ "check": [
+  {
+   "q": "Real GDP rises 4% and population rises 4%. What happens to real GDP per capita?",
+   "a": "It stays the same, so living standards on average do not improve."
+  },
+  {
+   "q": "Why can two countries with the same GDP per capita have different HDI scores?",
+   "a": "HDI also counts health and education, which can differ even when income is the same."
+  },
+  {
+   "q": "Why can heavy reliance on primary exports hold back development?",
+   "a": "Prices are volatile and tend to fall relative to manufactured goods, so export earnings and investment are unstable."
+  }
+ ]
+}

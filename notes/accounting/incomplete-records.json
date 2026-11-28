@@ -1,0 +1,86 @@
+{
+ "title": "Incomplete records",
+ "explain": [
+  "Many small traders do not keep a full double-entry system. A market stall owner may only have a bank statement, some receipts and a notebook. Incomplete records are the methods an accountant uses to rebuild the missing figures and still produce final accounts.",
+  "The starting point is the statement of affairs, which lists everything the business owns and owes at one date. Assets less liabilities gives the owner's capital. Comparing capital at the start and end of the year shows how much the owner's wealth has grown.",
+  "Where figures are missing we build them up: a cash account gives missing cash payments, total accounts for receivables and payables give credit sales and purchases, and mark-up or margin lets us work out sales from cost of sales or the reverse.",
+  "The results are only as good as the information, so they can be less reliable than a full double-entry system and may hide errors or theft."
+ ],
+ "key": [
+  "Statement of affairs: assets less liabilities = capital at that date.",
+  "Profit = closing capital - opening capital + drawings - capital introduced.",
+  "Build missing figures with total accounts: cash/bank account, receivables account, payables account.",
+  "Credit sales = cash received from customers + closing receivables - opening receivables (ignoring discounts and bad debts).",
+  "Mark-up is profit as a percentage of cost; margin is profit as a percentage of sales. Use them to find sales or purchases.",
+  "A missing figure on a cash account (such as drawings or cash sales) is the balancing figure.",
+  "Then prepare the income statement and statement of financial position, including accruals and depreciation.",
+  "Stolen or lost inventory: compare the expected inventory with the actual to find the loss."
+ ],
+ "terms": [
+  {
+   "t": "Incomplete records",
+   "d": "Accounting records that do not use a full double-entry system."
+  },
+  {
+   "t": "Statement of affairs",
+   "d": "A list of assets and liabilities at one date, used to find capital."
+  },
+  {
+   "t": "Mark-up",
+   "d": "Profit as a percentage of cost price."
+  },
+  {
+   "t": "Margin",
+   "d": "Profit as a percentage of selling price."
+  },
+  {
+   "t": "Total account",
+   "d": "A summary ledger account used to find a missing total, such as total receivables."
+  },
+  {
+   "t": "Balancing figure",
+   "d": "The number that makes the two sides of an account equal."
+  }
+ ],
+ "formulas": [
+  "Capital = assets - liabilities",
+  "Profit = closing capital - opening capital + drawings - capital introduced",
+  "Mark-up = profit / cost x 100",
+  "Margin = profit / sales x 100",
+  "Sales = cost of sales x (100 + mark-up) / 100",
+  "Sales = cost of sales / (100 - margin) x 100"
+ ],
+ "example": {
+  "title": "Market stall with no books",
+  "steps": [
+   "At the start of the year the stall owner's assets less liabilities were 20,000 (opening capital). At the end they were 26,000 (closing capital).",
+   "During the year the owner took 9,000 drawings and put in 2,000 of new capital.",
+   "Profit = 26,000 - 20,000 + 9,000 - 2,000 = 13,000.",
+   "Check: capital rose by 6,000; add back the 9,000 drawn out = 15,000; remove the 2,000 introduced (not profit) = 13,000.",
+   "Cost of sales for the year was 60,000 and the stall adds a 25 per cent mark-up. Sales = 60,000 x 125 / 100 = 75,000.",
+   "Gross profit = 75,000 - 60,000 = 15,000.",
+   "Margin = 15,000 / 75,000 x 100 = 20 per cent. A 25 per cent mark-up is a 20 per cent margin."
+  ]
+ },
+ "eval": [
+  "Information is less reliable than full double entry, because figures are estimates or balancing figures.",
+  "Cannot easily detect fraud or error because there is no trial balance to check.",
+  "Mark-up and margin assume the same percentage on all goods, which may not be true.",
+  "Banks and tax authorities may not accept accounts built from incomplete records without evidence."
+ ],
+ "check": [
+  {
+   "q": "Assets are 45,000 and liabilities 15,000. What is capital?",
+   "a": "Capital = 45,000 - 15,000 = 30,000."
+  },
+  {
+   "q": "Goods cost 80 and are sold at a 50 per cent mark-up. What is the selling price and the margin?",
+   "a": "Selling price = 80 x 150 / 100 = 120. Profit is 40, so margin = 40 / 120 = 33.3 per cent."
+  },
+  {
+   "q": "Why is the cash account useful in incomplete records?",
+   "a": "It lets you find a missing figure, such as drawings or cash expenses, as the balancing figure."
+  }
+ ],
+ "trap": "Do not mix margin and mark-up: margin is on sales, mark-up on cost."
+}

@@ -1,0 +1,84 @@
+{
+ "title": "Inflation",
+ "explain": [
+  "Inflation means prices in general are rising, so each pound buys less. It is measured by the Consumer Prices Index (CPI), which tracks the cost of a typical basket of goods and services such as food, rent, fuel and haircuts.",
+  "There are two main causes. Demand-pull happens when people want to buy more than the economy can produce, so prices rise, like an auction with too many bidders. Cost-push happens when costs go up, such as the 2022 energy price rise after the war in Ukraine, so firms raise prices to cover them. UK inflation peaked at 11.1% in October 2022.",
+  "Inflation hurts people whose income does not keep up. Savers in accounts with low interest lose, and so do pensioners on fixed pay. Borrowers gain, because the debt shrinks in real terms. Very high or unpredictable inflation makes planning hard.",
+  "The Bank of England controls inflation mainly by changing interest rates. Higher rates reduce borrowing and spending, which slows price rises. But the cure can slow growth and raise unemployment."
+ ],
+ "key": [
+  "Inflation is a sustained rise in the general price level. In the UK it is measured by the CPI, with a 2% target.",
+  "Demand-pull: AD grows faster than AS. Cost-push: higher costs (wages, energy, imports) shift SRAS left.",
+  "Wage-price spirals and rising inflation expectations can keep inflation high once it starts.",
+  "Costs of inflation: menu costs, shoe-leather costs, uncertainty that cuts investment, lost competitiveness, and redistribution from savers and fixed-income groups to borrowers.",
+  "Deflation (falling prices) can be harmful if it makes people delay spending and raises the real value of debt. Disinflation is a fall in the inflation rate.",
+  "Real values remove the effect of inflation: real wage, real interest rate and real GDP.",
+  "Control: monetary policy (interest rates) mainly for demand-pull; supply-side policy for cost-push; fiscal policy also affects AD.",
+  "The CPI basket is updated each year and weights spending, but it may not match every household's spending pattern."
+ ],
+ "formulas": [
+  "Inflation rate = (CPI1 - CPI0) / CPI0 x 100",
+  "Real value = nominal value / price index x 100",
+  "Real interest rate = nominal interest rate - inflation rate (approx)",
+  "Real wage growth = nominal wage growth - inflation rate (approx)"
+ ],
+ "eval": [
+  "The CPI basket may not match every household's spending: pensioners and poorer households spend more on energy and food.",
+  "Mild inflation can be beneficial: it lets real wages adjust without cutting nominal pay and avoids deflation.",
+  "Cost-push inflation, like the 2022 energy surge, is hard to fix with interest rates, which cut demand and growth.",
+  "Unexpected inflation does more harm than expected inflation because people cannot plan or adjust."
+ ],
+ "trap": "Falling inflation is still rising prices. If inflation falls from 8% to 4%, prices are still going up, just more slowly. Only negative inflation (deflation) means prices are falling.",
+ "terms": [
+  {
+   "t": "CPI",
+   "d": "Consumer Prices Index: a measure of the average change in prices of a typical household basket."
+  },
+  {
+   "t": "Demand-pull inflation",
+   "d": "Inflation caused by total demand growing faster than supply."
+  },
+  {
+   "t": "Cost-push inflation",
+   "d": "Inflation caused by rising costs of production."
+  },
+  {
+   "t": "Real value",
+   "d": "A value adjusted so that the effect of price changes is removed."
+  },
+  {
+   "t": "Deflation",
+   "d": "A fall in the general price level."
+  },
+  {
+   "t": "Disinflation",
+   "d": "A fall in the rate of inflation, with prices still rising."
+  }
+ ],
+ "example": {
+  "title": "Inflation and a saver",
+  "steps": [
+   "CPI rises from 120.0 to 126.0. Inflation = (126 - 120) / 120 x 100 = 5.0%.",
+   "A worker's pay rises 3% in cash terms. Real wage change = about 3% - 5% = -2%. More precisely 1.03 / 1.05 - 1 = -1.9%. The worker is worse off.",
+   "A saver puts 1,000 pounds in an account paying 1.5%. After a year she has 1,015 pounds.",
+   "Real interest rate = 1.5% - 5% = -3.5%.",
+   "Buying power: 1,015 / 1.05 = 966.67 pounds in last year's prices, a loss of about 33 pounds.",
+   "Meaning: the saver has more money but can buy less. A borrower with a fixed-rate loan gains because the debt is worth less in real terms.",
+   "Evaluation: if the Bank of England raises rates to curb inflation, savers gain but borrowers with mortgages are hurt."
+  ]
+ },
+ "check": [
+  {
+   "q": "Prices were 200 last year and 210 this year. What is the inflation rate?",
+   "a": "(210 - 200) / 200 x 100 = 5%."
+  },
+  {
+   "q": "Inflation falls from 6% to 3%. Are prices falling?",
+   "a": "No. Prices are still rising, but more slowly. That is disinflation."
+  },
+  {
+   "q": "Why can raising interest rates be a poor remedy for cost-push inflation?",
+   "a": "Higher rates cut demand but do not lower the cost of energy or imports, so they may cause lower output and jobs while prices stay high."
+  }
+ ]
+}

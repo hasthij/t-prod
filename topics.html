@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topics · T-Papers</title>
+<meta name="description" content="See which topics carry the most marks in Edexcel IAL Economics, Business and Accounting, and how to answer each question type.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.controls{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:flex-end}
+.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;margin-top:16px;align-items:start}
+.chart{padding:8px}
+.chart h2{margin:8px 8px 4px;font-size:1rem}
+.chart .note{margin:0 8px 8px;color:var(--muted);font-size:.875rem}
+.brow{display:grid;grid-template-columns:minmax(0,10.5rem) minmax(0,1fr) 3.4rem;align-items:center;gap:10px;width:100%;min-height:44px;padding:4px 8px;border:0;border-radius:var(--r);background:none;cursor:pointer;text-align:left;transition:background-color .15s}
+.brow:hover{background:var(--bg)}
+.brow[aria-pressed=true]{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.brow .lab{font-size:.875rem;line-height:1.25;font-weight:500}
+.brow .track{height:18px;background:var(--bg);border-radius:4px;overflow:hidden}
+.brow .fill{display:block;height:100%;background:var(--c);border-radius:4px;transition:width .25s ease}
+.brow.none .fill{background:var(--line-strong)}
+.brow .val{font-family:var(--mono);font-size:.8125rem;text-align:right}
+.detail{padding:20px;position:sticky;top:12px}
+.detail h2{margin:0;font-size:1.375rem;line-height:1.2}
+.stats{display:flex;flex-wrap:wrap;gap:6px 18px;margin:6px 0 14px;color:var(--muted);font-size:.9375rem}
+.stats b{color:var(--ink)}
+.mix{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--bg);margin:4px 0 6px}
+.mix i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.8125rem;color:var(--muted);margin:0 0 14px;padding:0;list-style:none}
+.legend li{display:flex;align-items:center;gap:6px}
+.legend .sw{width:10px;height:10px;border-radius:2px}
+.detail h3{margin:18px 0 6px;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.how{margin:0;padding-left:20px}
+.how li{margin:4px 0}
+.time{margin:6px 0 0;font-size:.875rem;color:var(--muted)}
+.ex{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ex .q{padding:12px 14px;background:var(--bg);font-weight:500}
+.ex .q small{display:block;color:var(--muted);font-weight:400;margin-top:2px}
+.ex .a{padding:12px 14px}
+.ex .a p{margin:0 0 8px}.ex .a p:last-child{margin:0}
+.ex .tag{font-size:.6875rem;font-weight:600;letter-spacing:.04em;padding:1px 6px;border-radius:4px;border:1px solid var(--line-strong);color:var(--muted);margin-left:6px;text-transform:uppercase}
+.past{list-style:none;margin:0;padding:0}
+.past li{padding:10px 0;border-top:1px solid var(--line)}
+.past li:first-child{border-top:0}
+.past .meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.8125rem;color:var(--muted);margin-bottom:2px}
+.past a{color:var(--accent);font-weight:500}
+.past .txt{font-size:.9375rem}
+.empty{color:var(--muted)}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .detail{position:static}
+  .brow{grid-template-columns:minmax(0,7.5rem) minmax(0,1fr) 3rem}
+}
+</style>
+<style id="sc"></style>
+</head>
+<body>
+<div class="wrap">
+  <nav id="nav"></nav>
+  <header class="page">
+    <h1>Topics</h1>
+    <p>Where the marks are. Pick a subject, then click a bar to see how that topic is asked and how to answer it.</p>
+  </header>
+
+  <section class="panel controls" aria-label="Filters">
+    <div class="group"><h2>Subject</h2><div class="chips" id="subjects" role="group" aria-label="Subject"></div></div>
+    <div class="group"><h2><label for="unit">Unit</label></h2><select class="sel" id="unit"></select></div>
+    <div class="group"><h2>Measure</h2>
+      <div class="seg" role="group" aria-label="Measure">
+        <button type="button" data-m="marks" aria-pressed="true">Marks</button>
+        <button type="button" data-m="n" aria-pressed="false">Questions</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+    <section class="panel chart" aria-labelledby="ctitle">
+      <h2 id="ctitle">Topic frequency</h2>
+      <p class="note" id="cnote"></p>
+      <div id="bars" role="group" aria-label="Topics, click one for detail"></div>
+    </section>
+    <aside class="panel detail" id="detail" aria-live="polite" tabindex="-1"></aside>
+  </div>
+</div>
+
+<script src="assets/common.js"></script>
+<script src="assets/stats.js"></script>
+<script>
+const TYPE_COLOR = {mcq:'#6C7A89', define:'#8A6D3B', calculate:'#2B5C9E', diagram:'#7A4E8C', prepare:'#5A7A1F', explain:'#0E6B5C', discuss:'#B4541A', evaluate:'#9B2C2C'};
+const UNTAGGED = 'Other / unclassified';
+const el = id => document.getElementById(id);
+const S = {sub: SUBJECTS[0], unit: 'all', measure: 'marks', sel: null, type: null};
+let QS = [], GUIDE = null, PDF = new Map();
+
+const pdfKey = q => `${q.sub}|${q.y}|${q.s}|${q.u}|${q.v}`;
+
+function filtered() {
+  return QS.filter(q => q.sub === S.sub && (S.unit === 'all' || String(q.u) === S.unit));
+}
+
+function aggregate(rows) {
+  const m = new Map();
+  const add = (name, q) => {
+    const t = m.get(name) || {name, marks: 0, n: 0, qs: []};
+    t.marks += q.marks; t.n++; t.qs.push(q); m.set(name, t);
+  };
+  for (const q of rows) q.topics.length ? q.topics.forEach(n => add(n, q)) : add(UNTAGGED, q);
+  return [...m.values()].sort((a, b) => (a.name === UNTAGGED) - (b.name === UNTAGGED) || b[S.measure === 'n' ? 'n' : 'marks'] - a[S.measure === 'n' ? 'n' : 'marks']);
+}
+
+function renderControls() {
+  el('subjects').innerHTML = SUBJECTS.map(s =>
+    `<button type="button" class="chip" data-s="${s}" aria-pressed="${s === S.sub}"><span class="dot" style="--c:${SUBJECT_COLOR[s]}"></span>${s}</button>`).join('');
+  const units = [...new Set(QS.filter(q => q.sub === S.sub).map(q => q.u))].sort();
+  el('unit').innerHTML = `<option value="all">All units</option>` + units.map(u => `<option value="${u}">Unit ${u}</option>`).join('');
+  el('unit').value = S.unit;
+  document.querySelectorAll('[data-m]').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === S.measure));
+}
+
+function renderBars() {
+  const rows = filtered();
+  const agg = aggregate(rows);
+  const key = S.measure === 'n' ? 'n' : 'marks';
+  const max = Math.max(1, ...agg.map(t => t[key]));
+  const total = rows.reduce((a, q) => a + (key === 'n' ? 1 : q.marks), 0);
+  el('cnote').textContent = `${rows.length} questions, ${rows.reduce((a, q) => a + q.marks, 0)} marks, ${new Set(rows.map(q => pdfKey(q))).size} papers. A question can count under more than one topic.`;
+  el('bars').innerHTML = agg.map(t => `
+    <button type="button" class="brow${t.name === UNTAGGED ? ' none' : ''}" data-t="${esc(t.name)}" aria-pressed="${S.sel === t.name}" style="--c:${SUBJECT_COLOR[S.sub]}">
+      <span class="lab">${esc(t.name)}</span>
+      <span class="track"><span class="fill" style="width:${(t[key] / max * 100).toFixed(1)}%"></span></span>
+      <span class="val" title="${(t[key] / total * 100).toFixed(0)}% of ${key === 'n' ? 'questions' : 'marks'}">${t[key]}</span>
+    </button>`).join('') || '<div class="state"><h3>No questions</h3>Try another unit.</div>';
+  return agg;
+}
+
+function typeMix(qs) {
+  const c = {};
+  for (const q of qs) c[q.type] = (c[q.type] || 0) + q.marks;
+  return Object.entries(c).sort((a, b) => b[1] - a[1]);
+}
+
+function pastList(t, type) {
+  const rows = t.qs.filter(q => !type || q.type === type).sort((a, b) => b.y - a.y || b.marks - a.marks).slice(0, 5);
+  if (!rows.length) return '<p class="empty">No past questions of this type for this topic and unit.</p>';
+  return `<ul class="past">${rows.map(q => {
+    const href = PDF.get(pdfKey(q));
+    const link = href ? `<a href="${encodeURI(href)}#page=${q.page}" target="_blank" rel="noopener">Open paper, p.${q.page}</a>` : '';
+    const txt = q.text.length > 230 ? q.text.slice(0, 230).trimEnd() + '…' : q.text;
+    return `<li><div class="meta"><span>${paperLabel(q)} · ${qLabel(q)}</span><span>${q.marks} marks</span>${link}</div><div class="txt">${esc(txt)}</div></li>`;
+  }).join('')}</ul>`;
+}
+
+function renderDetail(agg) {
+  const box = el('detail');
+  const t = agg.find(x => x.name === S.sel);
+  if (!t) {
+    box.innerHTML = '<div class="state"><h3>Pick a topic</h3>Click any bar to see the question types it comes in, how to answer them, and a worked example.</div>';
+    return;
+  }
+  const mix = typeMix(t.qs);
+  const total = mix.reduce((a, [, m]) => a + m, 0);
+  const types = mix.map(([k]) => k);
+  if (!S.type || !types.includes(S.type)) S.type = types[0];
+  const g = t.name === UNTAGGED ? null : GUIDE.topics[S.sub][t.name];
+  const how = GUIDE.types[S.type];
+  box.innerHTML = `
+    <h2>${esc(t.name)}</h2>
+    <div class="stats"><span><b>${t.marks}</b> marks</span><span><b>${t.n}</b> questions</span><span><b>${(t.marks / filtered().reduce((a, q) => a + q.marks, 0) * 100).toFixed(0)}%</b> of ${S.sub}${S.unit === 'all' ? '' : ' Unit ' + S.unit}</span></div>
+    <div class="mix" role="img" aria-label="Question types by marks">${mix.map(([k, m]) => `<i style="width:${m / total * 100}%;background:${TYPE_COLOR[k]}"></i>`).join('')}</div>
+    <ul class="legend">${mix.map(([k, m]) => `<li><span class="sw" style="background:${TYPE_COLOR[k]}"></span>${QTYPE_LABELS[k]} ${(m / total * 100).toFixed(0)}%</li>`).join('')}</ul>
+    <h3>Statistics over time</h3>
+    ${statsHtml(topicStats(QS, S.sub, t.name), SUBJECT_COLOR[S.sub])}
+    ${g ? `<p style="margin-top:14px"><a class="btn" href="notes.html#${encodeURIComponent(S.sub)}/${encodeURIComponent(t.name)}">Read the notes for this topic</a> <a class="btn" href="drill.html#${encodeURIComponent(S.sub)}/${encodeURIComponent(t.name)}">Drill it</a> <a class="btn" href="bundle.html#${encodeURIComponent(S.sub)}/${encodeURIComponent(t.name)}">Bundle it</a></p>` : ''}
+    <h3>How to answer</h3>
+    <div class="chips" role="group" aria-label="Question type">${types.map(k => `<button type="button" class="chip" data-type="${k}" aria-pressed="${k === S.type}">${QTYPE_LABELS[k]}</button>`).join('')}</div>
+    <ol class="how">${how.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+    <p class="time">Timing: ${esc(how.time)}.</p>
+    ${g ? `<h3>Worked example <span class="tag">model answer</span></h3>
+    <div class="ex"><div class="q">${esc(g.q)}<small>${g.marks} marks · ${QTYPE_LABELS[g.type]}</small></div>
+    <div class="a">${g.a.map(p => `<p>${esc(p)}</p>`).join('')}</div></div>` : ''}
+    <h3>Real ${QTYPE_LABELS[S.type].toLowerCase()} questions on this topic</h3>
+    ${pastList(t, S.type)}`;
+}
+
+function render() {
+  renderControls();
+  const agg = renderBars();
+  renderDetail(agg);
+}
+
+document.addEventListener('click', e => {
+  const sbtn = e.target.closest('[data-s]'), m = e.target.closest('[data-m]'), tb = e.target.closest('[data-t]'), ty = e.target.closest('[data-type]');
+  if (sbtn) { S.sub = sbtn.dataset.s; S.unit = 'all'; S.sel = null; S.type = null; render(); }
+  else if (m) { S.measure = m.dataset.m; render(); }
+  else if (tb) {
+    S.sel = S.sel === tb.dataset.t ? null : tb.dataset.t; S.type = null; render();
+    if (S.sel && matchMedia('(max-width:860px)').matches) el('detail').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+  }
+  else if (ty) { S.type = ty.dataset.type; render(); }
+});
+el('unit').addEventListener('change', e => { S.unit = e.target.value; render(); });
+
+Promise.all([getJSON('questions.json'), getJSON('guide.json'), getJSON('manifest.json')]).then(([q, g, man]) => {
+  document.getElementById('sc').textContent = STATS_CSS;
+  QS = q; GUIDE = g;
+  const h = decodeURIComponent(location.hash.slice(1)).split('/');
+  if (SUBJECTS.includes(h[0])) { S.sub = h[0]; S.sel = h[1] || null; }
+  for (const f of man.files) if (f.t === 'QP') PDF.set(`${f.sub}|${f.y}|${f.s}|${f.u}|${f.v}`, f.p);
+  render();
+}).catch(err => {
+  el('bars').innerHTML = `<div class="state"><h3>Could not load data</h3>${esc(err.message)}</div>`;
+});
+</script>
+</body>
+</html>

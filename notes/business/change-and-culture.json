@@ -1,0 +1,75 @@
+{
+ "title": "Change and culture",
+ "key": [
+  "Change comes from internal pressures (new managers, poor results, new technology) and external pressures (competitors, laws, customer tastes).",
+  "Resistance arises from fear of job loss, loss of status or skills, uncertainty and extra workload.",
+  "Lewin: unfreeze (explain why change is needed), change, then refreeze (make the new way normal). Force field analysis weighs driving against restraining forces.",
+  "Kotter's 8 steps: create urgency, build a coalition, form a vision, communicate it, remove barriers, win early successes, build on them, anchor the change in culture.",
+  "Organisational culture is 'the way we do things here'. Handy: power, role, task and person cultures. Hofstede compares national cultures.",
+  "Innovation and R and D can give competitive advantage but are costly and uncertain.",
+  "Planned change is prepared in advance; unplanned change is a reaction to shocks such as a pandemic.",
+  "Good communication and involvement make change more likely to succeed."
+ ],
+ "formulas": [],
+ "eval": [
+  "Culture change is slow and hard to force. Staff may comply on the surface but keep old habits.",
+  "Involving employees early reduces resistance but slows decisions.",
+  "Rapid change suits a crisis; gradual change suits a stable firm with settled staff.",
+  "The best culture depends on the business: a task culture suits project teams; a role culture suits a bank with strict rules."
+ ],
+ "trap": "Link the culture type or change model to specific behaviour in the case. Do not just name Kotter or Handy.",
+ "explain": [
+  "Businesses must change to survive. A new rival, a new law or new technology can make old ways of working fail. Change is hard because people like routine and fear the unknown.",
+  "Blockbuster did not change fast enough when streaming arrived, and Netflix took its customers. Managers who explain the reason, listen to worries and show early wins usually get less resistance.",
+  "Culture is the shared set of values and habits in a firm. A small design studio may have a relaxed, creative culture. A bank may have strict rules and clear roles. A change that clashes with the culture is likely to fail.",
+  "Models such as Lewin and Kotter give managers a step-by-step plan. They are tools, not guarantees, so managers must adapt them to the situation."
+ ],
+ "terms": [
+  {
+   "t": "Organisational culture",
+   "d": "The shared values, beliefs and habits that shape how people behave in a business."
+  },
+  {
+   "t": "Resistance to change",
+   "d": "When employees oppose or slow down a change because they fear its effects."
+  },
+  {
+   "t": "Unfreeze",
+   "d": "Lewin's first step: helping people see that the current way of working must change."
+  },
+  {
+   "t": "Force field analysis",
+   "d": "A tool that lists the forces pushing for change and those holding it back."
+  },
+  {
+   "t": "Innovation",
+   "d": "Introducing new products, ideas or ways of working."
+  }
+ ],
+ "example": {
+  "title": "A bank introduces mobile-only accounts",
+  "steps": [
+   "Cause: customers use branches less and fintech rivals offer apps. This is external pressure.",
+   "Effect: the bank plans to close 40 of its 200 branches, which is 20% of the network. Staff fear redundancy, so resistance is likely.",
+   "Kotter step 1: managers show branch visits falling year after year to create urgency.",
+   "Kotter steps 2 to 4: a team of branch and IT leaders forms a coalition, sets a clear vision and explains it to all staff.",
+   "Kotter steps 5 and 6: staff are retrained as digital advisers and a pilot in two cities shows early success.",
+   "Culture issue: the bank has a role culture with strict procedures, so staff need training and permission to act more flexibly.",
+   "Judgement: change is likely to work if managers communicate openly and offer retraining. Forced closures with no consultation would raise resistance, hurt morale and risk losing good staff."
+  ]
+ },
+ "check": [
+  {
+   "q": "Give two reasons why employees resist change.",
+   "a": "Fear of losing their job or status, and uncertainty about new skills or working methods."
+  },
+  {
+   "q": "What are the three stages of Lewin's model?",
+   "a": "Unfreeze, change, refreeze."
+  },
+  {
+   "q": "Why is a clash between a change and the existing culture a problem?",
+   "a": "Staff may ignore or reject the change because it does not fit how they normally work, so it fails to stick."
+  }
+ ]
+}

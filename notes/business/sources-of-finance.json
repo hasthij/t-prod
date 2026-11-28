@@ -1,0 +1,79 @@
+{
+ "title": "Sources of finance",
+ "key": [
+  "Internal sources come from inside the business: retained profit, sale of assets, owner's savings. External sources come from outside.",
+  "External sources include bank loans, overdrafts, share issues, venture capital, crowdfunding, leasing, trade credit and debt factoring.",
+  "Short-term finance (overdraft, trade credit) covers working capital. Long-term finance (loans, shares, retained profit) pays for investment.",
+  "Debt (loans, overdrafts) must be repaid with interest but the owners keep control.",
+  "Equity (selling shares) has no repayment but owners share profit and may lose control.",
+  "Retained profit is cheap and keeps control, but a new or small firm may have little of it.",
+  "Sole traders and partnerships cannot sell shares to the public. Only public limited companies can sell shares on a stock exchange.",
+  "The right source depends on how much is needed, how long, the cost, the risk and the firm's size and stage."
+ ],
+ "formulas": [],
+ "eval": [
+  "Choice depends on risk, cost, control and size of business.",
+  "Small and new firms find external finance harder to get because lenders see them as risky.",
+  "High debt means interest must be paid even in a bad year; equity is safer but gives up control and future profit.",
+  "Matching matters: using a short-term overdraft for a long-term asset can cause cash problems."
+ ],
+ "trap": "Match the source to the purpose and time period. A share issue is equity, not a loan.",
+ "explain": [
+  "Every business needs money to start, to run day to day and to grow. Where that money comes from is called its source of finance.",
+  "Money can come from inside the business, such as profit that was kept back, or from outside, such as a bank. A small cafe may use the owner's savings and a bank loan. A large company like Tesco can issue shares or borrow on the bond market.",
+  "The big choice is debt or equity. Debt must be paid back with interest. Equity means giving investors part of the ownership and a share of the profits.",
+  "Time also matters. A short-term gap, like paying wages before customers pay, suits an overdraft. A new factory needs long-term money, such as a loan or shares."
+ ],
+ "terms": [
+  {
+   "t": "Retained profit",
+   "d": "Profit kept in the business instead of being paid out to owners."
+  },
+  {
+   "t": "Overdraft",
+   "d": "A flexible short-term loan that lets a firm spend more than it has in its account."
+  },
+  {
+   "t": "Share issue",
+   "d": "Selling part-ownership of a company to raise money."
+  },
+  {
+   "t": "Venture capital",
+   "d": "Money from investors who take a share in a risky young business hoping for a large gain."
+  },
+  {
+   "t": "Crowdfunding",
+   "d": "Raising small amounts from many people, usually online."
+  },
+  {
+   "t": "Leasing",
+   "d": "Renting an asset instead of buying it outright."
+  }
+ ],
+ "example": {
+  "title": "A bakery needs 40,000 pounds for a new oven",
+  "steps": [
+   "Purpose: buy a long-lasting asset, so long-term finance is needed, not an overdraft.",
+   "Option 1, retained profit: cheap and keeps control, but the bakery has only 8,000 pounds saved, which is not enough.",
+   "Option 2, bank loan at 8%: interest in the first year on 40,000 is 40,000 x 0.08 = 3,200 pounds. The owner keeps full control but must repay even in a poor year.",
+   "Option 3, bringing in a partner: no repayment, but the owner gives up part of profits and some decisions.",
+   "Option 4, leasing the oven: low upfront cost, but total payments are higher over time and the bakery never owns it.",
+   "Mixed option: use the 8,000 pounds saved and borrow the other 32,000 pounds. First-year interest = 32,000 x 0.08 = 2,560 pounds.",
+   "Judgement: the mixed option keeps control, matches a long-term asset to long-term finance and costs less interest than borrowing all 40,000. It is right if the oven brings in enough extra sales to cover repayments."
+  ]
+ },
+ "check": [
+  {
+   "q": "Give one internal and one external source of finance.",
+   "a": "Internal: retained profit. External: bank loan (or share issue, overdraft, crowdfunding)."
+  },
+  {
+   "q": "Why is an overdraft unsuitable for buying a factory?",
+   "a": "It is short-term and can be recalled, while a factory is a long-term asset that needs long-term finance."
+  },
+  {
+   "q": "What is the main disadvantage of selling shares compared with taking a loan?",
+   "a": "Owners dilute their control and share future profits, though there is no repayment."
+  }
+ ]
+}

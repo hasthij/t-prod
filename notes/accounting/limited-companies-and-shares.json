@@ -1,0 +1,86 @@
+{
+ "title": "Limited companies and shares",
+ "explain": [
+  "A limited company is a separate legal person owned by shareholders. Their risk is limited to the money they put in, so if the company fails their personal savings are safe. This makes it easier to raise large sums by selling shares.",
+  "Imagine a bakery that turns into a company. The founders buy ordinary shares and share in the profits as dividends. A bank may lend money through debentures, which are loans with fixed interest. Preference shares sit in between: a fixed dividend, paid before ordinary shareholders.",
+  "Company accounts have extra items. Share capital is the nominal value of shares issued. If shares are sold for more than their nominal value the extra goes to share premium. Retained earnings are profits kept in the business. Share capital and share premium cannot be paid out as dividends.",
+  "Companies can raise cash by a rights issue, offering new shares to existing shareholders, or give shareholders free shares with a bonus issue, which only moves money between reserves and share capital."
+ ],
+ "key": [
+  "Ordinary shares: dividends vary, voting rights, last to be paid on winding up. Preference shares: fixed dividend, paid before ordinary, usually no votes.",
+  "Debentures are long-term loans with fixed interest; they are liabilities and the interest is a finance cost.",
+  "Bonus issue uses reserves to create free shares for existing holders; no cash is raised. Rights issue offers shares to existing holders, usually at a discount, to raise cash.",
+  "Share premium arises when shares are issued above nominal value; it is a non-distributable reserve.",
+  "Reserves: share premium, retained earnings, revaluation reserve, general reserve.",
+  "Share capital and capital reserves are not distributable; dividends come from retained earnings.",
+  "Redeemable preference shares are treated as a liability, with dividends shown as a finance cost.",
+  "Gearing shows how much the company relies on borrowing; high gearing means more risk."
+ ],
+ "terms": [
+  {
+   "t": "Share capital",
+   "d": "The nominal value of the shares a company has issued."
+  },
+  {
+   "t": "Share premium",
+   "d": "The amount received for shares above their nominal value."
+  },
+  {
+   "t": "Debenture",
+   "d": "A long-term loan to a company, repaid with fixed interest."
+  },
+  {
+   "t": "Dividend",
+   "d": "A share of profit paid to shareholders."
+  },
+  {
+   "t": "Bonus issue",
+   "d": "Free extra shares given to existing shareholders out of reserves."
+  },
+  {
+   "t": "Rights issue",
+   "d": "An offer of new shares to existing shareholders, usually below market price."
+  }
+ ],
+ "formulas": [
+  "Dividend = dividend per share x number of shares",
+  "Preference dividend = rate x nominal value of preference shares",
+  "Earnings per share = profit attributable to ordinary shareholders / number of ordinary shares",
+  "Share premium = (issue price - nominal value) x number of shares",
+  "Retained earnings (closing) = opening + profit for the year - dividends"
+ ],
+ "example": {
+  "title": "Bakery Ltd shares",
+  "steps": [
+   "Bakery Ltd issues 100,000 ordinary shares of 1 each at 1.50. Cash received = 150,000.",
+   "Share capital = 100,000 x 1 = 100,000. Share premium = 100,000 x 0.50 = 50,000. Total 150,000, which equals the cash received.",
+   "Bonus issue of 1 share for every 4 held: 25,000 new shares at 1 nominal = 25,000, taken from retained earnings. Share capital is now 125,000; no cash comes in.",
+   "The company also has 50,000 of 10 per cent preference shares, so the preference dividend is 50,000 x 10 per cent = 5,000.",
+   "Profit after tax is 60,000. Profit for ordinary shareholders = 60,000 - 5,000 = 55,000.",
+   "Earnings per share = 55,000 / 125,000 = 0.44, or 44p.",
+   "The directors propose an ordinary dividend of 8p per share: 125,000 x 0.08 = 10,000.",
+   "Profit kept = 55,000 - 10,000 = 45,000 added to retained earnings."
+  ]
+ },
+ "eval": [
+  "Rights issues raise cash without adding debt but dilute control if shareholders do not take them up.",
+  "High gearing from debentures raises financial risk because interest must be paid whatever the profit.",
+  "Preference shares give secure income but limited upside; ordinary shares give higher potential return but more risk.",
+  "Dividend policy balances rewarding shareholders against keeping profit to invest."
+ ],
+ "check": [
+  {
+   "q": "Shares of 1 nominal are issued for 2.50 each. How much goes to share premium per share?",
+   "a": "1.50 per share (2.50 - 1.00)."
+  },
+  {
+   "q": "How does a bonus issue change the company's total equity?",
+   "a": "It does not change total equity or cash. It moves an amount from reserves into share capital."
+  },
+  {
+   "q": "Why is debenture interest treated differently from a dividend?",
+   "a": "Debenture interest is a finance cost that must be paid and is deducted before profit. A dividend is an appropriation of profit after tax and is paid at the directors' discretion."
+  }
+ ],
+ "trap": "Debenture interest is an expense; dividends are an appropriation of profit."
+}

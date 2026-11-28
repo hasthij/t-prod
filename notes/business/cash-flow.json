@@ -1,0 +1,86 @@
+{
+ "title": "Cash flow",
+ "key": [
+  "Cash flow is the actual money moving in and out of the bank. Profit is revenue minus costs and includes sales not yet paid for.",
+  "A cash flow forecast shows expected cash in, cash out and the balance month by month, so shortages can be seen in advance.",
+  "A profitable firm can still run out of cash, for example if it pays suppliers quickly but customers pay late (overtrading).",
+  "Ways to improve cash flow: ask customers to pay sooner, delay payments to suppliers, cut stock, arrange an overdraft, sell assets or use debt factoring.",
+  "Cash inflows include sales receipts, loans, share issues and asset sales. Outflows include wages, materials, rent, tax and loan repayments.",
+  "Insolvency means a firm cannot pay its debts as they fall due. Liquidity is how easily a firm can pay short-term bills.",
+  "Forecasts are most useful for new firms, seasonal firms and firms planning big spending.",
+  "Short-term gaps are fixed with finance; lasting problems need changes to costs or sales."
+ ],
+ "formulas": [
+  "Net cash flow = cash inflows - cash outflows",
+  "Closing balance = opening balance + net cash flow",
+  "Opening balance of a month = closing balance of the previous month"
+ ],
+ "eval": [
+  "A profitable firm can still fail through lack of cash. Cash is needed to pay bills on time.",
+  "Forecasts rely on uncertain sales estimates and customer payment habits, so they are often wrong.",
+  "Delaying supplier payments helps cash but may damage trust or lose discounts. Chasing customers hard may upset them.",
+  "Seasonal and fast-growing firms face bigger swings, so they need more careful planning and a buffer of finance."
+ ],
+ "trap": "The opening balance of next month is the closing balance of this month. Do not add the closing balance twice.",
+ "explain": [
+  "Cash flow is the money that actually passes through a business bank account. It is different from profit. A sale on credit counts as revenue today but brings no cash until the customer pays.",
+  "Imagine a bakery that buys flour and pays wages every week but sells wedding cakes that are paid for a month after delivery. On paper it makes a profit. In the bank it may run out of money before the cheque arrives.",
+  "A cash flow forecast lists expected money in and out for each month and works out the balance. If the balance goes negative, the owner knows in advance and can arrange an overdraft or delay a purchase.",
+  "This is why many profitable firms still collapse. Banks and suppliers do not accept profit as payment; they need cash on the due date."
+ ],
+ "terms": [
+  {
+   "t": "Cash inflow",
+   "d": "Money coming into the business, such as sales receipts or a loan."
+  },
+  {
+   "t": "Cash outflow",
+   "d": "Money leaving the business, such as wages, rent and supplier payments."
+  },
+  {
+   "t": "Overdraft",
+   "d": "Short-term borrowing that lets a business spend more than is in its bank account, up to a limit."
+  },
+  {
+   "t": "Liquidity",
+   "d": "How easily a business can pay its short-term bills."
+  },
+  {
+   "t": "Insolvency",
+   "d": "When a firm cannot pay its debts when they are due."
+  },
+  {
+   "t": "Overtrading",
+   "d": "Growing sales faster than the cash available, leaving the firm short of money."
+  }
+ ],
+ "example": {
+  "title": "A bakery forecasts January to March",
+  "steps": [
+   "Opening balance in January = 2,000 pounds.",
+   "January: inflows 12,000, outflows 13,500. Net cash flow = 12,000 - 13,500 = -1,500. Closing balance = 2,000 - 1,500 = 500.",
+   "February: opening balance = 500 (January closing). Inflows 11,000, outflows 12,500. Net = -1,500. Closing = 500 - 1,500 = -1,000.",
+   "March: opening balance = -1,000. Inflows 14,000, outflows 12,000. Net = +2,000. Closing = -1,000 + 2,000 = 1,000.",
+   "The bakery is overdrawn by 1,000 pounds at the end of February, even though March recovers.",
+   "Options: arrange a 1,500 pound overdraft for February, ask the wedding customers for deposits, or ask a supplier for 30 days to pay.",
+   "Decision: ask for deposits and agree a small overdraft. The problem is timing, not a lack of profit, so short-term finance is the right fix."
+  ]
+ },
+ "check": [
+  {
+   "q": "A firm has opening cash of 4,000 pounds, inflows of 9,000 and outflows of 10,500. What is the closing balance?",
+   "a": "Net cash flow = -1,500. Closing balance = 4,000 - 1,500 = 2,500 pounds."
+  },
+  {
+   "q": "Why can a profitable business run out of cash?",
+   "a": "Profit includes credit sales not yet paid, while bills such as wages and suppliers must be paid in cash on time."
+  },
+  {
+   "q": "Give two ways to improve cash flow and one drawback of each.",
+   "a": "Chase debtors for faster payment (may upset customers); delay paying suppliers (may harm the relationship or lose discounts)."
+  }
+ ],
+ "diagrams": [
+  "cashflow"
+ ]
+}

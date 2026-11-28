@@ -1,0 +1,89 @@
+{
+ "title": "Strategic tools",
+ "key": [
+  "SWOT: internal strengths and weaknesses, external opportunities and threats.",
+  "PESTLE examines the external environment: political, economic, social, technological, legal, environmental.",
+  "Ansoff matrix: market penetration (existing/existing), product development, market development, diversification (new/new, highest risk).",
+  "Boston matrix classes products by relative market share and market growth: stars, cash cows, question marks, dogs.",
+  "Decision trees use probabilities and payoffs to compare options under risk.",
+  "Critical path analysis finds the longest route through a project; activities on it have no float.",
+  "Strategy means long-term direction; tactics are short-term actions.",
+  "Use tools together with judgement, not as a substitute."
+ ],
+ "formulas": [
+  "Expected value = sum of (probability x outcome)",
+  "Net gain of an option = expected value - cost of the option",
+  "Critical path = longest path through the network (the shortest possible project time)",
+  "Float = latest start - earliest start",
+  "Relative market share = firm's share / share of the largest rival"
+ ],
+ "eval": [
+  "Tools are only as good as the data and judgement used.",
+  "Qualitative factors and attitudes to risk also matter: a risk-averse owner may reject the highest expected value.",
+  "SWOT is simple but can be a long unprioritised list; Boston ignores other factors such as brand strength.",
+  "Probabilities in decision trees are estimates, so test how sensitive the answer is to them."
+ ],
+ "trap": "On a decision tree, subtract the cost of the option from its expected value, then compare options.",
+ "explain": [
+  "Strategic tools help managers think clearly about big decisions. They turn a messy situation into a simple picture or a calculation.",
+  "SWOT lists what a firm does well and badly inside the business, and what outside might help or hurt. A local gym could note that a new competitor is a threat and a growing health trend is an opportunity.",
+  "The Boston matrix looks at a product range. Cash cows earn steady money that can fund new ideas. Dogs have low share and low growth and may be dropped. Ansoff shows the risk of growth routes, from selling more to current customers to entering new markets with new products.",
+  "Decision trees and critical path analysis add numbers. Trees compare risky options. Critical path shows which tasks cannot be delayed without delaying the whole project."
+ ],
+ "terms": [
+  {
+   "t": "SWOT analysis",
+   "d": "A list of a firm's internal strengths and weaknesses and external opportunities and threats."
+  },
+  {
+   "t": "Expected value",
+   "d": "The average outcome of a risky choice, found by weighting each outcome by its probability."
+  },
+  {
+   "t": "Critical path",
+   "d": "The longest sequence of tasks in a project; any delay on it delays the whole project."
+  },
+  {
+   "t": "Float",
+   "d": "The time a non-critical task can be delayed without delaying the project."
+  },
+  {
+   "t": "Diversification",
+   "d": "Selling new products in new markets, which is the riskiest Ansoff growth route."
+  },
+  {
+   "t": "Cash cow",
+   "d": "A product with high market share in a low-growth market, producing steady cash."
+  }
+ ],
+ "example": {
+  "title": "A decision tree for a new product",
+  "steps": [
+   "Option A, launch a new product: cost 40,000 pounds. 60% chance of a 200,000 pound profit; 40% chance of a 50,000 pound loss.",
+   "EV of A before cost = (0.6 x 200,000) + (0.4 x -50,000) = 120,000 - 20,000 = 100,000.",
+   "Net EV of A = 100,000 - 40,000 = 60,000 pounds.",
+   "Option B, improve the existing product: cost 20,000. 80% chance of 90,000 profit; 20% chance of 10,000.",
+   "EV of B before cost = (0.8 x 90,000) + (0.2 x 10,000) = 72,000 + 2,000 = 74,000.",
+   "Net EV of B = 74,000 - 20,000 = 54,000 pounds.",
+   "Decision: A has the higher net EV (60,000 vs 54,000) but a 40% chance of loss. A risk-averse owner may choose B; one with spare cash and a growth aim would choose A. Probabilities should be tested."
+  ]
+ },
+ "check": [
+  {
+   "q": "Which Ansoff route carries the highest risk?",
+   "a": "Diversification, because it means new products in new markets."
+  },
+  {
+   "q": "What is a cash cow in the Boston matrix?",
+   "a": "A product with high market share in a slow-growing market that generates steady cash."
+  },
+  {
+   "q": "Why do critical path activities matter?",
+   "a": "They have no float, so any delay in them delays the whole project."
+  }
+ ],
+ "diagrams": [
+  "ansoff",
+  "boston"
+ ]
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drill · T-Papers</title>
+<meta name="description" content="Timed past-paper question drill for Edexcel IAL Economics, Business and Accounting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.controls{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:flex-end}
+.q{margin-top:16px}
+.q .meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--muted);font-size:.875rem;margin-bottom:10px}
+.q .meta b{font-family:var(--mono);font-weight:500;color:var(--ink)}
+.q blockquote{margin:0 0 14px;padding:12px 14px;background:var(--bg);border-radius:var(--r);font-size:1.0625rem;line-height:1.55;max-width:70ch}
+.q .stem{color:var(--muted);font-size:.9375rem}
+.timer{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.timer .t{font-family:var(--mono);font-size:2rem;font-weight:500;font-variant-numeric:tabular-nums}
+.timer .t.over{color:#B3261E}
+.timer .b{color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.score{display:flex;flex-wrap:wrap;gap:6px}
+.score button{min-width:44px}
+.res{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.res table{border-collapse:collapse;width:100%;max-width:520px;font-size:.9375rem}
+.res th,.res td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.res td.n{font-family:var(--mono)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav id="nav"></nav>
+  <header class="page">
+    <h1>Drill</h1>
+    <p>Pick a subject and question type, get a random past question, beat the clock. Allow about 1.2 minutes per mark. Check yourself against the mark scheme, then score it.</p>
+  </header>
+
+  <section class="panel controls" aria-label="Drill setup">
+    <div class="group"><h2>Subject</h2><div class="chips" id="subjects" role="group" aria-label="Subject"></div></div>
+    <div class="group"><h2><label for="type">Question type</label></h2><select class="sel" id="type"></select></div>
+    <div class="group"><h2><label for="unit">Unit</label></h2><select class="sel" id="unit"></select></div>
+    <div class="group"><h2><label for="topic">Topic</label></h2><select class="sel" id="topic"></select></div>
+    <div class="group"><h2>&nbsp;</h2><button type="button" class="btn primary" id="go">Next question</button></div>
+  </section>
+
+  <section class="panel q" id="card" aria-live="polite" hidden></section>
+  <section class="panel res" id="res" hidden></section>
+  <div class="state" id="empty" hidden>No questions match. Try another type or unit.</div>
+</div>
+
+<script src="assets/common.js"></script>
+<script>
+const el = id => document.getElementById(id);
+const S = {sub: SUBJECTS[0], type: 'all', unit: 'all', topic: 'all'};
+const MIN_PER_MARK = 1.2;
+let QS = [], PATHS = new Map(), cur = null, t0 = 0, tick = 0, log = [];
+
+const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+const pool = () => QS.filter(q => q.sub === S.sub && q.type !== 'mcq' && (S.type === 'all' || q.type === S.type) && (S.unit === 'all' || String(q.u) === S.unit) && (S.topic === 'all' || q.topics.includes(S.topic)));
+const key = (q, t) => `${q.sub}|${q.y}|${q.s}|${q.u}|${q.v}|${t}`;
+
+function setup() {
+  el('subjects').innerHTML = SUBJECTS.map(s => `<button type="button" class="chip" data-s="${s}" aria-pressed="${s === S.sub}"><span class="dot" style="--c:${SUBJECT_COLOR[s]}"></span>${s}</button>`).join('');
+  const rows = QS.filter(q => q.sub === S.sub);
+  el('type').innerHTML = '<option value="all">Any type</option>' + Object.keys(QTYPE_LABELS).filter(k => k !== 'mcq' && rows.some(q => q.type === k)).map(k => `<option value="${k}">${QTYPE_LABELS[k]}</option>`).join('');
+  el('type').value = S.type;
+  el('unit').innerHTML = '<option value="all">All units</option>' + [...new Set(rows.map(q => q.u))].sort().map(u => `<option value="${u}">Unit ${u}</option>`).join('');
+  el('unit').value = S.unit;
+  el('topic').innerHTML = '<option value="all">All topics</option>' + [...new Set(rows.flatMap(q => q.topics))].sort().map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  el('topic').value = S.topic;
+}
+
+function stop() { clearInterval(tick); tick = 0; }
+
+function show() {
+  const p = pool().filter(q => q.marks >= 2 && q.text.length > 30);
+  if (!p.length) { el('card').hidden = true; el('empty').hidden = false; return; }
+  el('empty').hidden = true;
+  cur = p[Math.floor(Math.random() * p.length)];
+  const budget = Math.round(cur.marks * MIN_PER_MARK * 60);
+  const qp = PATHS.get(key(cur, 'QP')), ms = PATHS.get(key(cur, 'MS'));
+  stop(); t0 = Date.now();
+  const c = el('card'); c.hidden = false; c.style.setProperty('--c', SUBJECT_COLOR[cur.sub]);
+  c.innerHTML = `<div class="meta"><span>${esc(paperLabel(cur))}</span><span>${esc(qLabel(cur))}</span><span><b>${cur.marks}</b> marks</span><span>${esc(QTYPE_LABELS[cur.type])}</span></div>
+    <div class="timer"><span class="t" id="clock">0:00</span><span class="b">budget <b class="mono">${mmss(budget)}</b></span></div>
+    ${cur.stem ? `<p class="stem">${esc(cur.stem)}</p>` : ''}
+    <blockquote>${esc(cur.text)}</blockquote>
+    <div class="row">
+      ${qp ? `<a class="btn" target="_blank" rel="noopener" href="${encodeURI(qp)}#page=${cur.page}">Open question paper, p.${cur.page}</a>` : ''}
+      ${ms ? `<a class="btn" target="_blank" rel="noopener" href="${encodeURI(ms)}">Open mark scheme</a>` : ''}
+    </div>
+    <h2 style="font-size:1rem;margin:16px 0 8px">I scored</h2>
+    <div class="score" role="group" aria-label="Marks scored">${Array.from({length: cur.marks + 1}, (_, i) => `<button type="button" class="btn" data-m="${i}">${i}</button>`).join('')}</div>`;
+  tick = setInterval(() => {
+    const s = (Date.now() - t0) / 1000, k = el('clock');
+    if (!k) return stop();
+    k.textContent = mmss(s); k.classList.toggle('over', s > budget);
+  }, 500);
+  c.scrollIntoView({block: 'nearest'});
+}
+
+function record(m) {
+  const sec = Math.round((Date.now() - t0) / 1000);
+  log.push({q: cur, m, sec});
+  stop();
+  const marks = log.reduce((a, r) => a + r.q.marks, 0), got = log.reduce((a, r) => a + r.m, 0), secs = log.reduce((a, r) => a + r.sec, 0);
+  el('res').hidden = false;
+  el('res').innerHTML = `<h2 style="font-size:1rem;margin:0 0 8px">This session</h2>
+    <table><thead><tr><th>Question</th><th>Score</th><th>Time</th></tr></thead><tbody>${log.slice(-8).reverse().map(r =>
+      `<tr><td>${esc(paperLabel(r.q))} ${esc(qLabel(r.q))}</td><td class="n">${r.m}/${r.q.marks}</td><td class="n">${mmss(r.sec)}</td></tr>`).join('')}</tbody></table>
+    <p class="muted">${log.length} done · <b>${got}/${marks}</b> marks · <b>${(got / (secs / 60)).toFixed(2)}</b> marks per minute</p>`;
+  show();
+}
+
+document.addEventListener('click', e => {
+  const s = e.target.closest('[data-s]'), m = e.target.closest('[data-m]');
+  if (s) { S.sub = s.dataset.s; S.type = 'all'; S.unit = 'all'; S.topic = 'all'; setup(); }
+  else if (m) record(+m.dataset.m);
+});
+el('type').addEventListener('change', e => { S.type = e.target.value; });
+el('unit').addEventListener('change', e => { S.unit = e.target.value; });
+el('topic').addEventListener('change', e => { S.topic = e.target.value; });
+el('go').addEventListener('click', show);
+
+Promise.all([getJSON('questions.json'), getJSON('manifest.json')]).then(([q, man]) => {
+  QS = q;
+  const h = decodeURIComponent(location.hash.slice(1)).split('/');
+  if (SUBJECTS.includes(h[0])) { S.sub = h[0]; if (h[1]) S.topic = h[1]; }
+  for (const f of man.files) PATHS.set(`${f.sub}|${f.y}|${f.s}|${f.u}|${f.v}|${f.t}`, f.p);
+  setup();
+}).catch(err => { el('empty').hidden = false; el('empty').textContent = 'Could not load data: ' + err.message; });
+</script>
+</body>
+</html>

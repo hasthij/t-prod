@@ -1,0 +1,84 @@
+{
+ "title": "Fiscal policy",
+ "explain": [
+  "Fiscal policy is the government's use of its budget to steer the economy. It collects money through taxes such as income tax and VAT, and spends it on things such as the NHS, schools, roads and benefits.",
+  "Think of the government as a very large household. When it spends more than it earns in a year, it runs a deficit and borrows. The pile of all that borrowing is the national debt. In a recession the government may deliberately spend more to boost demand, as the UK did with furlough in 2020.",
+  "Some effects are automatic. In a recession fewer people pay tax and more claim benefits. This cushions the fall in spending without any new law. These are automatic stabilisers.",
+  "Using fiscal policy has costs. Borrowing must be paid back with interest, and large cuts or tax rises can slow growth. After 2010 the UK government cut spending to reduce the deficit, which critics say slowed recovery."
+ ],
+ "key": [
+  "Fiscal policy uses government spending and taxation to influence AD and AS.",
+  "Budget deficit: spending is above revenue in a year. National debt is the total stock of past deficits. A surplus means revenue exceeds spending.",
+  "Expansionary fiscal policy raises G or cuts taxes; contractionary raises taxes or cuts G.",
+  "Automatic stabilisers: tax revenue and benefit spending change with the cycle without new decisions, reducing swings in AD.",
+  "Discretionary policy is a deliberate change in spending or tax rates.",
+  "Direct taxes are on income and profit; indirect taxes are on spending. Progressive taxes take a higher share as income rises; regressive taxes take a lower share.",
+  "Structural deficit exists even at full employment; cyclical deficit arises from a downturn.",
+  "Austerity cuts spending or raises taxes to reduce the deficit."
+ ],
+ "formulas": [
+  "Budget balance = government revenue - government spending (negative = deficit)",
+  "Average tax rate = tax paid / income x 100",
+  "Marginal tax rate = change in tax / change in income x 100",
+  "Deficit as % of GDP = deficit / GDP x 100"
+ ],
+ "eval": [
+  "Crowding out: government borrowing may raise interest rates and reduce private investment.",
+  "Time lags in recognising, deciding and implementing, plus multiplier uncertainty, make fiscal policy hard to time.",
+  "High debt limits future flexibility and raises interest payments, which are costly when rates rise.",
+  "Austerity may cut growth in the short run and make the debt ratio worse, but credibility with markets may be at stake."
+ ],
+ "trap": "Show whether the policy is aimed at AD (demand-side) or AS (supply-side). A tax cut can do both: it raises disposable income (AD) and may improve work incentives (AS).",
+ "terms": [
+  {
+   "t": "Budget deficit",
+   "d": "When government spending is greater than government revenue in a year."
+  },
+  {
+   "t": "National debt",
+   "d": "The total amount the government owes from past borrowing."
+  },
+  {
+   "t": "Automatic stabilisers",
+   "d": "Taxes and benefits that change with the economy and dampen swings in demand."
+  },
+  {
+   "t": "Progressive tax",
+   "d": "A tax that takes a larger percentage from higher incomes."
+  },
+  {
+   "t": "Crowding out",
+   "d": "When government borrowing pushes up interest rates and reduces private investment."
+  },
+  {
+   "t": "Austerity",
+   "d": "Cuts in spending or tax rises aimed at reducing the deficit."
+  }
+ ],
+ "example": {
+  "title": "A 10bn spending boost in a recession",
+  "steps": [
+   "Scenario: the economy has spare capacity, GDP is 2,500bn pounds and MPW is 0.5.",
+   "The government raises spending by 10bn. Multiplier = 1 / 0.5 = 2.",
+   "Rise in GDP = 2 x 10bn = 20bn. This is 20 / 2,500 x 100 = 0.8% extra growth.",
+   "Tax feedback: if the government collects 20% of extra income in tax, extra revenue = 0.2 x 20bn = 4bn.",
+   "Net cost to the budget = 10bn - 4bn = 6bn, so the deficit rises by 6bn, not 10bn.",
+   "Meaning: spending boosts growth, and some of the cost comes back as tax.",
+   "Evaluation: if the economy was at full capacity, the 10bn would mainly raise inflation. Borrowing 6bn may also push up interest rates (crowding out) and the effect arrives after a time lag."
+  ]
+ },
+ "check": [
+  {
+   "q": "A worker earning 1,000 pounds pays 100 in tax; at 2,000 pounds she pays 400. Is the tax progressive?",
+   "a": "Yes. The average rate rises from 10% to 20% as income rises."
+  },
+  {
+   "q": "Why do automatic stabilisers reduce the size of a recession?",
+   "a": "Tax revenue falls and benefit spending rises on their own, so households' disposable income is supported."
+  },
+  {
+   "q": "What is the difference between a budget deficit and national debt?",
+   "a": "The deficit is the shortfall in one year; the debt is the total built up from all past deficits."
+  }
+ ]
+}

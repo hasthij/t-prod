@@ -1,0 +1,91 @@
+{
+ "title": "Final accounts",
+ "explain": [
+  "Final accounts are the financial summary of a year. There are two main ones. The income statement shows whether the business made a profit over the year. The statement of financial position (balance sheet) is a photograph on the last day of the year showing what the business owns and owes.",
+  "Think of a corner shop. The income statement adds up the takings, subtracts what the goods cost and then subtracts running costs like rent and wages. What is left is profit. The statement of financial position lists the shop's fittings, stock, cash, debts and what the owner has put in.",
+  "The trial balance does not show the true picture on its own. At the year end we adjust for accruals (bills owed but not yet paid), prepayments (paid in advance), depreciation, irrecoverable debts and closing inventory. Each adjustment changes both statements, which is why the two always fit together.",
+  "The two statements are linked. Profit from the income statement is added to the owner's equity on the statement of financial position, and the balance sheet always balances: assets equal equity plus liabilities."
+ ],
+ "key": [
+  "Income statement: revenue less cost of sales gives gross profit; less expenses gives profit for the year.",
+  "Statement of financial position: non-current and current assets, liabilities, equity. Assets = equity + liabilities.",
+  "Accruals: expenses owed (current liability); prepayments: paid in advance (current asset).",
+  "Depreciation spreads the cost of a non-current asset over its life; it is a non-cash expense that reduces profit and net book value.",
+  "Irrecoverable debts are written off as an expense. An allowance for receivables is an estimate of future bad debts; only the change in the allowance goes to the income statement.",
+  "Inventory is valued at the lower of cost and net realisable value (prudence).",
+  "Each adjustment has two effects: one in the income statement and one in the statement of financial position.",
+  "Drawings reduce the owner's equity; they are not an expense."
+ ],
+ "terms": [
+  {
+   "t": "Gross profit",
+   "d": "Revenue less cost of sales, before running costs are deducted."
+  },
+  {
+   "t": "Accrual",
+   "d": "An expense that belongs to the year but has not been paid yet; shown as a current liability."
+  },
+  {
+   "t": "Prepayment",
+   "d": "An expense paid in advance for a later period; shown as a current asset."
+  },
+  {
+   "t": "Net book value",
+   "d": "The cost of a non-current asset less its accumulated depreciation."
+  },
+  {
+   "t": "Allowance for receivables",
+   "d": "An estimate of the part of trade receivables that may not be paid."
+  },
+  {
+   "t": "Drawings",
+   "d": "Money or goods the owner takes out of the business for personal use."
+  }
+ ],
+ "formulas": [
+  "Cost of sales = opening inventory + purchases (+ carriage inwards) - closing inventory",
+  "Gross profit = revenue - cost of sales",
+  "Profit for the year = gross profit + other income - expenses",
+  "Net book value = cost - accumulated depreciation",
+  "Closing equity = opening equity + profit - drawings (+ capital introduced)",
+  "Working capital = current assets - current liabilities",
+  "Change in allowance = new allowance - old allowance (charge if increase, credit if decrease)"
+ ],
+ "example": {
+  "title": "Corner shop year end",
+  "steps": [
+   "Trial balance extract: revenue 120,000; opening inventory 8,000; purchases 70,000; rent paid 6,000; wages paid 20,000; irrecoverable debts 1,000. Closing inventory is 10,000.",
+   "Cost of sales = 8,000 + 70,000 - 10,000 = 68,000. Gross profit = 120,000 - 68,000 = 52,000.",
+   "Rent: 1,000 of the 6,000 is for next year (prepayment). Rent expense = 6,000 - 1,000 = 5,000.",
+   "Wages: 2,000 is owed at the year end (accrual). Wages expense = 20,000 + 2,000 = 22,000.",
+   "Depreciation of fittings = 4,000. Irrecoverable debts = 1,000.",
+   "Total expenses = 5,000 + 22,000 + 4,000 + 1,000 = 32,000.",
+   "Profit for the year = 52,000 - 32,000 = 20,000.",
+   "On the statement of financial position: closing inventory 10,000 and rent prepayment 1,000 appear as current assets; the 2,000 wages accrual is a current liability; fittings are shown at cost less 4,000 more depreciation."
+  ]
+ },
+ "eval": [
+  "Depreciation method choices (straight line or reducing balance) and the estimated life change reported profit.",
+  "Provisions and allowances rely on estimates and judgement, so profit can be managed.",
+  "Final accounts are historic and show past results; they do not show cash flows or future prospects.",
+  "Valuing inventory at the lower of cost and NRV is prudent but means some gains are not shown until sold."
+ ],
+ "check": [
+  {
+   "q": "Opening inventory is 5,000, purchases 40,000 and closing inventory 7,000. What is cost of sales?",
+   "a": "5,000 + 40,000 - 7,000 = 38,000."
+  },
+  {
+   "q": "Insurance paid is 1,200 for the year to 31 March, and the business year ends 31 December. What is the prepayment?",
+   "a": "Three months (January to March) belong to next year: 1,200 x 3/12 = 300 prepayment."
+  },
+  {
+   "q": "Why do adjustments affect both statements?",
+   "a": "Because of double entry: each adjustment changes an income statement item and an asset or liability on the statement of financial position."
+  }
+ ],
+ "trap": "Adjustments affect both the income statement and the statement of financial position.",
+ "diagrams": [
+  "finalAccounts"
+ ]
+}

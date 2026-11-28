@@ -1,0 +1,92 @@
+{
+ "title": "Costing and marginal costing",
+ "explain": [
+  "Costing is about finding out what it costs to make a product and using that knowledge to make better decisions. A bakery needs to know what each cake costs, so it can set a price and decide what is worth making.",
+  "Costs fall into two groups. Variable costs, such as flour, rise with each cake made. Fixed costs, such as rent, stay the same however many cakes you bake. Contribution is what each cake earns after its variable cost; it goes first towards paying the fixed costs and then becomes profit.",
+  "Absorption costing shares fixed costs out over every unit made. Marginal costing treats fixed costs as a period cost and only counts variable costs in the unit cost. Both are used, but they value unsold stock differently, so reported profit can differ.",
+  "Break-even analysis asks: how many cakes must I sell to cover all my costs? Beyond that point each extra cake adds contribution as profit. Standard costing and variances then compare what costs should have been with what they really were."
+ ],
+ "key": [
+  "Absorption costing includes a share of fixed overheads in the unit cost; marginal costing includes only variable costs.",
+  "Contribution = selling price less variable cost per unit. Total contribution less fixed costs = profit.",
+  "Break-even point is where total contribution equals fixed costs (profit is zero). Margin of safety is sales above break-even.",
+  "Overheads are absorbed using a rate such as overhead absorption rate per labour hour or per machine hour.",
+  "Variance analysis compares actual with standard cost: favourable if it improves profit, adverse if it reduces profit.",
+  "Make or buy and special order decisions use relevant costs and contribution: accept if contribution is positive and spare capacity exists.",
+  "Absorption profit minus marginal profit = change in inventory units x fixed overhead per unit.",
+  "Target profit units = (fixed costs + target profit) / contribution per unit."
+ ],
+ "terms": [
+  {
+   "t": "Variable cost",
+   "d": "A cost that changes in line with output, such as materials."
+  },
+  {
+   "t": "Fixed cost",
+   "d": "A cost that stays the same whatever the output, in the short run, such as rent."
+  },
+  {
+   "t": "Contribution",
+   "d": "Selling price less variable cost; the amount each unit contributes towards fixed costs and profit."
+  },
+  {
+   "t": "Break-even point",
+   "d": "The level of sales where total revenue equals total cost, so profit is zero."
+  },
+  {
+   "t": "Margin of safety",
+   "d": "How far sales can fall below the budget before the business hits break-even."
+  },
+  {
+   "t": "Overhead absorption rate",
+   "d": "The rate used to share overheads out to units, such as overheads per labour hour."
+  }
+ ],
+ "formulas": [
+  "Contribution per unit = selling price - variable cost",
+  "Break-even units = fixed costs / contribution per unit",
+  "Break-even revenue = break-even units x selling price",
+  "Margin of safety (units) = budgeted sales - break-even sales",
+  "Margin of safety % = margin of safety / budgeted sales x 100",
+  "Target profit units = (fixed costs + target profit) / contribution per unit",
+  "Marginal costing profit = total contribution - fixed costs",
+  "Overhead absorption rate = overheads / activity base"
+ ],
+ "example": {
+  "title": "Cake business: break-even and two costing methods",
+  "steps": [
+   "A cake sells for 20, variable cost is 12 per cake, fixed costs are 24,000 a year. Contribution = 20 - 12 = 8 per cake.",
+   "Break-even units = 24,000 / 8 = 3,000 cakes. Break-even revenue = 3,000 x 20 = 60,000.",
+   "The business makes 4,000 cakes and sells 3,500. Margin of safety = 3,500 - 3,000 = 500 cakes, which is 500 / 3,500 = 14.3 per cent of sales.",
+   "Marginal costing profit = 3,500 x 8 - 24,000 = 28,000 - 24,000 = 4,000. Closing inventory 500 x 12 = 6,000.",
+   "Absorption costing: fixed overhead per cake = 24,000 / 4,000 produced = 6. Full unit cost = 12 + 6 = 18.",
+   "Absorption profit = 3,500 x (20 - 18) = 7,000. Closing inventory 500 x 18 = 9,000.",
+   "Difference in profit = 7,000 - 4,000 = 3,000 = 500 extra units in inventory x 6 fixed cost per unit carried forward.",
+   "Target profit of 10,000 needs (24,000 + 10,000) / 8 = 4,250 cakes."
+  ]
+ },
+ "eval": [
+  "Marginal costing ignores fixed costs in unit cost, but they must still be covered by contribution overall.",
+  "Absorption costing can distort profit when inventory changes, because fixed costs are carried forward in inventory.",
+  "Break-even analysis assumes constant prices and costs and everything made is sold, which is rarely true.",
+  "Standard costs need to be reviewed or variances become meaningless, and variances show what happened, not why."
+ ],
+ "check": [
+  {
+   "q": "A product sells for 50 with variable cost of 30 and fixed costs of 40,000. What is the break-even point?",
+   "a": "Contribution is 20 per unit, so break-even is 40,000 / 20 = 2,000 units."
+  },
+  {
+   "q": "If inventory rises during the year, which costing method gives the higher profit?",
+   "a": "Absorption costing, because some fixed overhead is carried forward in closing inventory instead of being charged this year."
+  },
+  {
+   "q": "What does an adverse variance mean?",
+   "a": "Actual cost or revenue was worse than the standard or budget, so profit is lower than expected."
+  }
+ ],
+ "trap": "Inventory is valued at different amounts under the two methods, so profit differs.",
+ "diagrams": [
+  "breakEven"
+ ]
+}

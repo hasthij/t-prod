@@ -1,0 +1,87 @@
+{
+ "title": "Non-current assets and inventory",
+ "explain": [
+  "Non-current assets are items a business keeps for more than a year, such as ovens, vans and shop fittings. The cost is not charged all in one year because the asset helps earn income for many years. Depreciation spreads the cost across its useful life.",
+  "There are two common methods. Straight line charges the same amount each year. Reducing balance charges a percentage of the asset's remaining book value, so the charge is higher at the start. Depreciation does not set aside cash; it is an accounting allocation.",
+  "When an asset is sold, compare the sale proceeds with its net book value (cost less depreciation to date). If you got more than the book value there is a profit on disposal; less means a loss.",
+  "Inventory (stock) is also valued with rules. When prices change you must decide which units were sold first. FIFO assumes the oldest are sold first and AVCO uses a running average. Inventory is shown at the lower of cost and net realisable value."
+ ],
+ "key": [
+  "Capital expenditure buys or improves non-current assets (put on the statement of financial position). Revenue expenditure is day-to-day running cost (charged to the income statement).",
+  "Depreciation: straight line or reducing balance, based on cost, estimated residual value and useful life.",
+  "Disposal: compare proceeds with net book value for profit or loss on disposal.",
+  "Revaluation changes the carrying value and creates a revaluation reserve in equity, not profit.",
+  "Inventory methods: FIFO and AVCO (LIFO is not allowed under IAS 2).",
+  "Inventory is valued at the lower of cost and net realisable value.",
+  "Depreciation is a non-cash expense; it does not set money aside to replace the asset.",
+  "Costs of getting an asset ready for use (delivery, installation) are part of its cost."
+ ],
+ "terms": [
+  {
+   "t": "Capital expenditure",
+   "d": "Spending on buying or improving long-term assets."
+  },
+  {
+   "t": "Revenue expenditure",
+   "d": "Spending on the day-to-day running of the business."
+  },
+  {
+   "t": "Residual value",
+   "d": "The amount an asset is expected to be worth at the end of its life."
+  },
+  {
+   "t": "Net book value (NBV)",
+   "d": "The cost of an asset less the accumulated depreciation."
+  },
+  {
+   "t": "FIFO",
+   "d": "First in, first out: the oldest inventory is assumed to be sold first."
+  },
+  {
+   "t": "AVCO",
+   "d": "Average cost: inventory is valued at the weighted average cost of units held."
+  }
+ ],
+ "formulas": [
+  "Straight line = (cost - residual value) / useful life",
+  "Reducing balance = rate x net book value",
+  "Net book value = cost - accumulated depreciation",
+  "Profit/loss on disposal = proceeds - NBV",
+  "AVCO unit cost = total cost of units available / number of units available",
+  "Closing inventory = lower of cost and net realisable value"
+ ],
+ "example": {
+  "title": "Machine depreciation, disposal and stock",
+  "steps": [
+   "A machine costs 40,000, residual value 4,000, life 4 years. Straight line = (40,000 - 4,000) / 4 = 9,000 a year.",
+   "Reducing balance at 25 per cent: year 1 = 25 per cent x 40,000 = 10,000, NBV 30,000. Year 2 = 25 per cent x 30,000 = 7,500, NBV 22,500.",
+   "The machine is sold after 2 years for 20,000. Using straight line, NBV = 40,000 - 18,000 = 22,000. Loss on disposal = 20,000 - 22,000 = 2,000 loss.",
+   "Inventory: opening 100 units at 10; buy 200 units at 12; sell 150 units. Cost of units available = 1,000 + 2,400 = 3,400 for 300 units.",
+   "FIFO: cost of sales = 100 x 10 + 50 x 12 = 1,600. Closing inventory = 150 x 12 = 1,800. Check 1,600 + 1,800 = 3,400.",
+   "AVCO: average cost = 3,400 / 300 = 11.33. Cost of sales = 150 x 11.33 = 1,700. Closing inventory = 1,700.",
+   "Prices are rising, so FIFO gives the lowest cost of sales (1,600) and highest profit; AVCO is in between.",
+   "If the 150 closing units could be sold for only 10 each, NRV is 1,500, less than the FIFO cost of 1,800, so inventory is written down to 1,500."
+  ]
+ },
+ "eval": [
+  "FIFO gives higher profit in rising prices because older, cheaper costs go to cost of sales; AVCO smooths the effect and is in between.",
+  "Depreciation methods and lives rely on estimates, so profit can be manipulated.",
+  "Reducing balance matches an asset that loses value quickly, while straight line is simple and consistent.",
+  "Revaluation shows current values but needs a reliable valuation and the revaluation reserve is not distributable profit."
+ ],
+ "check": [
+  {
+   "q": "A van costs 24,000, residual 6,000, life 6 years. What is straight line depreciation?",
+   "a": "(24,000 - 6,000) / 6 = 3,000 a year."
+  },
+  {
+   "q": "An asset with NBV 5,000 is sold for 6,200. What is the result?",
+   "a": "A profit on disposal of 1,200 (6,200 - 5,000)."
+  },
+  {
+   "q": "Is repairing a broken window capital or revenue expenditure?",
+   "a": "Revenue expenditure, because it maintains the building rather than adding a new asset or improving it."
+  }
+ ],
+ "trap": "Reducing balance ignores residual value in the calculation."
+}

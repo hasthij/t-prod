@@ -1,0 +1,80 @@
+{
+ "title": "Operations and quality",
+ "key": [
+  "Production methods: job (one-off), batch (groups of identical items), flow (continuous mass production).",
+  "Lean production cuts waste: JIT (just-in-time), kaizen (continuous improvement), cell production.",
+  "Quality control inspects the product; quality assurance builds checks into the process; TQM makes everyone responsible for quality.",
+  "Capacity utilisation and productivity measure how efficiently resources are used.",
+  "Stock control keeps enough inventory without tying up cash; supply chain management coordinates suppliers and delivery.",
+  "Economies of scale reduce unit cost as output rises; fixed costs are spread over more units.",
+  "Technology and automation raise output but need investment and may reduce jobs.",
+  "Quality failures lead to waste, returns, bad reviews and lost sales."
+ ],
+ "formulas": [
+  "Capacity utilisation = actual output / maximum capacity x 100",
+  "Productivity = output / inputs (for labour, output per worker)",
+  "Unit cost = total cost / output",
+  "Productivity change (%) = (new - old) / old x 100"
+ ],
+ "eval": [
+  "JIT is cost-saving but risky if supply is disrupted or demand surges.",
+  "Quality systems cost money but reduce waste, returns and damage to brand.",
+  "Flow production lowers unit costs but is inflexible; job production is flexible but expensive per unit.",
+  "Very high capacity utilisation leaves no room for rush orders or breakdowns; very low means wasted fixed costs."
+ ],
+ "trap": "JIT cuts stock holding costs but needs reliable suppliers and fast delivery. State the supplier risk.",
+ "explain": [
+  "Operations is how a business turns inputs, such as labour and materials, into products or services. The aim is to do it at the right quality, at a low cost and on time.",
+  "A tailor making wedding dresses uses job production: each item is unique and costly. A car factory uses flow production: thousands of near-identical cars made on a line at a low unit cost.",
+  "Lean production tries to cut waste. Toyota pioneered just-in-time: parts arrive when they are needed, so little cash is tied up in stock. It works only if suppliers are very reliable.",
+  "Quality matters too. Faulty goods cost money in returns and damage brand image. Many firms prevent problems rather than only inspecting at the end."
+ ],
+ "terms": [
+  {
+   "t": "Capacity utilisation",
+   "d": "The percentage of a firm's maximum possible output that it actually produces."
+  },
+  {
+   "t": "Productivity",
+   "d": "How much output is made from each unit of input, such as per worker."
+  },
+  {
+   "t": "Just-in-time",
+   "d": "A system where materials arrive only when needed, keeping stock very low."
+  },
+  {
+   "t": "Kaizen",
+   "d": "Continuous small improvements made by all employees."
+  },
+  {
+   "t": "Total quality management",
+   "d": "A system in which every worker is responsible for quality at every stage."
+  }
+ ],
+ "example": {
+  "title": "A furniture factory reviews its efficiency",
+  "steps": [
+   "Facts: maximum capacity 5,000 chairs a month; actual output 4,000; 20 workers; fixed costs 60,000 pounds a month.",
+   "Capacity utilisation = 4,000 / 5,000 x 100 = 80%.",
+   "Labour productivity = 4,000 / 20 = 200 chairs per worker.",
+   "Fixed cost per chair = 60,000 / 4,000 = 15 pounds.",
+   "Next month output rises to 4,500 with the same 20 workers. Productivity = 4,500 / 20 = 225, a rise of (225 - 200) / 200 x 100 = 12.5%.",
+   "Fixed cost per chair falls to 60,000 / 4,500 = 13.33 pounds, and utilisation is 90%.",
+   "Judgement: higher output cut unit costs. But at 90% utilisation the factory has little spare capacity for rush orders, so a manager should plan maintenance and consider a second shift."
+  ]
+ },
+ "check": [
+  {
+   "q": "A plant makes 900 units with a maximum of 1,200. What is capacity utilisation?",
+   "a": "900 / 1,200 x 100 = 75%."
+  },
+  {
+   "q": "Why does JIT carry risk?",
+   "a": "With almost no stock, any supplier delay can stop production."
+  },
+  {
+   "q": "What is the difference between quality control and quality assurance?",
+   "a": "Quality control inspects finished products; quality assurance builds quality into every stage of the process."
+  }
+ ]
+}

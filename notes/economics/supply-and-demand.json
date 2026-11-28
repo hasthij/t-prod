@@ -1,0 +1,86 @@
+{
+ "title": "Supply and demand",
+ "explain": [
+  "Supply and demand explains how prices are set in a market. Demand is how much buyers want at each price. Supply is how much sellers offer at each price. Where the two match is the equilibrium price.",
+  "Picture a concert with 1,000 seats. If tickets cost 10 pounds, thousands want them and there is excess demand, so touts and sellers push the price up. If they cost 500 pounds, seats are empty, so the price falls. The price settles where demand matches seats available.",
+  "Curves shift when something other than the price changes. A heatwave raises demand for ice cream (demand shifts right). A bad harvest raises costs for farmers and shifts supply of wheat left. In 2022 the energy crisis shifted gas supply left and pushed prices up sharply.",
+  "Price does three jobs. It rations scarce goods to those who will pay, signals where more production is wanted, and gives firms an incentive to supply."
+ ],
+ "key": [
+  "Demand shifts with income, tastes, price of related goods, population and expectations. A price change moves along the demand curve.",
+  "The demand curve slopes down because of diminishing marginal utility and the income and substitution effects.",
+  "Supply shifts with costs, technology, taxes and subsidies, number of firms and weather. The supply curve slopes up because of rising marginal cost.",
+  "Equilibrium is where Qd = Qs. Excess supply pushes price down; excess demand pushes it up.",
+  "Consumer surplus is the area under demand above price; producer surplus is the area above supply below price.",
+  "The price mechanism: rationing, signalling and incentive functions.",
+  "Related ideas: joint demand and supply, composite demand, derived demand, competitive demand.",
+  "Short-run and long-run changes can differ, because supply is often more elastic in the long run."
+ ],
+ "formulas": [
+  "Excess supply = Qs - Qd (at a price above equilibrium)",
+  "Excess demand = Qd - Qs (at a price below equilibrium)",
+  "Consumer surplus = 1/2 x base x height (for a linear demand curve)"
+ ],
+ "eval": [
+  "Real markets rarely clear instantly: prices can be sticky and information is imperfect.",
+  "The size of the shift and the elasticities decide the new price and quantity.",
+  "The model assumes ceteris paribus, but in reality many factors change at once.",
+  "Markets may fail to allocate efficiently where externalities or market power exist."
+ ],
+ "trap": "Label the axes, both curves and the new equilibrium, and show the shift arrow. A price change is a movement along a curve, not a shift.",
+ "terms": [
+  {
+   "t": "Equilibrium",
+   "d": "The price and quantity where demand equals supply and there is no tendency to change."
+  },
+  {
+   "t": "Excess demand",
+   "d": "When quantity demanded is above quantity supplied, usually because price is too low."
+  },
+  {
+   "t": "Consumer surplus",
+   "d": "The gap between what consumers are willing to pay and what they actually pay."
+  },
+  {
+   "t": "Producer surplus",
+   "d": "The gap between the price producers receive and the least they would accept."
+  },
+  {
+   "t": "Ceteris paribus",
+   "d": "Meaning 'all other things equal': changing one factor while keeping the rest fixed."
+  },
+  {
+   "t": "Price mechanism",
+   "d": "The way prices allocate resources by rationing, signalling and giving incentives."
+  }
+ ],
+ "example": {
+  "title": "A market with numbers",
+  "steps": [
+   "Demand: Qd = 100 - 2P. Supply: Qs = 20 + 2P (P in pounds, Q in thousands).",
+   "Equilibrium: 100 - 2P = 20 + 2P, so 80 = 4P, P = 20 pounds and Q = 60 thousand.",
+   "At P = 25: Qd = 50, Qs = 70, so excess supply = 20 thousand. Price must fall.",
+   "At P = 15: Qd = 70, Qs = 50, so excess demand = 20 thousand. Price must rise.",
+   "Income rises, so demand shifts right to Qd = 120 - 2P. New equilibrium: 120 - 2P = 20 + 2P, so P = 25 pounds and Q = 70 thousand. Both price and quantity rise.",
+   "Original consumer surplus: demand hits the price axis at P = 50. CS = 1/2 x 60 x (50 - 20) = 900 thousand pounds. Producer surplus: supply hits the axis at P = 0, so PS = 1/2 x 60 x 20 = 600.",
+   "Evaluation: how much price rises depends on supply elasticity. If supply were very inelastic the price rise would be larger and quantity would rise less."
+  ]
+ },
+ "check": [
+  {
+   "q": "The price of tea rises and quantity demanded falls. Is this a shift or a movement along the demand curve?",
+   "a": "A movement along the curve. A shift needs a change in a non-price factor."
+  },
+  {
+   "q": "What happens to price and quantity if supply shifts left and demand is unchanged?",
+   "a": "Price rises and quantity falls."
+  },
+  {
+   "q": "At P = 8, Qd = 120 and Qs = 80. What is the market state and what happens next?",
+   "a": "Excess demand of 40, so price rises until Qd equals Qs."
+  }
+ ],
+ "diagrams": [
+  "supplyDemand"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "title": "Concepts and standards",
+ "explain": [
+  "Accounting is a language, and like any language it needs shared rules so that different readers understand the same figures in the same way. Concepts are the basic ideas and standards are the detailed written rules.",
+  "Imagine two bakers each telling you their profit. If one counts bread only when the money arrives and the other counts it when it is baked, the numbers are not comparable. Concepts such as accruals and consistency stop that.",
+  "The users of accounts include owners, lenders, employees, government and customers. Each wants reliable information. Accountants must also follow ethical principles such as integrity, objectivity and confidentiality, because users trust the figures.",
+  "Concepts sometimes pull in different directions. Prudence says be cautious with profit, while accruals says record items in the period they belong to. Good accountants use judgement and explain which concept applies."
+ ],
+ "key": [
+  "Going concern: assume the business will continue, so assets are not valued as if being sold off.",
+  "Accruals (matching): record income and expenses when earned or incurred, not when cash moves.",
+  "Prudence: do not overstate assets or profit; recognise losses early and profits only when realised.",
+  "Consistency: use the same methods year to year; changes must be disclosed. Materiality: only items large enough to affect decisions need separate treatment.",
+  "Business entity: the business is separate from its owner. Historic cost: record assets at the price paid. Money measurement: only items measurable in money are recorded.",
+  "International Accounting Standards (IAS) and IFRS set detailed rules, for example IAS 1 (presentation), IAS 2 (inventories), IAS 7 (cash flows), IAS 16 (property, plant and equipment).",
+  "Users: owners, lenders, employees, government, customers and suppliers. Each needs different information.",
+  "Ethics: integrity, objectivity, professional competence, confidentiality and professional behaviour."
+ ],
+ "terms": [
+  {
+   "t": "Going concern",
+   "d": "The assumption that the business will carry on trading for the foreseeable future."
+  },
+  {
+   "t": "Accruals concept",
+   "d": "Income and expenses are recorded in the period they relate to, whenever the cash is paid."
+  },
+  {
+   "t": "Prudence",
+   "d": "Taking care not to overstate assets or profit, and not to understate liabilities or losses."
+  },
+  {
+   "t": "Materiality",
+   "d": "An item is material if leaving it out or misstating it could change a user's decision."
+  },
+  {
+   "t": "Net realisable value (NRV)",
+   "d": "The expected selling price less the costs needed to sell the item."
+  },
+  {
+   "t": "Historic cost",
+   "d": "Recording an asset at what was paid for it, not its current market value."
+  }
+ ],
+ "formulas": [
+  "Inventory value = lower of cost and net realisable value",
+  "Net realisable value = estimated selling price - costs to complete and sell"
+ ],
+ "example": {
+  "title": "Concepts changing a bakery's profit",
+  "steps": [
+   "A bakery's draft profit for the year is 30,000.",
+   "Accruals: an electricity bill of 600 for the last quarter arrives in January. It belongs to this year, so profit falls by 600 to 29,400 and an accrual of 600 is a current liability.",
+   "Prudence and IAS 2: 1,000 bags of flour cost 8 each (8,000) but could now only be sold for 6 each. The inventory is valued at lower of cost and NRV: 1,000 x 6 = 6,000.",
+   "The write-down is 8,000 - 6,000 = 2,000, so profit falls to 29,400 - 2,000 = 27,400.",
+   "Historic cost: the delivery van cost 15,000 and is now worth 20,000. It stays at cost less depreciation; the 5,000 rise is not recorded as profit.",
+   "Business entity: the owner's family holiday of 1,800 paid from the business account is drawings, not an expense, so profit is not reduced.",
+   "Materiality: a 20 stapler is charged as an expense, not listed as an asset, because the amount is too small to matter.",
+   "Final profit = 27,400. Each concept changed a specific figure."
+  ]
+ },
+ "eval": [
+  "Prudence can conflict with accruals: writing off an expense early is cautious but may not match it to the period.",
+  "Historic cost is reliable and verifiable but may not reflect current value, especially in times of inflation.",
+  "Standards improve comparability, but they involve judgement and still allow estimates and choices.",
+  "Materiality is subjective: what is small for a large company may be material for a small shop."
+ ],
+ "check": [
+  {
+   "q": "Which concept says a bill for December electricity received in January belongs in this year's accounts?",
+   "a": "The accruals (matching) concept. The expense relates to the year, so it is accrued."
+  },
+  {
+   "q": "Stock cost 500 and can be sold for 420 after 30 selling costs. At what value is it shown?",
+   "a": "At net realisable value of 390 (420 - 30), because this is lower than cost of 500."
+  },
+  {
+   "q": "Why is the owner's personal spending not an expense of the business?",
+   "a": "Because of the business entity concept, the business is separate from its owner. Such spending is treated as drawings."
+  }
+ ],
+ "trap": "Name the concept and show how it changes a specific figure."
+}

@@ -1,0 +1,82 @@
+{
+ "title": "Supply-side policies",
+ "explain": [
+  "Supply-side policies try to make the economy able to produce more in the long run. Instead of boosting spending, they aim to improve the quality and quantity of workers, machines and ideas.",
+  "Some use free markets. Cutting red tape, selling state firms and reducing income tax are meant to improve incentives for people to work and firms to invest. Others use government spending, such as paying for apprenticeships, broadband and roads.",
+  "The main aim is to shift LRAS right. That raises potential output, so the economy can grow without inflation. It also helps firms compete abroad as productivity goes up.",
+  "The catch is time. Training a worker or building a railway takes years, and success is not certain. That is why governments often prefer short-term tools even though supply-side policy is better for lasting growth."
+ ],
+ "key": [
+  "Supply-side policies aim to raise potential output by shifting LRAS right, and can lower costs and shift SRAS.",
+  "Market-based: deregulation, privatisation, lower taxes, labour market reform and weaker union power, free trade.",
+  "Interventionist: education and training, infrastructure, R&D grants, apprenticeships and investment incentives.",
+  "Aims: raise productivity and competitiveness, cut structural unemployment, lower inflation and boost growth.",
+  "Effects are mostly long term. Training or new roads take years to pay off.",
+  "Examples in the UK: Skills and apprenticeships, tax relief on R&D, changes to benefits to encourage work, planning reforms.",
+  "Hysteresis: long unemployment erodes skills, so supply-side policy helps reverse that.",
+  "They differ from demand-side policies (fiscal and monetary), which shift AD."
+ ],
+ "formulas": [
+  "Labour productivity = output / number of workers (or hours)",
+  "Unit labour cost = labour cost / output"
+ ],
+ "eval": [
+  "Long time lags and high cost: results may take years and need a lot of public money.",
+  "Success depends on how people and firms respond; effects can be uneven between regions and groups.",
+  "Market-based policies can raise inequality; interventionist policies risk government failure and cost.",
+  "Cutting taxes may increase the deficit, and incentives to work may be small."
+ ],
+ "trap": "Do not confuse supply-side policies with demand-side policies that shift AD. The test is which curve moves: LRAS (supply-side) or AD (demand-side).",
+ "terms": [
+  {
+   "t": "Supply-side policy",
+   "d": "Policy that aims to raise the economy's productive capacity."
+  },
+  {
+   "t": "Productivity",
+   "d": "Output produced per worker or per hour worked."
+  },
+  {
+   "t": "Human capital",
+   "d": "The skills and knowledge of the workforce."
+  },
+  {
+   "t": "Deregulation",
+   "d": "Removing rules that restrict how firms operate or compete."
+  },
+  {
+   "t": "Structural unemployment",
+   "d": "Unemployment caused by a mismatch between workers' skills and jobs available."
+  },
+  {
+   "t": "Hysteresis",
+   "d": "The lasting effect of a downturn, such as skills lost through long unemployment."
+  }
+ ],
+ "example": {
+  "title": "Training and new machines at a manufacturer",
+  "steps": [
+   "A firm has 100 workers who each work 40 hours a week: 4,000 hours. Output is 80,000 units, so productivity = 80,000 / 4,000 = 20 units per hour.",
+   "The firm uses an apprenticeship grant and tax relief on new machinery. Output rises to 92,000 units with the same hours.",
+   "New productivity = 92,000 / 4,000 = 23 units per hour, a rise of 15%.",
+   "Wages are 15 pounds per hour. Unit labour cost before = 15 / 20 = 0.75 pounds. After = 15 / 23 = 0.65 pounds, a fall of about 13%.",
+   "Lower unit costs shift SRAS right; the extra capacity shifts LRAS right. Prices can fall and exports become more competitive.",
+   "Cost: the grant and relief cost the government money, and training took time before output rose.",
+   "Evaluation: gains depend on workers staying, demand for the extra output, and whether the benefits spread beyond this firm."
+  ]
+ },
+ "check": [
+  {
+   "q": "Output rises from 500 to 600 units with the same 50 workers. What is the productivity change?",
+   "a": "From 10 to 12 units per worker, a rise of 20%."
+  },
+  {
+   "q": "Why are supply-side policies mostly long term?",
+   "a": "Training, infrastructure and R&D take years to raise productive capacity."
+  },
+  {
+   "q": "How does a supply-side policy differ from cutting interest rates?",
+   "a": "Cutting rates raises AD; supply-side policy raises productive capacity (LRAS)."
+  }
+ ]
+}

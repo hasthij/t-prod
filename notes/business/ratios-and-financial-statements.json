@@ -1,0 +1,87 @@
+{
+ "title": "Ratios and financial statements",
+ "key": [
+  "The income statement shows revenue, costs and profit over a period. The statement of financial position shows assets, liabilities and equity on one date.",
+  "Gross profit = revenue - cost of sales. Operating profit = gross profit - overheads. Net profit also deducts interest and tax.",
+  "Profitability ratios (gross margin, operating margin, net margin, ROCE) show how well the firm turns sales and capital into profit.",
+  "Liquidity ratios (current ratio, acid test) show if the firm can pay short-term debts.",
+  "Gearing shows how much capital comes from long-term borrowing. High gearing means more risk when interest rates rise.",
+  "Capital employed = total equity + non-current liabilities.",
+  "Ratios only mean something when compared with previous years, competitors or the industry.",
+  "Users include managers, investors, banks, suppliers and employees, and each looks at different ratios."
+ ],
+ "formulas": [
+  "Gross margin = gross profit / revenue x 100",
+  "Operating margin = operating profit / revenue x 100",
+  "Net margin = profit for the year / revenue x 100",
+  "ROCE = operating profit / capital employed x 100",
+  "Current ratio = current assets / current liabilities",
+  "Acid test = (current assets - inventory) / current liabilities",
+  "Gearing = non-current liabilities / capital employed x 100"
+ ],
+ "eval": [
+  "Ratios show what has happened, not why. Managers must look at the causes.",
+  "Different accounting policies, year-ends and business models make comparisons between firms hard.",
+  "Accounts are historic, so ratios may not predict the future.",
+  "A good ratio depends on the industry. A supermarket can survive on a low current ratio; a manufacturer usually needs a higher one."
+ ],
+ "trap": "Always interpret a ratio: say if it is good or bad, compare it with something and give a reason. A number alone earns little.",
+ "explain": [
+  "Financial statements are the scorecard of a business. The income statement shows what it earned and spent over the year. The statement of financial position shows what it owns and owes on one day.",
+  "Ratios turn these big numbers into percentages and comparisons. A 2 million pound profit means little until you know it came from 10 million or 100 million of sales.",
+  "Think of Tesco and a small corner shop. Tesco has much larger profits, but ratios let us compare how efficiently each one turns sales into profit and whether each can pay its bills.",
+  "Different people use different ratios. A bank cares about gearing and liquidity; a shareholder cares about profit margins and return on capital."
+ ],
+ "terms": [
+  {
+   "t": "Gross profit",
+   "d": "Revenue minus the direct cost of making or buying what was sold."
+  },
+  {
+   "t": "Operating profit",
+   "d": "Profit after all running costs but before interest and tax."
+  },
+  {
+   "t": "Capital employed",
+   "d": "The long-term money in the business: equity plus non-current liabilities."
+  },
+  {
+   "t": "Liquidity",
+   "d": "The ability of a firm to pay its short-term debts."
+  },
+  {
+   "t": "Gearing",
+   "d": "The share of capital employed that comes from long-term borrowing."
+  },
+  {
+   "t": "Inventory",
+   "d": "Stock of materials and goods held by the business."
+  }
+ ],
+ "example": {
+  "title": "Analysing a small manufacturer",
+  "steps": [
+   "Facts: revenue 800,000; cost of sales 520,000; operating profit 88,000. Current assets 150,000 (inventory 60,000); current liabilities 100,000; non-current liabilities 120,000; equity 280,000 (all pounds).",
+   "Gross profit = 800,000 - 520,000 = 280,000. Gross margin = 280,000 / 800,000 x 100 = 35%.",
+   "Operating margin = 88,000 / 800,000 x 100 = 11%.",
+   "Capital employed = 280,000 + 120,000 = 400,000. ROCE = 88,000 / 400,000 x 100 = 22%.",
+   "Current ratio = 150,000 / 100,000 = 1.5. Acid test = (150,000 - 60,000) / 100,000 = 0.9.",
+   "Gearing = 120,000 / 400,000 x 100 = 30%.",
+   "Judgement: profitability is healthy and gearing is moderate. The acid test of 0.9 is below 1, so the firm relies on selling stock to pay bills. A manager should reduce stock or arrange more working capital and compare with last year and rivals."
+  ]
+ },
+ "check": [
+  {
+   "q": "A firm has revenue of 500,000 and gross profit of 150,000. What is the gross margin?",
+   "a": "150,000 / 500,000 x 100 = 30%."
+  },
+  {
+   "q": "Why is the acid test usually lower than the current ratio?",
+   "a": "It removes inventory, which is the least liquid current asset."
+  },
+  {
+   "q": "A firm's gearing rises from 30% to 55%. What does this suggest?",
+   "a": "It now relies much more on long-term borrowing, so it has higher interest costs and more risk."
+  }
+ ]
+}

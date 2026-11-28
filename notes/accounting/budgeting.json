@@ -1,0 +1,85 @@
+{
+ "title": "Budgeting",
+ "explain": [
+  "A budget is a plan for the future written in money. A bakery owner might say: we will sell 10,000 loaves next quarter, so we need this much flour, this many staff hours and this much cash in the bank.",
+  "The plan is useful for two reasons. First, it helps you prepare, for example by spotting a cash shortage before it happens. Second, it gives you a yardstick. At the end of the period you compare what really happened with the plan and ask why they differ.",
+  "Each part of the business has its own budget, such as sales, production and cash. The master budget pulls them together into a budgeted income statement, cash budget and statement of financial position. The sales budget usually comes first because sales are normally the limit on everything else.",
+  "If activity turns out different from plan, the original budget is no longer a fair comparison. A flexed budget re-works the costs for the actual level of activity, so that managers are judged on what they could control."
+ ],
+ "key": [
+  "A budget is a financial plan for a future period, used for planning, coordination, control and motivation.",
+  "Functional budgets (sales, production, purchases, labour, overheads, cash) combine into the master budget: budgeted income statement, cash budget and statement of financial position.",
+  "The principal budget factor is the main limit on activity (often sales demand). It is budgeted first.",
+  "A flexed budget restates the budget for the actual level of activity: variable costs change with output, fixed costs stay the same.",
+  "Variance = actual less budget. Label it favourable (F) if profit is higher than expected and adverse (A) if lower.",
+  "Management by exception: only large or unusual variances are investigated.",
+  "Participation (involving managers in setting budgets) can motivate, but may create budgetary slack, where managers set easy targets.",
+  "A cash budget shows receipts and payments month by month, so a shortage can be financed in advance."
+ ],
+ "terms": [
+  {
+   "t": "Budget",
+   "d": "A plan for income and spending in a future period, written in money terms."
+  },
+  {
+   "t": "Master budget",
+   "d": "The summary of all functional budgets: budgeted income statement, cash budget and statement of financial position."
+  },
+  {
+   "t": "Flexed budget",
+   "d": "A budget re-calculated for the actual level of activity, so it is a fair comparison."
+  },
+  {
+   "t": "Variance",
+   "d": "The difference between the actual figure and the budget figure."
+  },
+  {
+   "t": "Principal budget factor",
+   "d": "The factor that limits the business most, such as sales demand or scarce materials."
+  },
+  {
+   "t": "Budgetary slack",
+   "d": "Padding added to a budget so that targets are easy to hit."
+  }
+ ],
+ "formulas": [
+  "Variance = actual - budget (label favourable or adverse)",
+  "Flexed budget = budgeted variable cost per unit x actual units + budgeted fixed costs",
+  "Closing cash = opening cash + receipts - payments",
+  "Variance % = variance / budget x 100"
+ ],
+ "example": {
+  "title": "Why a flexed budget matters",
+  "steps": [
+   "Original budget for 10,000 units: price 15, variable cost 9 per unit, fixed costs 20,000.",
+   "Budgeted profit = 10,000 x (15 - 9) - 20,000 = 60,000 - 20,000 = 40,000.",
+   "Actual results for 12,000 units: sales 174,000, variable costs 111,600, fixed costs 21,000.",
+   "Actual profit = 174,000 - 111,600 - 21,000 = 41,400.",
+   "Against the ORIGINAL budget the profit looks 1,400 favourable (41,400 - 40,000). This is misleading because activity was 20 per cent higher.",
+   "Flexed budget for 12,000 units: sales 12,000 x 15 = 180,000; variable costs 12,000 x 9 = 108,000; fixed costs 20,000; profit = 180,000 - 108,000 - 20,000 = 52,000.",
+   "Variances against the flexed budget: sales 174,000 - 180,000 = 6,000 A; variable costs 111,600 - 108,000 = 3,600 A; fixed costs 21,000 - 20,000 = 1,000 A.",
+   "Total = 6,000 + 3,600 + 1,000 = 10,600 adverse, which equals 52,000 - 41,400. The business did worse than it should have for that output."
+  ]
+ },
+ "eval": [
+  "Budgets can be rigid, or become targets that distort behaviour, for example spending the budget just to avoid a cut next year.",
+  "Accuracy depends on reliable forecasts; in a changing market budgets go out of date quickly.",
+  "Participation improves commitment but top-down budgets are faster and tie to overall strategy.",
+  "Budget setting takes time and cost, which small businesses may not justify."
+ ],
+ "check": [
+  {
+   "q": "Why compare actual results with a flexed budget rather than the original?",
+   "a": "Because activity usually differs from plan. The flexed budget shows what costs and profit should have been at the actual output, so the variance is a fair measure of performance."
+  },
+  {
+   "q": "Actual sales were 90,000 against a budget of 95,000. Is the variance favourable or adverse?",
+   "a": "It is 5,000 adverse, because lower sales mean lower profit than planned."
+  },
+  {
+   "q": "What is budgetary slack?",
+   "a": "It is when managers deliberately build in easy targets or extra costs, so the budget is simple to meet. It is a risk of participative budgeting."
+  }
+ ],
+ "trap": "Compare actual with a flexed budget, not the original, when activity differs."
+}

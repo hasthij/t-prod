@@ -1,0 +1,82 @@
+{
+ "title": "Privatisation and competition policy",
+ "explain": [
+  "Privatisation means selling state-owned firms to private investors. In the 1980s the UK government sold British Telecom, British Gas and many others. The idea is that firms owned by shareholders chase profit and so cut waste.",
+  "But some industries are natural monopolies. It would make no sense for five water companies to lay five sets of pipes to one street, so one firm serves the area. Such firms can charge high prices and under-serve customers, so regulators such as Ofwat step in to control prices.",
+  "Competition policy tries to keep markets competitive. The Competition and Markets Authority (CMA) can block mergers that would create too much market power and fine firms that fix prices.",
+  "Both tools aim at the same thing: to make firms lower costs and prices and to protect consumers from the abuse of market power."
+ ],
+ "key": [
+  "Privatisation transfers assets from the public to the private sector. UK examples: British Telecom (1984), British Gas (1986), water (1989), rail.",
+  "Potential gains: profit motive, efficiency, competition, money raised, less political interference. Risks: loss of public interest goals, private monopolies, job cuts.",
+  "Competition policy: the CMA can block or approve mergers, the Competition Act bans cartels and abuse of dominance (fines up to 10% of turnover), and sector regulators control prices.",
+  "Price regulation: a price cap such as RPI - X (or CPI - X) allows price rises below inflation, forcing efficiency gains.",
+  "Natural monopoly: huge fixed costs mean one firm gives the lowest unit cost, so competition is wasteful (water pipes, rail track).",
+  "Deregulation and liberalisation reduce barriers to entry to open markets to competition.",
+  "Nationalisation is the reverse of privatisation. Contracting out and PFI are other ways to involve the private sector.",
+  "Sector regulators include Ofgem (energy), Ofwat (water), Ofcom (communications) and the ORR (rail)."
+ ],
+ "formulas": [
+  "Price cap: allowed price rise = RPI inflation - X",
+  "Concentration ratio = combined market share of top n firms"
+ ],
+ "eval": [
+  "Regulators may be captured by the industry they oversee, or lack information about true costs.",
+  "Outcome depends on whether real competition follows or the state monopoly is simply replaced by a private one.",
+  "Short-term profit motive can mean under-investment (leaks, sewage) and focus on dividends.",
+  "Revenue from sale is a one-off gain, while the government loses future profits."
+ ],
+ "trap": "Privatisation alone does not guarantee more competition. Without entry or regulation, a state monopoly just becomes a private monopoly. Name the specific policy that adds competition.",
+ "terms": [
+  {
+   "t": "Privatisation",
+   "d": "Selling state-owned assets or firms to the private sector."
+  },
+  {
+   "t": "Natural monopoly",
+   "d": "An industry where one firm has the lowest average costs because of very high fixed costs."
+  },
+  {
+   "t": "Price cap",
+   "d": "A limit on how much a regulated firm can raise prices, often linked to inflation minus an efficiency target."
+  },
+  {
+   "t": "CMA",
+   "d": "The Competition and Markets Authority: the UK body that enforces competition law."
+  },
+  {
+   "t": "Regulatory capture",
+   "d": "When a regulator ends up favouring the industry it should be controlling."
+  },
+  {
+   "t": "Deregulation",
+   "d": "Removing rules that limit entry or competition in a market."
+  }
+ ],
+ "example": {
+  "title": "A water company under an RPI - X price cap",
+  "steps": [
+   "Water in England and Wales was privatised in 1989. Pipes are a natural monopoly, so Ofwat sets price limits.",
+   "Suppose the average bill is 400 pounds. RPI inflation is 5% and the efficiency factor X is 2%.",
+   "Allowed price rise = 5% - 2% = 3%. New average bill = 400 x 1.03 = 412 pounds.",
+   "If the firm cuts costs by 4% (more than X = 2%), it keeps the extra gain as profit. This is the incentive to be efficient.",
+   "If it fails to find savings, its profit falls, so it is pushed to improve.",
+   "Consumers gain from limited bill rises, but the firm may cut investment to hit profit targets, leading to leaks and pollution.",
+   "Evaluation: the regulator needs good information about costs to set X, which the firm knows better (asymmetric information)."
+  ]
+ },
+ "check": [
+  {
+   "q": "RPI is 6% and X is 1.5%. What is the allowed price rise?",
+   "a": "6% - 1.5% = 4.5%."
+  },
+  {
+   "q": "Why can't a rival firm easily compete with a water company?",
+   "a": "Building a second pipe network would be very costly and wasteful, so the industry is a natural monopoly."
+  },
+  {
+   "q": "Give one reason privatisation may not lower prices.",
+   "a": "If it creates a private monopoly without competition or effective regulation, the firm can use its market power to charge more."
+  }
+ ]
+}

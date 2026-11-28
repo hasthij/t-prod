@@ -1,0 +1,84 @@
+{
+ "title": "Economic growth and the cycle",
+ "explain": [
+  "Economic growth means a country produces more goods and services over time. We measure it by the percentage rise in real GDP, which is GDP adjusted so that price rises do not make it look bigger than it is.",
+  "Growth does not go up in a straight line. It follows a cycle. In a boom firms hire and spending is strong, then growth slows, sometimes into recession where output falls and unemployment rises. The UK's output fell sharply in 2008-09 and in 2020 during the Covid lockdowns, then recovered.",
+  "Growth can happen two ways. Actual growth is like a half-empty factory filling up. Potential growth is like building a bigger factory. Spare capacity is used up first, so long-run growth needs investment, better skills and new technology.",
+  "Growth is usually good because it raises incomes and tax revenue, but it can cost the environment and widen inequality. GDP per head is a useful but incomplete measure of how well people are living."
+ ],
+ "key": [
+  "Actual growth is a rise in real GDP (using spare capacity). Potential growth is a rise in capacity, shown by LRAS or the PPF shifting out.",
+  "The business cycle has four phases: boom, slowdown, recession and recovery, around a long-run trend.",
+  "Recession is usually defined as two consecutive quarters of falling real GDP. A fall in the growth rate is a slowdown, not a recession.",
+  "Causes of growth: investment, technology, human capital, trade, good institutions and natural resources.",
+  "Benefits: higher living standards, more jobs, more tax revenue, less poverty. Costs: inequality, environmental damage, inflation and resource depletion.",
+  "Real GDP per capita is used to compare living standards. Use PPP exchange rates for comparisons between countries.",
+  "Output gap = actual minus potential output. A negative gap means unemployment and spare capacity; a positive gap means inflationary pressure.",
+  "Sustainable growth does not damage the environment or use up resources needed by future generations."
+ ],
+ "formulas": [
+  "Real GDP = nominal GDP / price index x 100",
+  "Growth rate = (GDP1 - GDP0) / GDP0 x 100",
+  "GDP per capita = GDP / population",
+  "Real GDP per capita growth is roughly real GDP growth minus population growth"
+ ],
+ "eval": [
+  "GDP excludes the informal economy, unpaid work, leisure and environmental damage, so it overstates or understates welfare.",
+  "GDP per capita is an average and hides inequality.",
+  "Fast growth may not be sustainable: it can cause overheating, inflation and pollution.",
+  "Short-run (actual) growth driven by demand is different from long-run (potential) growth driven by supply-side improvements."
+ ],
+ "trap": "A slowdown in growth (say from 3% to 1%) is still growth, not recession. Recession needs real GDP to fall. Also always use real GDP, not nominal, when talking about growth in output.",
+ "terms": [
+  {
+   "t": "Real GDP",
+   "d": "The value of output after removing the effect of price rises."
+  },
+  {
+   "t": "Business cycle",
+   "d": "The regular up and down movement of GDP around its long-run trend."
+  },
+  {
+   "t": "Recession",
+   "d": "Usually two quarters in a row of falling real GDP."
+  },
+  {
+   "t": "Potential output",
+   "d": "The most the economy can produce over time without causing inflation."
+  },
+  {
+   "t": "PPP",
+   "d": "Purchasing power parity: exchange rates adjusted so a pound or dollar buys the same amount in each country."
+  },
+  {
+   "t": "Output gap",
+   "d": "The gap between actual and potential output."
+  }
+ ],
+ "example": {
+  "title": "Real growth for the UK, year 1 to year 2",
+  "steps": [
+   "Year 1: nominal GDP 2,200bn pounds, price index 100, population 67m.",
+   "Year 2: nominal GDP 2,400bn pounds, price index 106, population 67.5m.",
+   "Nominal growth = (2,400 - 2,200) / 2,200 x 100 = 9.1%. This overstates growth because prices rose.",
+   "Real GDP year 2 = 2,400 / 106 x 100 = 2,264bn pounds (to the nearest billion).",
+   "Real growth = (2,264 - 2,200) / 2,200 x 100 = about 2.9%.",
+   "GDP per capita: year 1 = 2,200bn / 67m = 32,836 pounds; year 2 real = 2,264.15bn / 67.5m = 33,543 pounds. Rise of about 2.2%.",
+   "Meaning: the average person is about 2.2% better off in real terms, less than the 2.9% for the whole economy because population grew."
+  ]
+ },
+ "check": [
+  {
+   "q": "Nominal GDP rises 8% while prices rise 5%. Roughly how fast has real GDP grown?",
+   "a": "About 3% (8% minus 5%), more exactly 1.08 / 1.05 - 1 = 2.9%."
+  },
+  {
+   "q": "Why is a fall in the growth rate from 3% to 1% not a recession?",
+   "a": "Output is still rising; recession needs real GDP to fall for two quarters in a row."
+  },
+  {
+   "q": "Why does long-run growth need more than higher demand?",
+   "a": "Once spare capacity is used up, only an increase in productive capacity (investment, skills, technology) can raise output without inflation."
+  }
+ ]
+}

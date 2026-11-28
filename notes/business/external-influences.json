@@ -1,0 +1,75 @@
+{
+ "title": "External influences",
+ "key": [
+  "Economic factors: interest rates, exchange rates, economic growth, inflation, unemployment and consumer incomes.",
+  "Higher interest rates raise loan costs and reduce spending; lower rates encourage borrowing and spending.",
+  "A stronger pound makes exports dearer and imports cheaper; a weaker pound does the reverse.",
+  "Legal and tax changes alter costs and conduct, for example minimum wage, health and safety rules and corporation tax.",
+  "Social and technological change alter demand and ways of working, for example ageing populations and automation.",
+  "Competitor actions, such as price cuts or new products, affect sales and market share.",
+  "Environmental pressure and regulation affect costs and image.",
+  "Businesses respond through pricing, cost control, innovation and strategy."
+ ],
+ "formulas": [],
+ "eval": [
+  "Impact depends on the firm's size, product and flexibility, so state which firms are affected.",
+  "Short-term shocks vs long-term trends need different responses: cut costs for a shock, change strategy for a trend.",
+  "Luxury goods are hit harder by recessions than essentials such as food.",
+  "Firms can only influence some factors (their own prices) but not others (the economy), so forecasting and flexibility matter."
+ ],
+ "trap": "Say which businesses are affected and how: a rate rise hits borrowers and firms selling big-ticket items, not all firms equally.",
+ "explain": [
+  "External influences are things outside a business that it cannot control but must respond to. They include the economy, laws, technology, society and competitors.",
+  "For example, when interest rates rise, a builder with a large loan pays more every month, and customers with mortgages have less to spend on new kitchens. A supermarket selling food is hit much less.",
+  "A change in the exchange rate matters to firms that import or export. When the pound is strong, imported goods become cheaper in the UK but UK exporters find it harder to sell abroad.",
+  "Good managers watch these factors, prepare for different outcomes and adjust prices, costs or products quickly."
+ ],
+ "terms": [
+  {
+   "t": "Interest rate",
+   "d": "The cost of borrowing money, shown as a percentage of the loan."
+  },
+  {
+   "t": "Exchange rate",
+   "d": "The price of one currency in terms of another."
+  },
+  {
+   "t": "Inflation",
+   "d": "A general rise in prices across the economy over time."
+  },
+  {
+   "t": "Recession",
+   "d": "A period when the economy shrinks and spending, output and jobs fall."
+  },
+  {
+   "t": "Competitor",
+   "d": "Another business selling similar products to the same customers."
+  }
+ ],
+ "example": {
+  "title": "A rate rise hits a house builder",
+  "steps": [
+   "Facts: a builder has a 200,000 pound loan. The interest rate rises from 5% to 7%.",
+   "Interest before = 200,000 x 0.05 = 10,000 pounds a year. Interest after = 200,000 x 0.07 = 14,000 pounds a year.",
+   "Extra cost = 14,000 - 10,000 = 4,000 pounds, a 40% rise in interest payments.",
+   "Customers with mortgages also pay more, so fewer can afford new homes and demand falls.",
+   "Cause and effect: higher costs plus lower sales squeezes profit and cash flow at the same time.",
+   "Responses: delay new building projects, cut prices on unsold homes, or fix the interest rate on future loans.",
+   "Judgement: a small builder with high debt is hit hardest. A large builder with cash reserves can cope. The impact depends on size, debt level and how long rates stay high."
+  ]
+ },
+ "check": [
+  {
+   "q": "How does a stronger pound affect a UK exporter?",
+   "a": "Its goods become more expensive for foreign buyers, so sales abroad may fall."
+  },
+  {
+   "q": "Give two ways a business might respond to rising costs from a new law.",
+   "a": "Raise prices or find savings elsewhere, such as automation or cutting waste."
+  },
+  {
+   "q": "Why does the same economic change affect firms differently?",
+   "a": "Firms differ in size, debt, products and customers, so some are more exposed than others."
+  }
+ ]
+}

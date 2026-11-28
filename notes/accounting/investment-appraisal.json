@@ -1,0 +1,87 @@
+{
+ "title": "Investment appraisal",
+ "explain": [
+  "Investment appraisal helps a business decide whether a big purchase is worth it. A bakery might spend 50,000 on a new oven and ask: will the extra income pay for the oven, and how quickly?",
+  "There are several methods. Payback asks how long it takes to get the money back. Accounting rate of return (ARR) expresses the average yearly profit as a percentage of the investment. Net present value (NPV) says that money received later is worth less than money now, so future cash is discounted.",
+  "The time value of money is the key idea behind NPV: 100 today could be invested and be worth more in a year, so 100 received in a year is worth less than 100 today. If the NPV is positive, the project earns more than the required return and should usually be accepted.",
+  "Numbers are only part of the decision. Risk, how reliable the forecasts are, effect on staff and customers and the business's strategy also matter."
+ ],
+ "key": [
+  "Payback: time taken for cumulative cash inflows to recover the initial investment.",
+  "ARR: average annual profit (after depreciation) as a percentage of the initial (or average) investment.",
+  "NPV: discount each year's cash flow using the cost of capital, add them and subtract the initial cost.",
+  "Accept if NPV is positive. Choose the project with the highest NPV where projects compete.",
+  "Discount factor for year n = 1 / (1 + r) to the power n, or taken from tables.",
+  "IRR is the discount rate at which NPV is zero; accept if it is above the required return.",
+  "Payback and ARR are simple; NPV considers the time value of money and all cash flows.",
+  "Consider non-financial factors and risk, and the accuracy of forecasts."
+ ],
+ "terms": [
+  {
+   "t": "Payback period",
+   "d": "The time needed for a project's cash inflows to repay the money spent."
+  },
+  {
+   "t": "Accounting rate of return (ARR)",
+   "d": "Average annual profit as a percentage of the amount invested."
+  },
+  {
+   "t": "Net present value (NPV)",
+   "d": "The total of future cash flows in today's money, less the initial cost."
+  },
+  {
+   "t": "Discount factor",
+   "d": "The number that converts a future cash flow into its value today."
+  },
+  {
+   "t": "Cost of capital",
+   "d": "The return the business must earn to satisfy its providers of finance; used as the discount rate."
+  },
+  {
+   "t": "Internal rate of return (IRR)",
+   "d": "The discount rate at which the NPV of a project is zero."
+  }
+ ],
+ "formulas": [
+  "Payback = years before full recovery + remaining amount / cash flow of the next year",
+  "Average annual profit = (total cash inflows - initial cost + residual value) / years",
+  "ARR = average annual profit / initial investment x 100",
+  "Present value = cash flow x discount factor",
+  "Discount factor = 1 / (1 + r) to the power n",
+  "NPV = sum of (cash flow x discount factor) - initial cost"
+ ],
+ "example": {
+  "title": "New oven costing 50,000",
+  "steps": [
+   "The oven costs 50,000 and will be sold for 5,000 after 4 years. Cash inflows are 18,000, 20,000, 22,000 and 16,000. Cost of capital is 10 per cent.",
+   "Payback: cumulative cash is 18,000, 38,000 then 60,000. After year 2 the business still needs 12,000. Year 3 gives 22,000, so 12,000 / 22,000 = 0.55. Payback is about 2.55 years (about 2 years 7 months).",
+   "ARR: total inflows 18,000 + 20,000 + 22,000 + 16,000 = 76,000. Total depreciation = 50,000 - 5,000 = 45,000. Total profit = 76,000 - 45,000 = 31,000.",
+   "Average annual profit = 31,000 / 4 = 7,750. ARR = 7,750 / 50,000 x 100 = 15.5 per cent.",
+   "NPV at 10 per cent, discount factors 0.909, 0.826, 0.751, 0.683: 18,000 x 0.909 = 16,362; 20,000 x 0.826 = 16,520; 22,000 x 0.751 = 16,522; 16,000 x 0.683 = 10,928.",
+   "Residual value 5,000 x 0.683 = 3,415 (received at the end of year 4).",
+   "Total present value = 16,362 + 16,520 + 16,522 + 10,928 + 3,415 = 63,747.",
+   "NPV = 63,747 - 50,000 = 13,747. It is positive, so on financial grounds the oven should be bought."
+  ]
+ },
+ "eval": [
+  "Payback ignores the time value of money and cash flows after the payback date.",
+  "ARR uses profit, not cash, and ignores timing, so it is easy to understand but less accurate.",
+  "Forecast cash flows are uncertain and the discount rate is subjective, so NPV is only as good as the estimates.",
+  "Non-financial factors such as quality, staff morale and environmental impact may outweigh the numbers."
+ ],
+ "check": [
+  {
+   "q": "A project costs 30,000 and returns 10,000 a year. What is the payback period?",
+   "a": "30,000 / 10,000 = 3 years."
+  },
+  {
+   "q": "Why is cash received in year 3 worth less than the same cash today?",
+   "a": "Because of the time value of money: cash today can be invested to earn a return, and future cash is riskier."
+  },
+  {
+   "q": "What does a negative NPV tell you?",
+   "a": "The project earns less than the required rate of return, so it should normally be rejected."
+  }
+ ],
+ "trap": "ARR uses profit, not cash flow: subtract depreciation."
+}

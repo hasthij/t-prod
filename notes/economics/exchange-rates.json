@@ -1,0 +1,83 @@
+{
+ "title": "Exchange rates",
+ "explain": [
+  "An exchange rate is just a price: how much of one currency you need to buy another. If you go on holiday to New York, you swap pounds for dollars at the day's rate. A higher rate for the pound means your holiday is cheaper.",
+  "For firms, the rate affects prices. When the pound falls, a UK car costs fewer dollars in the US, so it is cheaper to American buyers. When the pound rises, imported goods like French wine cost fewer pounds in UK shops.",
+  "Rates change because people want more or less of a currency. If the Bank of England raises interest rates, investors want pounds to earn the higher return, so the pound tends to rise. If investors lose confidence in the UK, as after the 2016 Brexit vote and 2022 mini-budget, the pound fell.",
+  "Governments care because a weak currency helps exporters but raises inflation, and a strong currency does the reverse. Some countries try to hold the rate steady by buying and selling currency."
+ ],
+ "key": [
+  "The exchange rate is the price of one currency in terms of another, for example 1 pound = 1.25 US dollars.",
+  "Floating: set by demand and supply in the foreign exchange market. Fixed: pegged by the central bank. Managed float: the central bank intervenes when needed.",
+  "Demand for pounds comes from foreigners buying UK exports, investing in the UK and speculating. Supply of pounds comes from UK residents buying imports and investing abroad.",
+  "Floating rates rise (appreciate) or fall (depreciate). Fixed rates are revalued (up) or devalued (down) by the government.",
+  "A depreciation makes exports cheaper abroad and imports dearer, improving the trade balance if demand is elastic enough, but raises import prices and inflation.",
+  "An appreciation lowers import prices and inflation but makes exports less competitive.",
+  "Influences: interest rate differences, relative inflation, speculation, the trade balance, FDI and confidence in the economy.",
+  "Fixed and managed rates need the central bank to buy or sell currency from reserves or change interest rates."
+ ],
+ "formulas": [
+  "% change in exchange rate = (new rate - old rate) / old rate x 100",
+  "Foreign price = home price x exchange rate (when the rate is foreign currency per pound)",
+  "Home price = foreign price / exchange rate"
+ ],
+ "eval": [
+  "The effect depends on the elasticity of demand for exports and imports (Marshall-Lerner condition) and on time lags (J-curve).",
+  "Volatility creates uncertainty for traders and investors, which may reduce trade and investment.",
+  "Exporters may not cut prices after depreciation but keep a higher profit margin, so volumes may rise less.",
+  "A weak currency raises costs for firms that import raw materials, which can offset the gain in competitiveness."
+ ],
+ "trap": "Check the direction. If the pound falls from 1.30 to 1.20 dollars, each pound buys fewer dollars: it has depreciated. Always say which currency you are describing.",
+ "terms": [
+  {
+   "t": "Appreciation",
+   "d": "A rise in the value of a currency against another in a floating system."
+  },
+  {
+   "t": "Depreciation",
+   "d": "A fall in the value of a currency against another in a floating system."
+  },
+  {
+   "t": "Devaluation",
+   "d": "A deliberate lowering of a fixed exchange rate by the government."
+  },
+  {
+   "t": "Foreign exchange reserves",
+   "d": "Stocks of foreign currency held by the central bank to support the exchange rate."
+  },
+  {
+   "t": "Speculation",
+   "d": "Buying or selling a currency to profit from expected changes in its value."
+  },
+  {
+   "t": "Managed float",
+   "d": "A floating rate where the central bank steps in to limit large moves."
+  }
+ ],
+ "example": {
+  "title": "The pound falls from 1.30 to 1.20 dollars",
+  "steps": [
+   "Starting rate: 1 pound = 1.30 dollars. A UK car costs 20,000 pounds, so the US price is 20,000 x 1.30 = 26,000 dollars.",
+   "Pound depreciates to 1.20 dollars. Change = (1.20 - 1.30) / 1.30 x 100 = -7.7%.",
+   "New US price of the UK car = 20,000 x 1.20 = 24,000 dollars. This is 2,000 dollars cheaper, a fall of 7.7%.",
+   "A US good costing 100 dollars cost 100 / 1.30 = 76.92 pounds before. Now it costs 100 / 1.20 = 83.33 pounds, a rise of 8.3%.",
+   "If PED for UK cars in the US is 1.5, quantity demanded rises by about 1.5 x 7.7 = 11.5%. UK exports grow.",
+   "Meaning: exports become more competitive and imports dearer. Inflation may rise because imported goods and raw materials cost more.",
+   "Evaluation: effect depends on PED, spare capacity at UK firms, and whether car makers import parts priced in dollars."
+  ]
+ },
+ "check": [
+  {
+   "q": "The pound goes from 1.25 to 1.35 dollars. Has it appreciated or depreciated, and what happens to UK exports?",
+   "a": "It has appreciated. UK exports become dearer in dollars, so demand for them tends to fall."
+  },
+  {
+   "q": "Why might the Bank of England raising interest rates strengthen the pound?",
+   "a": "Higher returns attract foreign savers, who need to buy pounds, so demand for pounds rises."
+  },
+  {
+   "q": "Why might a depreciation raise inflation?",
+   "a": "Imports and imported raw materials cost more in pounds, and cheaper exports raise AD."
+  }
+ ]
+}

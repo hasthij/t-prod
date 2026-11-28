@@ -1,0 +1,84 @@
+{
+ "title": "Labour markets",
+ "explain": [
+  "Firms hire workers because customers want what the workers make. Because of this, demand for labour is a derived demand. If more people want coffee, cafes hire more baristas.",
+  "How many workers a firm hires depends on what each extra worker adds to the firm's revenue. This is called the marginal revenue product (MRP). A firm will hire another worker only if the extra revenue is at least as much as the wage.",
+  "The supply of workers depends on pay, but also on hours, location and how easily workers can retrain. A nurse cannot become an engineer overnight, which makes some labour markets slow to adjust.",
+  "Wages can be pushed above or below the competitive level. Unions or a minimum wage can lift them. A monopsony, such as a town where one hospital employs most nurses, can hold them down. In that case a minimum wage can raise both pay and jobs."
+ ],
+ "key": [
+  "Demand for labour is derived from demand for the product. It depends on marginal revenue product (MRP): the extra revenue from one more worker.",
+  "Supply of labour depends on the wage, non-wage factors (hours, working conditions), migration, population and occupational and geographical mobility.",
+  "In a competitive market the wage is set where labour demand meets labour supply. A firm hires up to the point where MRP = wage.",
+  "Wage differentials arise from skills, qualifications, risk, compensating differences, discrimination and union power.",
+  "Trade unions and a minimum wage above equilibrium can raise wages but may cause unemployment in a competitive market.",
+  "Monopsony: a single or dominant employer pays below the competitive wage and hires fewer workers, setting MRC = MRP.",
+  "Wage elasticity of demand for labour measures how employment responds to wage changes.",
+  "Economic rent is earnings above transfer earnings (the minimum needed to keep a worker in the job)."
+ ],
+ "formulas": [
+  "MRP = MP x MR (= MP x price in perfect competition)",
+  "Profit-maximising employment: MRP = MRC (= wage in a competitive labour market)",
+  "Wage elasticity of demand for labour = % change in employment / % change in wage",
+  "Economic rent = actual earnings - transfer earnings"
+ ],
+ "eval": [
+  "A minimum wage may not reduce jobs if the employer has monopsony power, and may raise productivity and spending.",
+  "Geographical and occupational immobility slow adjustment, so wage differences and unemployment can persist.",
+  "Wage elasticity matters: only if labour demand is elastic do higher wages cost many jobs.",
+  "Technology and automation can change demand for different skills, affecting who gains from wage rises."
+ ],
+ "trap": "Wage elasticity of demand matters: only if demand for labour is elastic do higher wages cost many jobs. Also remember that labour demand is derived, so a rise in product demand shifts it right.",
+ "terms": [
+  {
+   "t": "Derived demand",
+   "d": "Demand for a factor that comes from demand for the good it helps to make."
+  },
+  {
+   "t": "MRP",
+   "d": "Marginal revenue product: the extra revenue earned from employing one more worker."
+  },
+  {
+   "t": "Monopsony",
+   "d": "A market with a single buyer, here a single or dominant employer."
+  },
+  {
+   "t": "Occupational immobility",
+   "d": "Difficulty moving between jobs because of different skills."
+  },
+  {
+   "t": "Geographical immobility",
+   "d": "Difficulty moving between regions because of housing, family or costs."
+  },
+  {
+   "t": "Transfer earnings",
+   "d": "The minimum payment needed to keep a worker in their current job."
+  }
+ ],
+ "example": {
+  "title": "A cafe deciding how many workers to hire",
+  "steps": [
+   "Each extra cup sells for 2 pounds, so MRP = marginal product x 2.",
+   "Extra cups per day from workers 1 to 6: 30, 28, 25, 20, 14, 8. MRP in pounds: 60, 56, 50, 40, 28, 16.",
+   "The wage is 30 pounds a day. Hire while MRP is at least the wage: worker 4 (40) is hired, worker 5 (28) is not. The cafe employs 4.",
+   "The minimum wage is raised to 45 pounds. Worker 3 (MRP 50) still pays for themselves; worker 4 (40) no longer does. Employment falls from 4 to 3, a fall of 25%.",
+   "Workers who keep their jobs gain 15 pounds a day; those who lose jobs lose all income.",
+   "Monopsony case: if the cafe were the only employer in town and paid below MRP, a minimum wage between the old wage and MRP could raise wages and employment.",
+   "Evaluation: the result depends on the size of the rise, the elasticity of labour demand, and whether employers have power over wages."
+  ]
+ },
+ "check": [
+  {
+   "q": "A worker adds 12 units a day and the product sells at 5 pounds each. The wage is 70 pounds. Should the firm hire?",
+   "a": "MRP = 12 x 5 = 60, which is below the wage of 70, so no."
+  },
+  {
+   "q": "Why is demand for labour called a derived demand?",
+   "a": "It depends on demand for the good or service the labour produces."
+  },
+  {
+   "q": "Why might a minimum wage raise employment under monopsony?",
+   "a": "The monopsonist pays below MRP and hires too few; a higher wage raises supply and makes hiring more workers worthwhile."
+  }
+ ]
+}

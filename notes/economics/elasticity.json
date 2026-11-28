@@ -1,0 +1,89 @@
+{
+ "title": "Elasticity",
+ "explain": [
+  "Elasticity measures how strongly people or firms react to a change. If petrol goes up 10% and people cut buying by only 3%, demand is inelastic: they need petrol to get to work. If a brand of crisps goes up 10% and people cut buying by 30%, demand is elastic: they can easily switch.",
+  "PED looks at price. YED looks at income: when incomes rise, demand for restaurant meals rises by more than income (luxury), while demand for supermarket own-brand beans may fall (inferior). XED looks at the price of another good: if Pepsi gets dearer, Coke demand rises (substitutes).",
+  "This matters for business and government. A firm with inelastic demand can raise prices and earn more revenue. A government taxing cigarettes or petrol expects to raise revenue because demand is inelastic.",
+  "Time is key. In the short run people cannot easily change habits, so demand is more inelastic. Over years they find substitutes, so demand becomes more elastic."
+ ],
+ "key": [
+  "PED measures how much quantity demanded responds to a price change. It is elastic if |PED| is above 1 and inelastic if it is below 1. PED is normally negative.",
+  "PED determinants: availability of substitutes, necessity or luxury, share of income spent, time period and addictiveness.",
+  "If demand is elastic, a price rise cuts total revenue; if inelastic, a price rise increases total revenue.",
+  "YED is positive for normal goods and negative for inferior goods. Luxuries have YED above 1; necessities have YED between 0 and 1.",
+  "XED is positive for substitutes and negative for complements. A bigger number means a closer link.",
+  "PES is higher with spare capacity, stocks of goods, easy factor mobility and a longer time period.",
+  "PED varies along a straight-line demand curve: elastic at high prices and inelastic at low prices.",
+  "Firms use PED to set prices and governments use it to predict tax revenue and the effect of taxes on demand."
+ ],
+ "formulas": [
+  "PED = % change in Qd / % change in P",
+  "YED = % change in Qd / % change in income",
+  "XED = % change in Qd of good A / % change in price of good B",
+  "PES = % change in Qs / % change in P",
+  "% change = change / original value x 100",
+  "Total revenue = price x quantity"
+ ],
+ "eval": [
+  "Elasticity changes along a demand curve and over time, so one figure can mislead.",
+  "Estimates rely on data that may be out of date or hard to separate from other factors such as income or tastes.",
+  "Short-run and long-run elasticity differ: petrol demand is very inelastic in a month but more elastic over years as people change cars.",
+  "Policy impact depends on elasticity: a tax on a good with inelastic demand raises revenue but may do little to reduce consumption."
+ ],
+ "trap": "Do not drop the sign on XED and YED: the sign carries the meaning (substitute or complement, normal or inferior). For PED, say you are using the absolute value if you ignore the minus.",
+ "terms": [
+  {
+   "t": "PED",
+   "d": "Price elasticity of demand: how much quantity demanded changes when price changes."
+  },
+  {
+   "t": "Inelastic",
+   "d": "A change in price causes a smaller percentage change in quantity (elasticity below 1)."
+  },
+  {
+   "t": "YED",
+   "d": "Income elasticity of demand: how much demand changes when income changes."
+  },
+  {
+   "t": "XED",
+   "d": "Cross elasticity of demand: how much demand for one good changes when the price of another good changes."
+  },
+  {
+   "t": "PES",
+   "d": "Price elasticity of supply: how much quantity supplied changes when price changes."
+  },
+  {
+   "t": "Normal good",
+   "d": "A good whose demand rises when income rises."
+  }
+ ],
+ "example": {
+  "title": "A rise in UK petrol price",
+  "steps": [
+   "Petrol rises from 1.50 pounds to 1.65 pounds per litre. % change in price = 0.15 / 1.50 x 100 = +10%.",
+   "Quantity demanded falls from 1,000m to 970m litres. % change = -30 / 1,000 x 100 = -3%.",
+   "PED = -3% / +10% = -0.3. This is inelastic (0.3 is below 1).",
+   "Revenue before = 1.50 x 1,000m = 1,500m pounds. Revenue after = 1.65 x 970m = 1,600.5m pounds. Revenue rises, as expected for inelastic demand.",
+   "Meaning: drivers need to travel, so a tax on petrol raises revenue but does not cut driving much.",
+   "Other elasticities: if the price of Pepsi rises 10% and Coke demand rises 5%, XED = +5 / +10 = +0.5 (substitutes). If incomes rise 4% and restaurant meals demand rises 8%, YED = +8 / +4 = +2 (a luxury).",
+   "Evaluation: over several years drivers buy efficient cars and use trains, so long-run PED is larger."
+  ]
+ },
+ "check": [
+  {
+   "q": "Price rises 5% and quantity demanded falls 15%. What is PED and what happens to revenue?",
+   "a": "PED = -15 / 5 = -3, which is elastic, so total revenue falls."
+  },
+  {
+   "q": "YED is -0.4. What type of good is this?",
+   "a": "An inferior good: demand falls as income rises."
+  },
+  {
+   "q": "Why is PES usually lower in the short run than in the long run?",
+   "a": "Firms cannot quickly change capacity, hire and train staff or build new factories, so output responds slowly to price."
+  }
+ ],
+ "diagrams": [
+  "elasticity"
+ ]
+}

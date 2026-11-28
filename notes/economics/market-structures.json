@@ -1,0 +1,87 @@
+{
+ "title": "Market structures",
+ "explain": [
+  "Economists group markets by how many firms there are and how easily rivals can enter. At one extreme, farmers selling identical wheat are price takers. At the other, one firm controls a market.",
+  "In perfect competition no firm can set its price. In monopoly the seller can choose price and output, so it limits output to earn more. Most real markets lie in between. UK supermarkets are an oligopoly: a few large firms (Tesco, Sainsbury's, Asda, Morrisons) watch each other's prices closely.",
+  "In oligopoly firms are interdependent. If one cuts price, rivals may follow, so firms often compete on branding and service instead. Sometimes they secretly agree prices, which is called collusion, and competition authorities punish it.",
+  "Market structure matters for consumers: more competition usually means lower prices and more choice. But large firms can gain economies of scale and invest more in innovation."
+ ],
+ "key": [
+  "Perfect competition: many firms, homogeneous product, free entry and exit, perfect information, price takers. AR = MR = demand. Only normal profit in the long run.",
+  "Monopoly: a single seller (in UK law a share above 25% can trigger action), high barriers to entry, price maker. MR is below AR. Supernormal profit is possible.",
+  "Price discrimination needs market power, separate markets that cannot be resold, and different price elasticities in each.",
+  "Oligopoly: few large firms, interdependence, high barriers. Outcomes include collusion (cartels), price rigidity (kinked demand) and non-price competition.",
+  "Game theory: firms' best choice depends on rivals' choices. A prisoner's dilemma shows why collusion can break down.",
+  "Monopolistic competition: many firms, differentiated products, low barriers. Normal profit in the long run with spare capacity.",
+  "Contestable markets: low sunk costs and low barriers mean the threat of entry limits prices even with few firms.",
+  "Concentration ratio shows market share held by the largest firms and helps judge market power."
+ ],
+ "formulas": [
+  "Concentration ratio (CRn) = combined market share of the top n firms",
+  "AR = TR / Q; MR = change in TR / change in Q",
+  "Profit-maximising output: MC = MR",
+  "Supernormal profit = (AR - AC) x Q"
+ ],
+ "eval": [
+  "Monopolies can gain economies of scale and fund R&D (dynamic efficiency), but may charge higher prices and be X-inefficient.",
+  "Collusion is hard to sustain because each firm gains by cheating, and it is illegal in the UK and EU.",
+  "A market with few firms can still be contestable, so market share alone may overstate power.",
+  "Perfect competition is a benchmark: real markets are never exactly perfect."
+ ],
+ "trap": "Say which assumptions of perfect competition fail (for example differentiated products or barriers), not just that the market is imperfect. Also, in monopoly, price is read off the demand (AR) curve above where MC = MR.",
+ "terms": [
+  {
+   "t": "Price taker",
+   "d": "A firm that must accept the market price because it is too small to influence it."
+  },
+  {
+   "t": "Barriers to entry",
+   "d": "Obstacles that stop new firms from entering a market."
+  },
+  {
+   "t": "Supernormal profit",
+   "d": "Profit above the minimum needed to keep a firm in the market."
+  },
+  {
+   "t": "Interdependence",
+   "d": "When a firm's best decision depends on how rivals react."
+  },
+  {
+   "t": "Collusion",
+   "d": "An agreement between firms to fix prices or limit output."
+  },
+  {
+   "t": "Contestable market",
+   "d": "A market where it is easy to enter and exit, so existing firms act as if rivals might arrive."
+  }
+ ],
+ "example": {
+  "title": "A monopoly choosing price and output",
+  "steps": [
+   "Demand (AR): P = 50 - Q (Q in thousands, P in pounds). MC = AC = 10 pounds constant.",
+   "Total revenue = P x Q = 50Q - Q squared. MR = 50 - 2Q.",
+   "Profit maximisation: MR = MC, so 50 - 2Q = 10, giving Q = 20 thousand.",
+   "Price from the demand curve: P = 50 - 20 = 30 pounds.",
+   "Supernormal profit = (30 - 10) x 20 = 400 thousand pounds.",
+   "If the market were perfectly competitive: P = MC, 50 - Q = 10, Q = 40 thousand, P = 10 and profit = 0. Deadweight loss from monopoly = 1/2 x (40 - 20) x (30 - 10) = 200 thousand pounds.",
+   "Evaluation: in practice entry or regulation can erode the profit, and the monopolist might use profits to innovate."
+  ]
+ },
+ "check": [
+  {
+   "q": "Four firms have shares of 30%, 25%, 15% and 10%. What is the four-firm concentration ratio?",
+   "a": "30 + 25 + 15 + 10 = 80%."
+  },
+  {
+   "q": "Why is a monopoly's MR below its price?",
+   "a": "To sell more it must lower the price on all units, so the extra revenue from one more unit is less than the price."
+  },
+  {
+   "q": "Why can collusion in an oligopoly break down?",
+   "a": "Each firm can gain by secretly undercutting the agreed price, and if all do so the agreement fails."
+  }
+ ],
+ "diagrams": [
+  "monopoly"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "title": "Trade and protectionism",
+ "explain": [
+  "Trade lets countries get goods they cannot make well. The UK imports bananas because growing them here would cost far more than the value of what we give up. In return, we export services such as banking and law, which we make well.",
+  "The idea of comparative advantage is that a country should specialise in what it gives up least to produce. A top lawyer may type faster than her assistant but should still hire an assistant, because her time is worth more in court. Countries are the same.",
+  "Governments sometimes restrict trade to protect local jobs or young industries. A tariff is a tax on imports, so imports cost more and home producers sell more. Consumers pay higher prices, though, and other countries may hit back, as in the 2018-19 US-China tariff war.",
+  "Countries also join trade blocs to trade freely among themselves. The EU is a customs union and single market. The UK left it in 2020 and now trades under a trade agreement."
+ ],
+ "key": [
+  "Comparative advantage: a country should specialise in the good with the lowest opportunity cost, even if it is better at making everything (absolute advantage).",
+  "Trade lets countries consume beyond their PPF, widens choice, and gives economies of scale and competition.",
+  "Tariffs raise price, cut imports and raise government revenue; quotas limit quantity and the extra price goes to foreign suppliers; subsidies help domestic firms; other barriers include embargoes and regulations.",
+  "Arguments for protection: infant industries, dumping, protecting jobs, strategic sectors, balance of payments. Against: higher prices, retaliation, inefficiency.",
+  "Trade blocs: free trade area (no internal tariffs), customs union (common external tariff), common market (free movement of factors), monetary union.",
+  "Trade creation: shifting to a cheaper producer within the bloc. Trade diversion: shifting from a cheaper outside producer to a dearer one inside.",
+  "Terms of trade measure the price of exports against imports.",
+  "The WTO promotes freer trade and settles disputes. Globalisation increases interdependence."
+ ],
+ "formulas": [
+  "Opportunity cost of X in terms of Y = Y given up / X gained",
+  "Terms of trade = export price index / import price index x 100",
+  "Comparative advantage = lower opportunity cost of producing a good"
+ ],
+ "eval": [
+  "Retaliation can lead to trade wars, leaving every country worse off.",
+  "Gains from trade are not spread evenly: some workers and regions lose and adjustment can be painful.",
+  "Infant industry protection can become permanent and shelter inefficient firms.",
+  "Assumptions behind comparative advantage (no transport costs, mobile resources) are unrealistic, and dependence on imports creates risks."
+ ],
+ "trap": "Comparative advantage is about opportunity cost, not absolute output. A country with an absolute advantage in everything still gains by specialising where its opportunity cost is lowest.",
+ "terms": [
+  {
+   "t": "Comparative advantage",
+   "d": "The ability to produce a good at a lower opportunity cost than another country."
+  },
+  {
+   "t": "Tariff",
+   "d": "A tax on imported goods."
+  },
+  {
+   "t": "Quota",
+   "d": "A limit on the quantity of a good that can be imported."
+  },
+  {
+   "t": "Dumping",
+   "d": "Selling goods abroad at a price below cost or below the home price."
+  },
+  {
+   "t": "Customs union",
+   "d": "A group of countries with free trade between them and a common external tariff."
+  },
+  {
+   "t": "Terms of trade",
+   "d": "The ratio of export prices to import prices."
+  }
+ ],
+ "example": {
+  "title": "Why specialise: cars and cheese",
+  "steps": [
+   "In one worker-day, Country A makes 6 cars or 12 units of cheese. Country B makes 2 cars or 8 units of cheese. A is better at both (absolute advantage).",
+   "Opportunity cost of a car: A gives up 12 / 6 = 2 cheese; B gives up 8 / 2 = 4 cheese. A has the comparative advantage in cars.",
+   "Opportunity cost of a cheese: A gives up 6 / 12 = 0.5 car; B gives up 2 / 8 = 0.25 car. B has the comparative advantage in cheese.",
+   "Each country has 10 worker-days. Before trade, each splits 5 and 5. A makes 30 cars and 60 cheese; B makes 10 cars and 40 cheese. Totals: 40 cars and 100 cheese.",
+   "After partial specialisation: A uses 8 days on cars (48) and 2 on cheese (24). B uses all 10 days on cheese (80). Totals: 48 cars and 104 cheese.",
+   "World output rises by 8 cars and 4 cheese, with no extra resources. Both countries can share the gain if they trade at a rate between 2 and 4 cheese per car.",
+   "Evaluation: B must accept dependence on A for cars, and workers in B's car industry lose jobs."
+  ]
+ },
+ "check": [
+  {
+   "q": "Country X gives up 3 tonnes of wheat for 1 tonne of rice. Country Y gives up 2 tonnes of wheat for 1 tonne of rice. Who has the comparative advantage in rice?",
+   "a": "Country Y, because its opportunity cost (2 wheat) is lower."
+  },
+  {
+   "q": "Why might a tariff raise the price paid by home consumers even for home-made goods?",
+   "a": "The tariff raises the import price, so home producers can raise their prices too, and consumers pay more."
+  },
+  {
+   "q": "How does a quota differ from a tariff for the government?",
+   "a": "A tariff raises tax revenue; a quota raises none, and the extra price goes to the importers or foreign suppliers."
+  }
+ ]
+}

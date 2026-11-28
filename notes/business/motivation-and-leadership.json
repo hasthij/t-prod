@@ -1,0 +1,79 @@
+{
+ "title": "Motivation and leadership",
+ "key": [
+  "Taylor: scientific management, workers motivated mainly by pay and close supervision.",
+  "Mayo: Hawthorne studies showed social needs, attention and teamwork matter.",
+  "Maslow: hierarchy from physiological, safety, social, esteem to self-actualisation; a lower need must be met before the next motivates.",
+  "Herzberg: hygiene factors (pay, conditions) prevent dissatisfaction; motivators (achievement, responsibility, recognition) create satisfaction.",
+  "Financial rewards: pay, bonus, commission, profit share. Non-financial: job enrichment, job rotation, empowerment, teamwork.",
+  "Leadership styles: autocratic (leader decides), democratic (staff consulted), laissez-faire (staff decide), paternalistic (leader decides but cares about staff).",
+  "The best style depends on the task, staff skill, urgency and culture.",
+  "Motivated staff lower labour turnover and absenteeism and raise productivity."
+ ],
+ "formulas": [],
+ "eval": [
+  "Effects differ by individual and culture, so no single theory fits everyone.",
+  "Money motivates some but only up to a point; Herzberg says pay alone does not create satisfaction.",
+  "Autocratic leadership is fast in a crisis but demotivates skilled staff; democratic is slower but builds commitment.",
+  "Motivation schemes cost money, so managers should compare cost with gains in productivity and retention."
+ ],
+ "trap": "State which theory and explain how it applies to the case, not just name it.",
+ "explain": [
+  "Motivation is the desire to work hard. A motivated worker is more productive, takes fewer days off and is more likely to stay. Leadership is how managers guide and influence their staff.",
+  "Early thinker Taylor believed workers want money, so he suggested pay linked to output. Later thinkers disagreed. Mayo found attention and teamwork mattered, and Herzberg said interesting work and recognition motivate more than pay.",
+  "Think of a warehouse: if pay is fair but the work is dull and staff are ignored, people may still leave. Giving staff responsibility and praise can reduce turnover.",
+  "Leaders also choose a style. An autocratic head chef during a busy service gets things done fast. A democratic leader at a design agency gets better ideas by asking the team."
+ ],
+ "terms": [
+  {
+   "t": "Motivation",
+   "d": "The reason or desire that makes someone work hard."
+  },
+  {
+   "t": "Hygiene factor",
+   "d": "In Herzberg's theory, something like pay or conditions that only prevents unhappiness."
+  },
+  {
+   "t": "Job enrichment",
+   "d": "Giving workers more responsibility and more interesting tasks."
+  },
+  {
+   "t": "Empowerment",
+   "d": "Giving staff the authority to make decisions about their own work."
+  },
+  {
+   "t": "Autocratic leadership",
+   "d": "A style where the leader makes decisions without asking staff."
+  },
+  {
+   "t": "Democratic leadership",
+   "d": "A style where the leader consults staff before deciding."
+  }
+ ],
+ "example": {
+  "title": "A call centre has high staff turnover",
+  "steps": [
+   "Facts: 60 staff, 15 leave in a year, so labour turnover = 15 / 60 x 100 = 25%. The industry average is 15%.",
+   "Staff survey: pay is similar to rivals but people say work is repetitive and managers never listen.",
+   "Herzberg: pay is a hygiene factor and is already adequate. The missing motivators are responsibility and recognition.",
+   "Action: let staff handle complaints end to end (job enrichment) and hold monthly team meetings (democratic style).",
+   "Cost: recruiting and training one new starter costs 3,000 pounds, so 15 leavers cost 15 x 3,000 = 45,000 pounds a year.",
+   "If turnover falls to 15% (9 leavers), the saving is 6 x 3,000 = 18,000 pounds.",
+   "Judgement: if the changes cost less than 18,000 pounds a year, they are worth it. Managers should also check whether the benefits last, because motivation also depends on the individual."
+  ]
+ },
+ "check": [
+  {
+   "q": "According to Herzberg, why might a pay rise not motivate staff for long?",
+   "a": "Pay is a hygiene factor; it removes dissatisfaction but does not create lasting motivation."
+  },
+  {
+   "q": "When might an autocratic leadership style be appropriate?",
+   "a": "In an emergency or with unskilled staff who need clear instructions and quick decisions."
+  },
+  {
+   "q": "Give one non-financial way to motivate staff.",
+   "a": "Job enrichment, empowerment, recognition or teamwork."
+  }
+ ]
+}

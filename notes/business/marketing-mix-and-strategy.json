@@ -1,0 +1,87 @@
+{
+ "title": "Marketing mix and strategy",
+ "key": [
+  "The 4Ps are product, price, promotion and place. Services add people, process and physical evidence.",
+  "Segmentation divides a market into groups; targeting picks groups to serve; positioning places the product in customers' minds.",
+  "Pricing methods: cost-plus, penetration, skimming, competitive and psychological.",
+  "Product life cycle: introduction, growth, maturity, decline. Extension strategies delay decline, for example new variants or new markets.",
+  "Market research: primary (surveys, focus groups, observation) is new data; secondary (reports, websites) already exists.",
+  "Price elasticity of demand shows how sensitive sales are to a price change.",
+  "Digital marketing includes social media, search ads and email, and results can be measured.",
+  "A strong marketing mix is consistent and fits the target market and objectives."
+ ],
+ "formulas": [
+  "Market share = firm sales / total market sales x 100",
+  "Market growth = (sales this year - sales last year) / sales last year x 100",
+  "Price elasticity of demand = % change in quantity demanded / % change in price",
+  "Cost-plus price = unit cost + mark-up"
+ ],
+ "eval": [
+  "Mix elements must be consistent: a luxury product with discount pricing confuses customers.",
+  "Digital marketing is measurable and targeted but crowded and may be ignored.",
+  "Primary research is specific but costly and may be biased; secondary is cheap but may be outdated.",
+  "Skimming suits unique products; penetration suits price-sensitive, competitive markets."
+ ],
+ "trap": "Link the marketing choice to the specific target market in the case. A generic 4Ps list scores little.",
+ "explain": [
+  "Marketing is about finding out what customers want and offering it in the right way. The marketing mix is the set of choices a firm makes: what to sell, at what price, how to tell people and where to sell.",
+  "Apple prices iPhones high (skimming), advertises through sleek launches and sells through its own stores and website. Primark does the opposite: low prices, little advertising and big city shops. Each mix suits its target market.",
+  "Firms do not sell to everyone. They use segmentation to split customers by age, income or lifestyle and then target the groups most likely to buy.",
+  "Products also have a life cycle. Sales start slowly, grow, level off and then fall. Managers use extension strategies, such as new flavours or packaging, to keep a product going."
+ ],
+ "terms": [
+  {
+   "t": "Marketing mix",
+   "d": "The combination of product, price, promotion and place used to sell to a target market."
+  },
+  {
+   "t": "Market segmentation",
+   "d": "Dividing a market into groups of customers with similar needs."
+  },
+  {
+   "t": "Price skimming",
+   "d": "Setting a high price at launch and lowering it later."
+  },
+  {
+   "t": "Penetration pricing",
+   "d": "Setting a low price at launch to win market share quickly."
+  },
+  {
+   "t": "Product life cycle",
+   "d": "The stages a product goes through from launch to decline."
+  },
+  {
+   "t": "Price elasticity of demand",
+   "d": "A measure of how much demand changes when price changes."
+  }
+ ],
+ "example": {
+  "title": "A snack firm checks its market and price",
+  "steps": [
+   "Facts: firm sales were 5 million pounds last year and 6 million this year. The total market is now 40 million pounds.",
+   "Market growth for the firm = (6 - 5) / 5 x 100 = 20%.",
+   "Market share = 6 / 40 x 100 = 15%.",
+   "The firm tests a price rise of 10% (from 1.00 to 1.10 pounds) and sales fall by 15%.",
+   "Price elasticity = -15% / +10% = -1.5, so demand is elastic (above 1 in size).",
+   "Revenue check with 100 units: before 100 x 1.00 = 100; after 85 x 1.10 = 93.5. Revenue falls.",
+   "Judgement: the firm should not raise the price. With strong competition, better to promote the snack or add new flavours to keep sales growing at 20%."
+  ]
+ },
+ "check": [
+  {
+   "q": "A firm has sales of 3 million pounds in a 24 million pound market. What is its market share?",
+   "a": "3 / 24 x 100 = 12.5%."
+  },
+  {
+   "q": "Name two extension strategies for a product in maturity.",
+   "a": "New variants or packaging, new markets or a price promotion."
+  },
+  {
+   "q": "When does penetration pricing make most sense?",
+   "a": "When the market is price-sensitive and the firm wants to gain share fast, for example a new brand in a crowded market."
+  }
+ ],
+ "diagrams": [
+  "plc"
+ ]
+}

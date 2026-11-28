@@ -1,0 +1,82 @@
+{
+ "title": "Monetary policy",
+ "explain": [
+  "Monetary policy is how the central bank steers the economy using interest rates and the supply of money. In the UK, the Bank of England's Monetary Policy Committee (MPC) meets regularly and sets Bank Rate to keep inflation near 2%.",
+  "Bank Rate is the price of money. When it rises, banks raise rates on mortgages and loans, so people and firms borrow and spend less. Saving becomes more attractive. Demand cools, and so does inflation. When rates fall, the reverse happens.",
+  "When rates are already near zero, as after 2008, the Bank can use quantitative easing. It creates money electronically and uses it to buy government bonds. This lowers long-term rates and encourages lending and investment.",
+  "Monetary policy is powerful but slow. It takes about a year or two to work fully, and it cannot easily fix inflation caused by costs such as energy prices. That was the dilemma in 2022-23, when the Bank raised rates many times."
+ ],
+ "key": [
+  "The Bank of England's MPC sets Bank Rate to meet the 2% CPI inflation target. It influences money and credit through interest rates rather than by directly controlling the money supply.",
+  "Lower rates cut borrowing costs and raise returns less on saving, raising consumption (C) and investment (I). They also weaken the pound, raising net exports.",
+  "Quantitative easing (QE): the central bank creates money to buy bonds, which pushes down long-term interest rates and raises asset prices. The reverse is quantitative tightening (QT).",
+  "Forward guidance: telling markets what the central bank is likely to do, to shape expectations.",
+  "Transmission works through borrowing and saving, asset prices (wealth effect), the exchange rate and expectations.",
+  "Higher rates do the opposite: they slow AD and reduce demand-pull inflation.",
+  "Policy is independent of government so that inflation control is credible.",
+  "Effects take time: the full impact on inflation is often 18 to 24 months."
+ ],
+ "formulas": [
+  "Real interest rate = nominal interest rate - inflation rate",
+  "Bond yield = annual coupon / bond price x 100"
+ ],
+ "eval": [
+  "Time lags of 12 to 24 months mean policy must be based on forecasts, which may be wrong.",
+  "Low rates may not work if confidence is low (liquidity trap) or households and firms are heavily indebted.",
+  "Interest rate rises hurt mortgage holders and borrowers more than savers, and do little against cost-push inflation.",
+  "QE may boost asset prices and so help the wealthy most, widening inequality."
+ ],
+ "trap": "Explain the full transmission chain, not just 'rates fall so spending rises'. For example: lower Bank Rate -> lower mortgage and loan rates -> more consumption and investment -> higher AD -> higher output and prices.",
+ "terms": [
+  {
+   "t": "Bank Rate",
+   "d": "The interest rate set by the Bank of England, which influences other rates in the economy."
+  },
+  {
+   "t": "MPC",
+   "d": "Monetary Policy Committee: the group at the Bank of England that sets Bank Rate."
+  },
+  {
+   "t": "Quantitative easing",
+   "d": "The central bank creating money to buy bonds, so lowering long-term interest rates."
+  },
+  {
+   "t": "Transmission mechanism",
+   "d": "The chain of effects from a change in Bank Rate to inflation and output."
+  },
+  {
+   "t": "Liquidity trap",
+   "d": "A situation where very low rates fail to raise spending because people prefer to hold cash."
+  },
+  {
+   "t": "Forward guidance",
+   "d": "Public statements about the likely future path of interest rates."
+  }
+ ],
+ "example": {
+  "title": "The Bank of England cuts Bank Rate from 5% to 4%",
+  "steps": [
+   "Situation: inflation is forecast below target and the economy has spare capacity, so the MPC cuts Bank Rate from 5% to 4%.",
+   "Banks cut variable mortgage rates. On a 200,000 pound interest-only variable mortgage, annual interest falls from 10,000 to 8,000 pounds, a saving of 2,000 pounds a year (about 167 pounds a month).",
+   "Households spend part of the savings, so consumption (C) rises. Saving pays less, which also encourages spending.",
+   "Firms find borrowing cheaper, so more investment projects have a positive return and investment (I) rises.",
+   "Lower UK rates make pounds less attractive to foreign savers, so the pound falls. Exports are cheaper and imports dearer, so net exports (X - M) rise.",
+   "AD shifts right: output rises and inflation moves up towards 2%, with a lag of up to two years.",
+   "Evaluation: if many households are on fixed-rate deals, the effect is slower. If confidence is poor, households may save anyway."
+  ]
+ },
+ "check": [
+  {
+   "q": "Bank Rate is 5% and inflation is 3%. What is the real interest rate?",
+   "a": "About 2% (5% minus 3%)."
+  },
+  {
+   "q": "Why might the Bank of England raise rates when inflation is above target?",
+   "a": "Higher rates cut borrowing and spending, reducing AD and so pushing down demand-pull inflation."
+  },
+  {
+   "q": "Why can monetary policy be slow to work?",
+   "a": "Households and firms take time to change their borrowing and spending, and many are on fixed-rate deals, so effects take 18 to 24 months."
+  }
+ ]
+}

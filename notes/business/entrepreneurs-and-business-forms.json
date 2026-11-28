@@ -1,0 +1,79 @@
+{
+ "title": "Entrepreneurs and business forms",
+ "key": [
+  "Entrepreneurs spot opportunities, take risks and organise resources to start businesses. Motives include profit, independence and a passion for an idea.",
+  "Sole trader: one owner, unlimited liability, simple and private. Partnership: two or more owners, usually unlimited liability, shared workload.",
+  "Private limited company (Ltd): owners are shareholders with limited liability. Shares cannot be sold to the public.",
+  "Public limited company (plc): can sell shares on a stock exchange and raise large sums, but must publish accounts and risks takeover.",
+  "Limited liability means shareholders can lose only the money they invested, not personal assets.",
+  "Other forms: franchise (a business uses another firm's brand and system and pays fees), social enterprise (profits reinvested for social aims) and co-operatives.",
+  "A business plan sets objectives, markets, costs and forecasts and is used to win finance.",
+  "Objectives include survival, profit, growth and social goals, and they change as the business matures."
+ ],
+ "formulas": [],
+ "eval": [
+  "Limited liability protects owners but costs more in disclosure and admin.",
+  "Objectives change as the business matures: survival first, then growth, then possibly profit maximisation or social goals.",
+  "Sole traders keep control and all profit but carry all risk and have limited finance.",
+  "A plc can raise a lot of money, but owners lose control and face short-term pressure from shareholders."
+ ],
+ "trap": "Unlimited liability applies to sole traders and ordinary partnerships, not to limited companies.",
+ "explain": [
+  "An entrepreneur is someone who sees a gap in the market and risks money and time to fill it. They might open a cafe, start an app or make trainers from recycled plastic.",
+  "Choosing a legal form decides who owns the business, who makes decisions and who is responsible if it fails. A sole trader keeps everything but is personally responsible for all debts.",
+  "A limited company is treated as a separate legal person. If it fails, shareholders lose their investment but not their homes. A plc such as Tesco can sell shares to the public to raise huge sums.",
+  "Most firms start small with survival as the main aim, then move to growth and profit as they become stable."
+ ],
+ "terms": [
+  {
+   "t": "Entrepreneur",
+   "d": "A person who takes the risk of starting and running a business."
+  },
+  {
+   "t": "Unlimited liability",
+   "d": "The owner is personally responsible for all the debts of the business."
+  },
+  {
+   "t": "Limited liability",
+   "d": "Owners can lose only the money they put in, not their personal assets."
+  },
+  {
+   "t": "Franchise",
+   "d": "A business that pays to use another firm's brand, products and methods."
+  },
+  {
+   "t": "Social enterprise",
+   "d": "A business that trades to achieve a social or environmental aim and reinvests most profit."
+  },
+  {
+   "t": "Business plan",
+   "d": "A written document setting out aims, market, costs and forecasts for a business."
+  }
+ ],
+ "example": {
+  "title": "Sole trader or limited company?",
+  "steps": [
+   "Situation: Asha plans a bakery that needs 60,000 pounds to start. She has 15,000 pounds saved.",
+   "As a sole trader, if the bakery fails owing 50,000 pounds, her house and savings could be used to pay the debt.",
+   "As a private limited company, her risk is limited to the money she put in. Creditors cannot claim her home.",
+   "A limited company needs a Companies House registration, annual accounts and filing, which costs time and money.",
+   "Banks may lend more readily to a limited company with a clear business plan and an investor sharing the risk.",
+   "Cause and effect: lower personal risk makes it easier to take the leap, but extra paperwork and public accounts reduce privacy.",
+   "Judgement: with 45,000 pounds still to find and a large debt risk, a private limited company is the better choice. A sole trader would only suit if start-up costs were small."
+  ]
+ },
+ "check": [
+  {
+   "q": "What does limited liability protect?",
+   "a": "The owner's personal assets, which cannot be used to pay the company's debts beyond the amount invested."
+  },
+  {
+   "q": "Name one difference between a private limited company and a plc.",
+   "a": "A plc can sell shares to the public on a stock exchange; a private limited company cannot."
+  },
+  {
+   "q": "Why might a start-up choose survival as its first objective?",
+   "a": "A new firm has little cash and few customers, so staying open matters more than profit or growth."
+  }
+ ]
+}

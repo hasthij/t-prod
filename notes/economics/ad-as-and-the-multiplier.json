@@ -1,0 +1,88 @@
+{
+ "title": "AD/AS and the multiplier",
+ "explain": [
+  "Aggregate demand (AD) is the total spending on a country's goods and services. It has four parts: households (C), firms (I), government (G) and foreign buyers net of imports (X - M). Aggregate supply (AS) is the total amount firms are willing to produce at each price level.",
+  "Think of a restaurant. AD is how many people want to eat. AS is how many meals the kitchen can cook. In the short run, dearer ingredients make cooking costlier, so SRAS shifts left; the 2022 energy price rise did this to UK firms. In the long run, a bigger kitchen with better ovens and more chefs shifts LRAS right.",
+  "The multiplier works like a ripple. If the government pays builders 1 pound, they spend part of it in shops, the shop owners spend part again, and so on. Each round is smaller because some money leaks out as saving, tax and imports. The total rise in income is bigger than the original pound.",
+  "Where the economy sits matters. After the 2008 crisis the UK had lots of spare capacity, so extra spending could raise output. In a boom with no spare capacity, the same spending mostly pushes prices up."
+ ],
+ "key": [
+  "AD = C + I + G + (X - M): household spending, investment, government spending and net exports.",
+  "AD shifts with confidence, interest rates, income tax, government spending, wealth and the exchange rate. A change in the price level moves along AD.",
+  "SRAS shifts with costs of production (wages, raw materials, energy) and with taxes or subsidies on firms.",
+  "LRAS shifts with capacity: more or better capital and labour, new technology, higher productivity.",
+  "Classical LRAS is vertical at full-employment output. Keynesian AS is flat when there is lots of spare capacity, then slopes up, then goes vertical at full capacity.",
+  "Output gap = actual output minus potential output. A negative gap means spare capacity; a positive gap means inflationary pressure.",
+  "Multiplier: an injection raises national income by more than the original amount because money is spent and re-spent.",
+  "The multiplier is larger when withdrawals (saving, tax, imports) are a smaller share of extra income."
+ ],
+ "formulas": [
+  "Multiplier k = 1 / (1 - MPC) = 1 / MPW",
+  "MPW = MPS + MPT + MPM",
+  "Change in real GDP = k x initial injection",
+  "Output gap (%) = (actual GDP - potential GDP) / potential GDP x 100"
+ ],
+ "eval": [
+  "Size depends on spare capacity: with a negative output gap extra AD raises output; at full capacity it mostly raises prices.",
+  "The multiplier is smaller when MPW is high, for example in an open economy with high spending on imports.",
+  "Time lags, crowding out and uncertainty over the true MPW mean the real effect is hard to predict.",
+  "Whether LRAS is classical or Keynesian is a key debate: it decides whether demand-side policy can raise output or only prices."
+ ],
+ "trap": "Use 1 / (1 - MPC) only when MPC means the share of extra income spent on domestic output. If spending leaks to imports, use 1 / MPW where MPW = MPS + MPT + MPM. Do not mix the two.",
+ "terms": [
+  {
+   "t": "Injection",
+   "d": "Money added to the circular flow of income: investment, government spending and exports."
+  },
+  {
+   "t": "Withdrawal",
+   "d": "Money that leaves the circular flow: saving, taxes and spending on imports."
+  },
+  {
+   "t": "MPW",
+   "d": "Marginal propensity to withdraw: the share of each extra pound of income that is saved, taxed or spent on imports."
+  },
+  {
+   "t": "Multiplier",
+   "d": "The number by which an injection is multiplied to find the final rise in national income."
+  },
+  {
+   "t": "Output gap",
+   "d": "The difference between actual output and the most the economy can sustainably produce."
+  },
+  {
+   "t": "LRAS",
+   "d": "Long-run aggregate supply: the economy's productive capacity when all resources are fully used."
+  }
+ ],
+ "example": {
+  "title": "A 2bn pound rail investment",
+  "steps": [
+   "Scenario: the government spends 2bn pounds on rail upgrades. The economy has spare capacity.",
+   "Withdrawals from each extra pound: MPS 0.1, MPT 0.2, MPM 0.2. So MPW = 0.1 + 0.2 + 0.2 = 0.5.",
+   "Multiplier = 1 / MPW = 1 / 0.5 = 2.",
+   "Rise in real GDP = 2 x 2bn = 4bn pounds.",
+   "Check by rounds: 2bn of income, then 1bn re-spent, then 0.5bn, then 0.25bn... 2 + 1 + 0.5 + 0.25 + ... = 4bn.",
+   "Meaning: the 2bn injection creates 4bn of extra income, but only if there are spare workers and machines.",
+   "Evaluation: if more spending leaks to imports and MPM rises to 0.4, MPW = 0.7, k = 1 / 0.7 = 1.43, and the rise in GDP falls to about 2.9bn."
+  ]
+ },
+ "check": [
+  {
+   "q": "If MPW is 0.25, what is the multiplier and what does 1bn of extra investment add to GDP?",
+   "a": "k = 1 / 0.25 = 4, so GDP rises by 4bn pounds."
+  },
+  {
+   "q": "Why might more government spending raise prices instead of output?",
+   "a": "If the economy is at full capacity there are no spare resources, so extra AD only pushes up the price level."
+  },
+  {
+   "q": "Why does a high propensity to import weaken the multiplier?",
+   "a": "Spending on imports leaves the country, so less of each round of income is re-spent on domestic output."
+  }
+ ],
+ "diagrams": [
+  "adas",
+  "multiplier"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "title": "Behavioural economics",
+ "explain": [
+  "Standard economics assumes people think like calculators: they weigh every option and choose the best. Behavioural economics asks what happens when people are tired, rushed or emotional, as real people often are.",
+  "Think of a supermarket. Sweets sit at the till, and a '3 for 2' sign makes you buy more than you planned. You are using shortcuts (heuristics) and being influenced by how choices are presented (framing).",
+  "These biases are predictable, so policy can use them. A nudge changes the setting of the choice, not the choice itself. In the UK, workers are enrolled in a workplace pension automatically and have to opt out. Most people stay in because changing takes effort.",
+  "The idea matters because it shows why markets can fail even without externalities. People may buy too much sugar or save too little, and a government must decide whether to step in."
+ ],
+ "key": [
+  "Traditional theory assumes rational agents who have full information and maximise their own utility. Behavioural economics tests this against how people actually behave.",
+  "Bounded rationality: people have limited information, time and brainpower, so they settle for 'good enough' (satisficing).",
+  "Bounded self-control: people know the best long-term choice but do the opposite, for example saving too little or eating too much.",
+  "Heuristics are mental shortcuts. They save effort but can cause predictable errors.",
+  "Biases: anchoring (the first number seen), loss aversion (a loss hurts more than an equal gain pleases), herd behaviour, framing, present bias and availability bias.",
+  "Social norms, fairness and altruism show people do not only maximise their own gain.",
+  "Choice architecture and nudges steer decisions without banning options or changing prices much. Examples: default opt-out pension enrolment and calorie labels.",
+  "Other policies: restricting choice, mandated choice, information provision and prompts or reminders."
+ ],
+ "formulas": [],
+ "eval": [
+  "Nudges are cheap but their effects can be small or fade over time, especially for strongly addictive behaviour.",
+  "Ethics: is it right for governments to steer people, and who decides what is the 'best' choice?",
+  "Evidence is often from experiments or small samples, so results may not hold across countries or groups.",
+  "Taxes, bans or regulation may work better than nudges when external costs are large; nudges are best for mild, one-off decisions."
+ ],
+ "trap": "Name the bias and link it to the specific decision in the case study (for example herd behaviour in panic buying of petrol), then say which policy would counter it. A definition alone earns little.",
+ "terms": [
+  {
+   "t": "Bounded rationality",
+   "d": "The idea that people decide with limited information, time and thinking power."
+  },
+  {
+   "t": "Heuristic",
+   "d": "A mental shortcut or rule of thumb used to make a quick decision."
+  },
+  {
+   "t": "Anchoring",
+   "d": "Relying too much on the first piece of information seen, such as a 'was' price."
+  },
+  {
+   "t": "Loss aversion",
+   "d": "Feeling a loss more strongly than a gain of the same size."
+  },
+  {
+   "t": "Nudge",
+   "d": "A change in how choices are presented that steers behaviour without banning options."
+  },
+  {
+   "t": "Choice architecture",
+   "d": "The way choices are laid out, including defaults, order and wording."
+  }
+ ],
+ "example": {
+  "title": "Pension auto-enrolment in the UK",
+  "steps": [
+   "Problem: many workers said they wanted a pension but did not save. Present bias made them put it off, and forms felt like effort.",
+   "Old system: people had to opt in. Few acted, so saving stayed low.",
+   "Nudge: since 2012 employers must enrol eligible workers automatically. Workers can opt out, but must act to do so.",
+   "Behavioural reason: inertia and the default effect. Most people stick with the pre-selected option.",
+   "Result: millions more workers now save, at low cost to government compared with forcing saving through law.",
+   "Evaluation: contribution rates are often only the minimum, which may be too low for a good pension, and some low-paid workers opt out because they cannot afford it.",
+   "Judgement: effective and cheap, but it needs to be backed by higher default rates and clear information."
+  ]
+ },
+ "check": [
+  {
+   "q": "How does loss aversion explain why shoppers dislike a surcharge more than they like an equal discount?",
+   "a": "A surcharge feels like a loss, and losses are felt more strongly than equal gains, so people react more to it."
+  },
+  {
+   "q": "Why can a default option change behaviour without changing price or banning anything?",
+   "a": "Changing the default takes effort and people tend to stick with it, so most go along with the pre-selected choice."
+  },
+  {
+   "q": "Give one reason a government might prefer a tax to a nudge.",
+   "a": "If the behaviour causes large external costs or is addictive, a nudge may be too weak; a tax changes incentives directly."
+  }
+ ]
+}

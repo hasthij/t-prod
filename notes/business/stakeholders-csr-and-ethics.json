@@ -1,0 +1,75 @@
+{
+ "title": "Stakeholders, CSR and ethics",
+ "key": [
+  "Stakeholders are groups affected by or interested in a business: owners, employees, customers, suppliers, lenders, community, government.",
+  "Shareholders are one type of stakeholder; the stakeholder concept is wider than the shareholder concept.",
+  "Stakeholders often conflict, for example shareholders want dividends while workers want higher pay.",
+  "CSR (corporate social responsibility) is voluntary action beyond the law to benefit society and the environment.",
+  "Ethical behaviour means doing what is morally right, such as fair pay and honest marketing.",
+  "Mendelow's matrix classes stakeholders by power and interest to decide how to manage them.",
+  "Ethical and CSR actions can build brand, attract staff and customers, but raise costs.",
+  "Pressure groups and social media can force firms to change behaviour."
+ ],
+ "formulas": [],
+ "eval": [
+  "CSR may be genuine or greenwashing: a marketing tool with little real change.",
+  "Power and interest of each stakeholder determines whose view wins (Mendelow).",
+  "Short-term profit and long-term reputation can conflict, but ethical firms may gain loyalty over time.",
+  "Smaller firms may find CSR costs harder to bear; larger firms face more public scrutiny."
+ ],
+ "trap": "Show conflict between two named stakeholders and explain which gets priority and why, not a list.",
+ "explain": [
+  "A stakeholder is anyone affected by what a business does or who can affect it. That includes shareholders, staff, customers, suppliers, the local community and the government.",
+  "Their interests often clash. A supermarket cutting prices pleases customers but may squeeze suppliers. Closing a factory raises profit for owners but harms workers and the town.",
+  "Corporate social responsibility (CSR) means a firm chooses to do good beyond what the law requires, such as cutting plastic or paying fair wages. Ethics is about doing the right thing even when it costs more.",
+  "Managers cannot please everyone. Mendelow's matrix helps decide who needs the closest attention: those with high power and high interest."
+ ],
+ "terms": [
+  {
+   "t": "Stakeholder",
+   "d": "Any person or group affected by, or able to affect, a business."
+  },
+  {
+   "t": "Corporate social responsibility",
+   "d": "Voluntary actions a firm takes to benefit society and the environment."
+  },
+  {
+   "t": "Ethics",
+   "d": "Principles about what is morally right and wrong in business behaviour."
+  },
+  {
+   "t": "Greenwashing",
+   "d": "Making a firm look more environmentally friendly than it is."
+  },
+  {
+   "t": "Pressure group",
+   "d": "An organised group that tries to influence business or government decisions."
+  }
+ ],
+ "example": {
+  "title": "A supermarket closes a small branch",
+  "steps": [
+   "Facts: a branch loses 80,000 pounds a year. Closing it affects 40 staff.",
+   "Shareholders: want profit, so closing removes an 80,000 pound annual loss and raises dividends.",
+   "Employees: 40 jobs are at risk, so they strongly oppose. They have some power through unions and bad publicity.",
+   "Local community: loses a shop and jobs, particularly older residents who rely on it.",
+   "Mendelow: employees and the community have high interest but only medium power; shareholders have high power and high interest.",
+   "Cause and effect: closing boosts profit short term but may harm reputation if local media campaign.",
+   "Judgement: the supermarket should consult staff, offer transfers or redundancy support and perhaps give notice. This keeps shareholders content and limits reputational damage."
+  ]
+ },
+ "check": [
+  {
+   "q": "Name two stakeholders who might conflict and why.",
+   "a": "Shareholders want high dividends while employees want higher wages, and both come from the same profit."
+  },
+  {
+   "q": "What is the difference between CSR and obeying the law?",
+   "a": "CSR is voluntary action beyond legal minimums; obeying the law is compulsory."
+  },
+  {
+   "q": "A stakeholder has high power and low interest. How does Mendelow suggest managing them?",
+   "a": "Keep them satisfied, so they do not become hostile, but do not over-communicate."
+  }
+ ]
+}

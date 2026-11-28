@@ -1,0 +1,79 @@
+{
+ "title": "Global business",
+ "key": [
+  "Reasons to expand abroad: new markets, lower costs, spreading risk and following customers.",
+  "Methods: exporting, franchising, licensing, joint ventures, FDI (foreign direct investment, owning operations abroad), offshoring and outsourcing.",
+  "Multinational companies (MNCs) bring jobs and investment but may exploit labour, damage the environment or avoid tax.",
+  "Trade barriers (tariffs, quotas) raise prices of imports; trading blocs (such as the EU) remove them between members.",
+  "Exchange rates and political risk affect profits from overseas sales.",
+  "Global marketing sells the same product everywhere; local marketing adapts it. Glocalisation mixes both.",
+  "Cultural differences in language, tastes and religion affect products, branding and management.",
+  "Globalisation increases competition but also opens large markets."
+ ],
+ "formulas": [],
+ "eval": [
+  "Exchange rate and political risk can erode returns.",
+  "Local cultural differences can undermine standard strategies, so some adaptation is usually needed.",
+  "Offshoring cuts labour costs but can hurt quality, reputation and home jobs.",
+  "Small firms may start with exporting (low risk); large firms may use FDI (high control, high risk)."
+ ],
+ "trap": "Offshoring moves activity abroad; outsourcing uses another firm. They can be combined.",
+ "explain": [
+  "Global business means selling or producing in more than one country. A firm may do it to reach more customers, cut costs or avoid depending on a single market.",
+  "McDonald's sells burgers worldwide but changes menus: vegetarian items in India, for instance. That is glocalisation. It keeps one brand but adapts to local tastes.",
+  "There are many ways in. Exporting is simple and low risk. A joint venture shares cost and local knowledge. FDI means building your own factory or shop abroad, which gives control but costs more.",
+  "Going global brings risks: currencies move, laws differ and cultures vary. Managers must research carefully."
+ ],
+ "terms": [
+  {
+   "t": "Multinational company",
+   "d": "A business that owns or controls operations in several countries."
+  },
+  {
+   "t": "Foreign direct investment",
+   "d": "Money spent by a firm to own or build operations in another country."
+  },
+  {
+   "t": "Offshoring",
+   "d": "Moving a business activity to another country, either within the firm or to another firm."
+  },
+  {
+   "t": "Outsourcing",
+   "d": "Paying another firm to carry out an activity instead of doing it in-house."
+  },
+  {
+   "t": "Tariff",
+   "d": "A tax on imported goods."
+  },
+  {
+   "t": "Glocalisation",
+   "d": "Selling a global brand but adapting the product and marketing to local tastes."
+  }
+ ],
+ "example": {
+  "title": "A UK jacket maker sells in the USA",
+  "steps": [
+   "Facts: the firm sells a jacket for 80 pounds in the UK. It exports at 100 dollars when 1 pound = 1.25 dollars (80 x 1.25 = 100).",
+   "The pound strengthens to 1 pound = 1.50 dollars.",
+   "The 100 dollar price is now worth 100 / 1.50 = 66.67 pounds, a loss of 13.33 pounds per jacket.",
+   "To keep earning 80 pounds, the firm must raise the price to 80 x 1.50 = 120 dollars, a 20% increase, which may cut US sales.",
+   "Cause and effect: stronger pound means lower profit per sale or lower sales volume, or both.",
+   "Options: set up a US joint venture, or make jackets in the USA so costs and revenue are in dollars.",
+   "Judgement: exporting is low risk but exposed to currency swings. A joint venture shares risk and local knowledge but reduces control. The choice depends on how large the US market is likely to be."
+  ]
+ },
+ "check": [
+  {
+   "q": "What is the difference between offshoring and outsourcing?",
+   "a": "Offshoring moves an activity abroad; outsourcing gives it to another firm. A firm can do both together."
+  },
+  {
+   "q": "Give one benefit and one risk of an MNC for a host country.",
+   "a": "Benefit: jobs and investment. Risk: profits sent abroad, poor working conditions or damage to local firms."
+  },
+  {
+   "q": "Why might a global brand adapt its product locally?",
+   "a": "Tastes, religion, language and laws differ, so local adaptation can win more customers."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "Organisation and HR",
+ "key": [
+  "Structures: tall (many levels, narrow span of control) vs flat (few levels, wide span); matrix; centralised vs decentralised.",
+  "Span of control is the number of subordinates reporting directly to one manager. Chain of command is the line of authority.",
+  "Recruitment attracts candidates; selection chooses between them (interviews, tests). Training can be on-the-job or off-the-job.",
+  "Workforce planning matches staff numbers and skills to future needs.",
+  "Labour turnover and absenteeism are signs of workforce problems; retention and employer branding help to keep staff.",
+  "Flexible working: part-time, zero-hours, temporary, remote and flexitime.",
+  "Delegation passes authority to subordinates; empowerment gives them real decision-making.",
+  "Employee representation and good communication reduce conflict."
+ ],
+ "formulas": [
+  "Labour turnover = number of leavers / average number employed x 100",
+  "Labour productivity = output / number of workers",
+  "Absenteeism rate = days lost / (staff x working days) x 100",
+  "Labour cost per unit = total labour cost / output"
+ ],
+ "eval": [
+  "Delegation speeds decisions and motivates staff but reduces central control.",
+  "Training costs are certain, benefits are uncertain, and trained staff may leave.",
+  "Flat structures communicate faster and cost less in managers but managers may be overloaded.",
+  "The right structure depends on size, product and culture: a creative firm may prefer flat; a bank may prefer tall."
+ ],
+ "trap": "Span of control is the number of subordinates directly under one manager, not total staff in the business.",
+ "explain": [
+  "Organisation is about how a business arranges people and jobs. HR (human resources) covers hiring, training, rewarding and keeping staff.",
+  "A tall structure has many layers, like the army, with a small team under each manager. A flat structure, like a small tech start-up, has few layers and decisions are made quickly. Neither is always better.",
+  "Hiring the right people matters. Recruitment finds candidates through adverts or agencies; selection picks the best. Training helps them improve.",
+  "If many staff leave or are often absent, something is wrong with pay, management or conditions. HR measures this to fix problems early."
+ ],
+ "terms": [
+  {
+   "t": "Span of control",
+   "d": "The number of people who report directly to one manager."
+  },
+  {
+   "t": "Delegation",
+   "d": "Passing authority to a subordinate to complete a task."
+  },
+  {
+   "t": "Labour turnover",
+   "d": "The percentage of staff who leave in a year."
+  },
+  {
+   "t": "Workforce planning",
+   "d": "Working out how many staff and which skills a business will need."
+  },
+  {
+   "t": "Zero-hours contract",
+   "d": "A contract with no guaranteed hours; the employee works only when offered."
+  }
+ ],
+ "example": {
+  "title": "A retailer measures staff turnover",
+  "steps": [
+   "Facts: a retailer averages 150 staff and 12 left in a year.",
+   "Labour turnover = 12 / 150 x 100 = 8%.",
+   "Industry average for retail is 20%, so 8% is low and suggests good retention.",
+   "Cost: recruiting and training each replacement costs 3,000 pounds, so 12 leavers = 12 x 3,000 = 36,000 pounds.",
+   "If turnover had been 20%, leavers would be 150 x 0.20 = 30, costing 30 x 3,000 = 90,000 pounds. The firm saves 54,000 pounds.",
+   "Cause and effect: lower turnover comes from good training and a clear promotion path.",
+   "Judgement: keep the current approach. Check absenteeism and staff surveys too, because low turnover can hide unhappy staff who cannot find other jobs."
+  ]
+ },
+ "check": [
+  {
+   "q": "A manager has 8 staff directly reporting to them in a firm of 200. What is the span of control?",
+   "a": "8, the number of direct subordinates, not 200."
+  },
+  {
+   "q": "Give one advantage and one disadvantage of a flat structure.",
+   "a": "Advantage: faster communication. Disadvantage: managers with wide spans may be overloaded."
+  },
+  {
+   "q": "Why might high labour turnover harm a business?",
+   "a": "It raises recruitment and training costs and lowers productivity and service quality."
+  }
+ ]
+}

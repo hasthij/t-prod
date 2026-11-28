@@ -1,0 +1,88 @@
+{
+ "title": "Costs, revenue and profit",
+ "explain": [
+  "Costs are what a firm pays to produce. Fixed costs, such as rent, do not change with output in the short run. Variable costs, such as flour for a baker, rise as the firm makes more.",
+  "Average cost is the cost per unit. Marginal cost is the extra cost of making one more unit. They behave like exam marks: if your latest mark (marginal) is below your average, your average falls. If it is above, your average rises.",
+  "Revenue is what the firm earns. A firm gains from making an extra unit if the extra revenue (MR) is bigger than the extra cost (MC). It stops when the next unit would cost more than it brings in. That point, MC = MR, gives maximum profit.",
+  "In the long run a firm can change everything, including factory size. A bigger plant can cut cost per unit (economies of scale), for example by buying ingredients in bulk, until it becomes so large that it is hard to manage (diseconomies)."
+ ],
+ "key": [
+  "Short run: at least one factor is fixed (such as factory size). Long run: all factors can vary.",
+  "Law of diminishing marginal returns: adding more of a variable factor to a fixed factor eventually gives smaller extra output, so MC rises.",
+  "If MC is below AC, AC falls; if MC is above AC, AC rises. So MC cuts AC at the minimum of AC.",
+  "Economies of scale lower long-run average cost (technical, purchasing, financial, managerial, marketing). Diseconomies raise it because of poor communication and co-ordination.",
+  "Minimum efficient scale (MES) is the lowest output at which long-run AC is at its minimum.",
+  "TR = P x Q. AR = TR / Q, which equals price. MR is the extra revenue from selling one more unit.",
+  "Profit is maximised where MC = MR, with MC cutting MR from below. Normal profit means AR = AC; supernormal profit means AR is above AC.",
+  "In the short run a firm shuts down if AR is below AVC, because it does not even cover variable costs."
+ ],
+ "formulas": [
+  "Profit = TR - TC",
+  "TR = P x Q; AR = TR / Q; MR = change in TR / change in Q",
+  "TC = FC + VC; AC = TC / Q; AVC = VC / Q",
+  "MC = change in TC / change in Q",
+  "Supernormal profit = (AR - AC) x Q"
+ ],
+ "eval": [
+  "Firms may pursue revenue maximisation (MR = 0), sales maximisation (AR = AC) or satisficing, especially when managers and owners are different people.",
+  "Real firms rarely know their exact MC and MR, so MC = MR is a guide, not a precise rule.",
+  "Scale economies vary by industry: large for car makers or steel, small for hairdressers.",
+  "In the long run supernormal profit attracts entry in contestable markets, so it may not last."
+ ],
+ "trap": "MC cuts AC at the minimum of AC, not at the minimum of MC. Also, profit maximisation is where MC = MR, not where AC is lowest.",
+ "terms": [
+  {
+   "t": "Marginal cost",
+   "d": "The extra cost of producing one more unit."
+  },
+  {
+   "t": "Diminishing marginal returns",
+   "d": "Extra workers add less and less output when other factors stay fixed."
+  },
+  {
+   "t": "Economies of scale",
+   "d": "Falling average cost per unit as the firm grows in the long run."
+  },
+  {
+   "t": "Normal profit",
+   "d": "The minimum profit needed to keep a firm in its industry; AR equals AC."
+  },
+  {
+   "t": "Supernormal profit",
+   "d": "Profit above normal profit; AR is greater than AC."
+  },
+  {
+   "t": "Marginal revenue",
+   "d": "The extra revenue from selling one more unit."
+  }
+ ],
+ "example": {
+  "title": "A bakery choosing how many loaves to bake",
+  "steps": [
+   "The bakery is a price taker. Each loaf sells for 5 pounds, so MR = AR = 5. Fixed cost is 100 pounds.",
+   "Total cost: 100 loaves = 400, 200 loaves = 600, 300 loaves = 900, 400 loaves = 1,500 pounds.",
+   "Marginal cost per loaf for each extra 100: 3, 2, 3 and 6 pounds. MC falls, then rises as diminishing returns set in.",
+   "Profit = TR - TC: at 100 loaves 500 - 400 = 100; at 200, 1,000 - 600 = 400; at 300, 1,500 - 900 = 600; at 400, 2,000 - 1,500 = 500.",
+   "Maximum profit is at 300 loaves, 600 pounds. The next 100 loaves have MC = 6, above MR = 5, so they reduce profit.",
+   "At 300 loaves AC = 900 / 300 = 3 pounds, below the price of 5, so the bakery earns supernormal profit of (5 - 3) x 300 = 600 pounds.",
+   "Evaluation: in a competitive market rivals would enter and push the price down towards AC, removing the supernormal profit over time."
+  ]
+ },
+ "check": [
+  {
+   "q": "Output rises from 200 to 300 units and total cost from 600 to 900 pounds. What is MC?",
+   "a": "MC = (900 - 600) / (300 - 200) = 3 pounds per unit."
+  },
+  {
+   "q": "Why does AC fall when MC is below it?",
+   "a": "Each extra unit costs less than the current average, so it pulls the average down."
+  },
+  {
+   "q": "What is the difference between normal and supernormal profit?",
+   "a": "Normal profit just covers opportunity costs (AR = AC) and keeps the firm in the industry; supernormal profit is any profit above that (AR above AC)."
+  }
+ ],
+ "diagrams": [
+  "costs"
+ ]
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download · T-Papers</title>
+<meta name="description" content="Pick subjects and topics and download one ZIP of PDF notes and past papers, sorted by subject and topic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.check{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-weight:500;padding:0 8px;border-radius:8px}
+.check:hover{background:var(--bg)}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent);margin:0;cursor:pointer;flex:none}
+.sub{margin-top:14px;border-top:4px solid var(--c)}
+.sub header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.sub h2{margin:0;font-size:1.25rem}
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 12px}
+.topics .check small{margin-left:auto;color:var(--muted);font-family:var(--mono);font-size:.8125rem;white-space:nowrap}
+.opts{display:grid;gap:2px}
+.opts small{color:var(--muted);font-weight:400;display:block}
+.bar{position:sticky;bottom:8px;margin-top:16px;background:var(--ink);color:#fff;border-radius:14px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;box-shadow:0 10px 30px rgba(26,31,30,.35)}
+.bar .sum{flex:1;min-width:220px}
+.bar .sum b{font-family:var(--mono);font-weight:500}
+.bar progress{width:100%;height:8px;accent-color:#6FD6BE}
+.bar .btn.primary{background:#6FD6BE;border-color:#6FD6BE;color:var(--ink)}
+.bar.err{background:#5A1A16}
+.tree{font-family:var(--mono);font-size:.8125rem;background:var(--bg);border-radius:var(--r);padding:10px 12px;margin:10px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow:auto}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav id="nav"></nav>
+  <header class="page">
+    <h1>Download</h1>
+    <p>Tick what you need, press Download, get one ZIP sorted as <b class="mono">Subject / Topic / file.pdf</b>. Everything inside is a normal PDF that opens offline, so you can send the ZIP to anyone who cannot browse the site.</p>
+  </header>
+
+  <section class="panel group" aria-label="What to include">
+    <h2>What to include</h2>
+    <div class="opts">
+      <label class="check"><input type="checkbox" id="oNotes" checked><span>Revision notes (PDF)<small>Key points, diagrams, formulas, statistics, worked example and real past questions</small></span></label>
+      <label class="check"><input type="checkbox" id="oAll" checked><span>One combined notes PDF per subject<small>Every topic of the subject in one file, at the top of the subject folder</small></span></label>
+      <label class="check"><input type="checkbox" id="oPapers"><span>Past papers and mark schemes for the ticked topics<small>Only papers containing those topics, saved once under Subject / Past papers, plus a page index per topic</small></span></label>
+    </div>
+  </section>
+
+  <div id="subs" aria-live="polite"></div>
+
+  <div class="bar" id="bar" role="status">
+    <div class="sum" id="sum">Loading…</div>
+    <button type="button" class="btn primary" id="go" disabled>Download ZIP</button>
+    <progress id="prog" max="1" value="0" hidden></progress>
+  </div>
+  <details style="margin-top:12px"><summary>Preview the ZIP folder layout</summary><div class="tree" id="tree"></div></details>
+</div>
+
+<script src="assets/common.js"></script>
+<script src="assets/zip.js"></script>
+<script>
+const el = id => document.getElementById(id);
+const FETCH_POOL = 6, WARN_BYTES = 300 * 1024 * 1024;
+let IDX = {}, QS = [];
+const FILES = new Map(), picked = {};
+let busy = false;
+
+const fmt = b => b >= 1048576 ? (b / 1048576).toFixed(b >= 1.05e8 ? 0 : 1) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
+const safe = s => s.replace(/[\\/:*?"<>|]+/g, '-').trim();
+const pk = q => `${q.sub}|${q.y}|${q.s}|${q.u}|${q.v}`;
+const subjects = () => SUBJECTS.filter(s => IDX[s]);
+const nPicked = () => subjects().reduce((a, s) => a + picked[s].size, 0);
+
+// Everything the current ticks put in the ZIP: fetched files plus generated text files.
+function plan() {
+  const files = [], texts = [], papers = new Map();
+  const notes = el('oNotes').checked, all = el('oAll').checked, wantPapers = el('oPapers').checked;
+  for (const s of subjects()) {
+    if (!picked[s].size) continue;
+    if (all) files.push({path: `${s}/${s} - all notes.pdf`, url: `notes/pdf/${s.toLowerCase()}/_all.pdf`, b: 400000});
+    for (const t of IDX[s].filter(t => picked[s].has(t.f))) {
+      const dir = `${s}/${safe(t.t)}`;
+      if (notes) files.push({path: `${dir}/${safe(t.t)} - notes.pdf`, url: `notes/pdf/${s.toLowerCase()}/${t.f}.pdf`, b: 220000});
+      if (!wantPapers) continue;
+      const qs = QS.filter(q => q.sub === s && q.topics.includes(t.t)).sort((a, b) => b.y - a.y || a.page - b.page);
+      const lines = [`${s}: ${t.t}`, `${qs.length} past questions. Page numbers refer to the question paper in "${s}/Past papers".`, ''];
+      for (const q of qs) {
+        const qp = FILES.get(pk(q) + '|QP');
+        lines.push(`${paperLabel(q)} ${qLabel(q)} p.${q.page} (${q.marks} marks) ${qp ? qp.p.split('/').pop() : ''}`);
+        for (const tp of ['QP', 'MS']) { const g = FILES.get(pk(q) + '|' + tp); if (g) papers.set(g.p, g); }
+      }
+      texts.push({path: `${dir}/${safe(t.t)} - past question index.txt`, text: lines.join('\n')});
+    }
+  }
+  for (const [p, f] of papers) { const [y, se, sub, file] = p.split('/'); files.push({path: `${sub}/Past papers/${y}-${se}/${file}`, url: p, b: f.b}); }
+  return {files, texts, bytes: files.reduce((a, f) => a + f.b, 0)};
+}
+
+function chrome() {
+  el('subs').innerHTML = subjects().map(s => {
+    const n = IDX[s].length;
+    return `<section class="panel sub" style="--c:${SUBJECT_COLOR[s]}"><header><h2>${esc(s)}</h2>
+      <button type="button" class="btn" data-all="${esc(s)}">${picked[s].size === n ? 'Clear all' : 'Select all topics'}</button></header>
+      <div class="topics">${IDX[s].map(t => {
+        const c = QS.filter(q => q.sub === s && q.topics.includes(t.t)).length;
+        return `<label class="check"><input type="checkbox" data-s="${esc(s)}" data-f="${esc(t.f)}"${picked[s].has(t.f) ? ' checked' : ''}><span>${esc(t.t)}</span><small>${c} Qs</small></label>`; }).join('')}</div></section>`;
+  }).join('');
+  summary();
+}
+
+function summary() {
+  const p = plan(), n = nPicked();
+  el('bar').classList.remove('err'); el('prog').hidden = true;
+  el('sum').innerHTML = n ? `<b>${n}</b> topic${n > 1 ? 's' : ''} · <b>${p.files.length + p.texts.length}</b> files · about <b>${fmt(p.bytes)}</b>` : 'Tick at least one topic to enable the download.';
+  el('go').disabled = busy || !p.files.length;
+  const dirs = {};
+  for (const f of [...p.files, ...p.texts]) (dirs[f.path.split('/').slice(0, -1).join('/')] ||= []).push(f.path.split('/').pop());
+  el('tree').textContent = Object.keys(dirs).sort().map(d => d + '/\n' + dirs[d].slice(0, 6).map(f => '    ' + f).join('\n') + (dirs[d].length > 6 ? `\n    … ${dirs[d].length - 6} more` : '')).join('\n') || 'Nothing selected.';
+}
+
+function say(text, v, err) {
+  el('sum').textContent = text; el('bar').classList.toggle('err', !!err);
+  el('prog').hidden = v == null; if (v != null) el('prog').value = v;
+}
+
+async function download() {
+  if (busy) return;
+  const p = plan();
+  if (p.bytes > WARN_BYTES && !confirm(`This ZIP is about ${fmt(p.bytes)}. Continue?`)) return;
+  const zip = new ZipWriter(), failed = [];
+  let done = 0, next = 0;
+  busy = true; el('go').disabled = true; say(`Fetching 0 / ${p.files.length}`, 0);
+  const worker = async () => {
+    while (next < p.files.length) {
+      const f = p.files[next++];
+      try {
+        const r = await fetch(encodeURI(f.url));
+        if (!r.ok) throw new Error(r.status);
+        zip.add(f.path, new Uint8Array(await r.arrayBuffer()));
+      } catch (_) { failed.push(f.path.split('/').pop()); }
+      say(`Fetching ${++done} / ${p.files.length}`, done / p.files.length);
+    }
+  };
+  try {
+    await Promise.all(Array.from({length: Math.min(FETCH_POOL, p.files.length)}, worker));
+    if (failed.length === p.files.length) throw new Error('none fetched');
+    for (const t of p.texts) zip.add(t.path, t.text);
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(zip.blob()); a.download = 't-papers-selection.zip';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    say(failed.length ? `Done, but ${failed.length} file(s) failed: ${failed.slice(0, 3).join(', ')}` : `Downloaded ${p.files.length + p.texts.length} files in t-papers-selection.zip`, null, !!failed.length);
+  } catch (_) { say('Download failed. Check your connection and try again.', null, true); }
+  finally { busy = false; el('go').disabled = false; setTimeout(() => { if (!busy) summary(); }, 6000); }
+}
+
+document.addEventListener('change', e => {
+  const c = e.target.closest('[data-f]');
+  if (c) { const set = picked[c.dataset.s]; c.checked ? set.add(c.dataset.f) : set.delete(c.dataset.f); chrome(); }
+  else if (e.target.closest('.opts')) summary();
+});
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-all]');
+  if (a) { const s = a.dataset.all; picked[s] = picked[s].size === IDX[s].length ? new Set() : new Set(IDX[s].map(t => t.f)); chrome(); }
+});
+el('go').addEventListener('click', download);
+
+Promise.all([getJSON('notes/index.json'), getJSON('questions.json'), getJSON('manifest.json')]).then(([i, q, m]) => {
+  IDX = i; QS = q;
+  for (const f of m.files) FILES.set(`${f.sub}|${f.y}|${f.s}|${f.u}|${f.v}|${f.t}`, f);
+  for (const s of SUBJECTS) picked[s] = new Set();
+  const h = decodeURIComponent(location.hash.slice(1)).split('/');
+  if (IDX[h[0]]) picked[h[0]] = new Set(h[1] ? IDX[h[0]].filter(t => t.f === h[1] || t.t === h[1]).map(t => t.f) : IDX[h[0]].map(t => t.f));
+  chrome();
+}).catch(err => { el('subs').innerHTML = `<div class="state"><h3>Could not load data</h3>${esc(err.message)}</div>`; });
+</script>
+</body>
+</html>
